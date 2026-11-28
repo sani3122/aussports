@@ -1,102 +1,6 @@
 [
   {
     "Date": "2026-11-28",
-    "Start_Time": "19:00",
-    "End_Time": "21:30",
-    "League": "La Liga",
-    "Matchup": "Real Betis vs Rayo Vallecano",
-    "Services": [
-      "Arena M1 Premium MKD HD",
-      "Arena Premium 3 BiH HD",
-      "Arena Premium 3 Srbija HD",
-      "ART Motion Sport 3 HD",
-      "beIN Sports 2 HD",
-      "beIN Sports MENA 5 HD",
-      "Canal+ Sport 6 Polska HD",
-      "Cytavision Sports 8 HD",
-      "DAZN 2 Bar Deutsch HD",
-      "DAZN 3 Portugal HD",
-      "DAZN Belgium",
-      "DAZN Deutsch",
-      "DAZN France",
-      "DAZN Italia",
-      "DAZN Japan",
-      "DAZN Portugal",
-      "Digi 4K UHD",
-      "Digi Sport 2 Romania HD",
-      "Disney+ Danmark",
-      "Disney+ Suomi",
-      "Disney+ Sverige",
-      "ESPN+ USA",
-      "Fast Sports",
-      "LaLiga TV Bar HD",
-      "M+ LaLiga HD",
-      "M+ LaLiga HDR",
-      "Magenta Hellas Sport 3 League",
-      "MATCH! Futbol 2 HD",
-      "MAX Sport 4 Bulgaria HD",
-      "Megogo Futbol 1",
-      "Nova Sport 4 Czech HD",
-      "Premier Sports 1 UK HD",
-      "Premier Sports GB Player HD",
-      "Prima Sport RO 2 HD",
-      "S Sport 1 Türkiye HD",
-      "S Sport+ Streaming",
-      "Setanta Sports 1 Baltic",
-      "Setanta Sports Qazaqstan HD",
-      "Silk Sport 1 HD",
-      "SportKlub 2 Slovenija",
-      "SportKlub 7 Hrvatska",
-      "Spíler 2 TV Hungary HD",
-      "ST Sports Premium HD",
-      "SuperSport 2 Albania HD",
-      "SuperSport LaLiga HD",
-      "SuperSport MáXimo 1 HD",
-      "SuperSport MáXimo 3A HD",
-      "TSN Malta 4 HD",
-      "TV2 Play Norge",
-      "TV2 Sport Premium HD",
-      "ViaPlay Norge HD",
-      "Ziggo Sport 5"
-    ]
-  },
-  {
-    "Date": "2026-11-28",
-    "Start_Time": "19:00",
-    "End_Time": "21:30",
-    "League": "UEFA Champions League",
-    "Matchup": "Young Africans vs MC Alger",
-    "Services": [
-      "beIN Sports MENA 2 HD"
-    ]
-  },
-  {
-    "Date": "2026-11-28",
-    "Start_Time": "19:00",
-    "End_Time": "21:30",
-    "League": "La Liga",
-    "Matchup": "Las Palmas vs Andorra",
-    "Services": [
-      "DAZN España",
-      "LaLiga Hypermotion HD"
-    ]
-  },
-  {
-    "Date": "2026-11-28",
-    "Start_Time": "20:30",
-    "End_Time": "23:00",
-    "League": "Bundesliga",
-    "Matchup": "Hamburger SV - Bayern München",
-    "Services": [
-      "Peacock ES",
-      "NBC Universo",
-      "Fandango",
-      "DAZN Canada",
-      "OneSoccer"
-    ]
-  },
-  {
-    "Date": "2026-11-28",
     "Start_Time": "20:30",
     "End_Time": "23:00",
     "League": "Bundesliga",
@@ -151,30 +55,6 @@
       "ViaPlay Suomi HD",
       "ViaPlay Sverige HD",
       "ViaPlay Ísland HD"
-    ]
-  },
-  {
-    "Date": "2026-11-28",
-    "Start_Time": "21:00",
-    "End_Time": "23:30",
-    "League": "Premier League",
-    "Matchup": "Leeds United - Coventry City",
-    "Services": [
-      "NBC Universo",
-      "USA Network",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-11-28",
-    "Start_Time": "21:00",
-    "End_Time": "23:30",
-    "League": "Premier League",
-    "Matchup": "Manchester United - Brentford",
-    "Services": [
-      "Peacock",
-      "NBCS Network",
-      "DAZN Canada"
     ]
   },
   {
@@ -696,6 +576,18 @@
     "Date": "2026-11-29",
     "Start_Time": "01:45",
     "End_Time": "04:15",
+    "League": "Ligue 1",
+    "Matchup": "PSG - Lorient",
+    "Services": [
+      "beIN USA Espanol",
+      "beIN SPORTS 4",
+      "beIN Canada Espanol"
+    ]
+  },
+  {
+    "Date": "2026-11-29",
+    "Start_Time": "01:45",
+    "End_Time": "04:15",
     "League": "Serie A",
     "Matchup": "Inter Milan vs Genoa",
     "Services": [
@@ -827,6 +719,17 @@
   },
   {
     "Date": "2026-11-29",
+    "Start_Time": "03:30",
+    "End_Time": "06:00",
+    "League": "MLS",
+    "Matchup": "Philadelphia Union vs New England Revolution",
+    "Services": [
+      "Apple TV",
+      "MLS Season Pass"
+    ]
+  },
+  {
+    "Date": "2026-11-29",
     "Start_Time": "05:00",
     "End_Time": "07:30",
     "League": "La Liga",
@@ -835,15 +738,31 @@
   },
   {
     "Date": "2026-11-29",
+    "Start_Time": "06:00",
+    "End_Time": "08:30",
+    "League": "Brazilian Série A",
+    "Matchup": "Botafogo vs Bahia",
+    "Services": [
+      "MATCH! Futbol 3 HD"
+    ]
+  },
+  {
+    "Date": "2026-11-29",
     "Start_Time": "07:00",
     "End_Time": "09:30",
-    "League": "Ligue 1",
-    "Matchup": "Auxerre - Olympique Marseille",
+    "League": "La Liga",
+    "Matchup": "Instituto Córdoba vs River Plate",
+    "Services": []
+  },
+  {
+    "Date": "2026-11-29",
+    "Start_Time": "07:30",
+    "End_Time": "10:00",
+    "League": "MLS",
+    "Matchup": "Los Angeles FC vs St Louis City",
     "Services": [
-      "beIN USA",
-      "beIN USA Espanol",
-      "beIN Canada",
-      "beIN Canada Espanol"
+      "Apple TV",
+      "MLS Season Pass"
     ]
   },
   {
@@ -976,6 +895,27 @@
   },
   {
     "Date": "2026-11-29",
+    "Start_Time": "19:00",
+    "End_Time": "21:30",
+    "League": "La Liga",
+    "Matchup": "Granada vs Ceuta",
+    "Services": [
+      "DAZN España",
+      "LaLiga Hypermotion HD"
+    ]
+  },
+  {
+    "Date": "2026-11-29",
+    "Start_Time": "19:00",
+    "End_Time": "21:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Simba vs Orlando Pirates",
+    "Services": [
+      "beIN Sports MENA Xtra 1 HD"
+    ]
+  },
+  {
+    "Date": "2026-11-29",
     "Start_Time": "20:00",
     "End_Time": "22:30",
     "League": "Serie A",
@@ -985,6 +925,19 @@
       "Paramount+",
       "CBSSN",
       "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2026-11-29",
+    "Start_Time": "20:00",
+    "End_Time": "22:30",
+    "League": "Ligue 1",
+    "Matchup": "Auxerre - Olympique Marseille",
+    "Services": [
+      "beIN USA",
+      "beIN USA Espanol",
+      "beIN Canada",
+      "beIN Canada Espanol"
     ]
   },
   {
@@ -1297,6 +1250,29 @@
   },
   {
     "Date": "2026-11-29",
+    "Start_Time": "21:15",
+    "End_Time": "23:45",
+    "League": "La Liga",
+    "Matchup": "Mallorca vs Castellón",
+    "Services": [
+      "DAZN España",
+      "LaLiga Hypermotion HD",
+      "Orange Fútbol 2 HD",
+      "Prima Sport RO PPV 1"
+    ]
+  },
+  {
+    "Date": "2026-11-29",
+    "Start_Time": "22:00",
+    "End_Time": "00:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Petro de Luanda vs Nouadhibou",
+    "Services": [
+      "beIN Sports MENA Xtra 3 HD"
+    ]
+  },
+  {
+    "Date": "2026-11-29",
     "Start_Time": "22:30",
     "End_Time": "01:00",
     "League": "Premier League",
@@ -1492,6 +1468,18 @@
     ]
   },
   {
+    "Date": "2026-11-29",
+    "Start_Time": "23:30",
+    "End_Time": "02:00",
+    "League": "La Liga",
+    "Matchup": "Cádiz vs Córdoba",
+    "Services": [
+      "DAZN España",
+      "LaLiga Hypermotion HD",
+      "Orange Fútbol 2 HD"
+    ]
+  },
+  {
     "Date": "2026-11-30",
     "Start_Time": "00:30",
     "End_Time": "03:00",
@@ -1556,6 +1544,40 @@
       "ViaPlay Ísland HD",
       "ZBC Channel 2"
     ]
+  },
+  {
+    "Date": "2026-11-30",
+    "Start_Time": "01:00",
+    "End_Time": "03:30",
+    "League": "Brazilian Série A",
+    "Matchup": "Coritiba vs Flamengo",
+    "Services": [
+      "Arena Sport 2 Srbija HD",
+      "Canal 11 Portugal HD",
+      "M+ #Vamos Bar 3",
+      "M+ Liga de Campeones 2 HD",
+      "M+ Vamos 3 España HD",
+      "MATCH! Futbol 3 HD",
+      "Premier Sports GB Player HD"
+    ]
+  },
+  {
+    "Date": "2026-11-30",
+    "Start_Time": "01:00",
+    "End_Time": "03:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Al Hilal Omdurman vs Horoya",
+    "Services": [
+      "beIN Sports MENA 5 HD"
+    ]
+  },
+  {
+    "Date": "2026-11-30",
+    "Start_Time": "01:00",
+    "End_Time": "03:30",
+    "League": "Brazilian Série A",
+    "Matchup": "Vitória Bahia vs Santos",
+    "Services": []
   },
   {
     "Date": "2026-11-30",
@@ -1681,6 +1703,39 @@
       "TV2 Play Norge",
       "ViaPlay Norge HD",
       "Ziggo Sport 2"
+    ]
+  },
+  {
+    "Date": "2026-11-30",
+    "Start_Time": "02:00",
+    "End_Time": "04:30",
+    "League": "La Liga",
+    "Matchup": "Almería vs Sporting Gijón",
+    "Services": [
+      "DAZN España",
+      "LaLiga Hypermotion HD",
+      "Orange Fútbol 2 HD",
+      "Prima Sport RO PPV 1"
+    ]
+  },
+  {
+    "Date": "2026-11-30",
+    "Start_Time": "03:30",
+    "End_Time": "06:00",
+    "League": "Brazilian Série A",
+    "Matchup": "Corinthians vs Grêmio",
+    "Services": [
+      "MATCH! Futbol 3 HD"
+    ]
+  },
+  {
+    "Date": "2026-11-30",
+    "Start_Time": "04:30",
+    "End_Time": "07:00",
+    "League": "Brazilian Série A",
+    "Matchup": "Atlético Mineiro vs Vasco da Gama",
+    "Services": [
+      "Canal 11 Portugal HD"
     ]
   },
   {
