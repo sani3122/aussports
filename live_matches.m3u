@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Málaga vs Athletic Bilbao - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/m_laga_vs_athletic_bilbao.png" group-title="🔴 LIVE NOW", Málaga vs Athletic Bilbao - Stream 1
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein5.m3u8
-#EXTINF:-1 tvg-name="Málaga vs Athletic Bilbao - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/m_laga_vs_athletic_bilbao.png" group-title="🔴 LIVE NOW", Málaga vs Athletic Bilbao - Stream 2
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fziggos3.m3u8
 #EXTINF:-1 tvg-name="Pyramids vs Maghreb Fès" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/pyramids_vs_maghreb_f_s.png" group-title="🔴 LIVE NOW", Pyramids vs Maghreb Fès
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein3.m3u8
 #EXTINF:-1 tvg-name="Zamalek vs Club Africain" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/zamalek_vs_club_africain.png" group-title="🔴 LIVE NOW", Zamalek vs Club Africain
