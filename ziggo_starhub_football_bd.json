@@ -1,36 +1,5 @@
 [
   {
-    "Date": "2026-11-28",
-    "Start_Time": "21:00",
-    "End_Time": "23:30",
-    "League": "Premier League",
-    "Matchup": "Leeds United vs Coventry City",
-    "Services": [
-      "Hub Premier 2"
-    ]
-  },
-  {
-    "Date": "2026-11-28",
-    "Start_Time": "21:00",
-    "End_Time": "23:30",
-    "League": "Premier League",
-    "Matchup": "Manchester United vs Brentford",
-    "Services": [
-      "Hub Premier 1",
-      "Hub Premier 3"
-    ]
-  },
-  {
-    "Date": "2026-11-28",
-    "Start_Time": "23:30",
-    "End_Time": "02:00",
-    "League": "Premier League",
-    "Matchup": "Ipswich Town vs Aston Villa",
-    "Services": [
-      "Hub Premier 1"
-    ]
-  },
-  {
     "Date": "2026-11-29",
     "Start_Time": "17:25",
     "End_Time": "19:55",
