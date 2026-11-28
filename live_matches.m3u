@@ -1,10 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Pyramids vs Maghreb Fès" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/pyramids_vs_maghreb_f_s.png" group-title="🔴 LIVE NOW", Pyramids vs Maghreb Fès
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein3.m3u8
-#EXTINF:-1 tvg-name="Zamalek vs Club Africain" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/zamalek_vs_club_africain.png" group-title="🔴 LIVE NOW", Zamalek vs Club Africain
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein2.m3u8
-#EXTINF:-1 tvg-name="Espérance ST vs Wiliete" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/esp_rance_st_vs_wiliete.png" group-title="🔴 LIVE NOW", Espérance ST vs Wiliete
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein4.m3u8
 #EXTINF:-1 tvg-name="Torino vs Lazio" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/torino_vs_lazio.png" group-title="🔴 LIVE NOW", Torino vs Lazio
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fziggos2.m3u8
 #EXTINF:-1 tvg-name="Ipswich Town vs Aston Villa" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/ipswich_town_vs_aston_villa.png" group-title="🔴 LIVE NOW", Ipswich Town vs Aston Villa
