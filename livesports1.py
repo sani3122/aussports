@@ -33,7 +33,8 @@ FOOTONSAT_URLS = [
     "https://raw.githubusercontent.com/fairbird/footonsat-api/refs/heads/main/bundesliga.json",
     "https://raw.githubusercontent.com/fairbird/footonsat-api/refs/heads/main/ligue1.json",
     "https://raw.githubusercontent.com/fairbird/footonsat-api/refs/heads/main/worldcup.json",
-    "https://raw.githubusercontent.com/fairbird/footonsat-api/refs/heads/main/today.json"
+    "https://raw.githubusercontent.com/fairbird/footonsat-api/refs/heads/main/today.json",
+    "https://raw.githubusercontent.com/fairbird/footonsat-api/refs/heads/main/tomorrow.json"
 ]
 
 # ==================== ALLOWED LEAGUES (FOOTBALL ONLY) ====================
