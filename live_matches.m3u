@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Leeds United vs Coventry City" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/leeds_united_vs_coventry_city.png" group-title="🔴 LIVE NOW", Leeds United vs Coventry City
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein6.m3u8
-#EXTINF:-1 tvg-name="Manchester United vs Brentford" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/manchester_united_vs_brentford.png" group-title="🔴 LIVE NOW", Manchester United vs Brentford
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein1.m3u8
 #EXTINF:-1 tvg-name="Málaga vs Athletic Bilbao - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/m_laga_vs_athletic_bilbao.png" group-title="🔴 LIVE NOW", Málaga vs Athletic Bilbao - Stream 1
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein5.m3u8
 #EXTINF:-1 tvg-name="Málaga vs Athletic Bilbao - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/m_laga_vs_athletic_bilbao.png" group-title="🔴 LIVE NOW", Málaga vs Athletic Bilbao - Stream 2
@@ -15,3 +11,11 @@ https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubuserco
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein4.m3u8
 #EXTINF:-1 tvg-name="Torino vs Lazio" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/torino_vs_lazio.png" group-title="🔴 LIVE NOW", Torino vs Lazio
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fziggos2.m3u8
+#EXTINF:-1 tvg-name="Ipswich Town vs Aston Villa" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/ipswich_town_vs_aston_villa.png" group-title="🔴 LIVE NOW", Ipswich Town vs Aston Villa
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein1.m3u8
+#EXTINF:-1 tvg-name="Elche vs Atletico Madrid - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/elche_vs_atletico_madrid.png" group-title="🔴 LIVE NOW", Elche vs Atletico Madrid - Stream 1
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein5.m3u8
+#EXTINF:-1 tvg-name="Elche vs Atletico Madrid - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/elche_vs_atletico_madrid.png" group-title="🔴 LIVE NOW", Elche vs Atletico Madrid - Stream 2
+https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd%7CdrmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
+#EXTINF:-1 tvg-name="Elche vs Atletico Madrid - Stream 3" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/elche_vs_atletico_madrid.png" group-title="🔴 LIVE NOW", Elche vs Atletico Madrid - Stream 3
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fziggos3.m3u8
