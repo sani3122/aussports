@@ -1,19 +1,33 @@
 [
   {
-    "Date": "2026-11-27",
-    "Start_Time": "20:30",
-    "End_Time": "00:30",
+    "Date": "2026-11-28",
+    "Start_Time": "16:00",
+    "End_Time": "20:00",
     "League": "Twenty20 International",
-    "Matchup": "Sharjah Warriors vs Dubai Capitals",
+    "Matchup": "Desert Vipers vs MI Emirates",
     "Services": [
       "International League T20 - Live Cricket",
       "tnt",
       "HBO Max",
-      "TNT Sports 1"
+      "TNT Sports 4"
     ]
   },
   {
     "Date": "2026-11-28",
+    "Start_Time": "20:30",
+    "End_Time": "00:30",
+    "League": "Twenty20 International",
+    "Matchup": "Dubai Capitals vs Gulf Giants",
+    "Services": [
+      "International League T20 - Live Cricket",
+      "tnt",
+      "HBO Max",
+      "TNT Sports 2",
+      "TNT Sports"
+    ]
+  },
+  {
+    "Date": "2026-11-29",
     "Start_Time": "04:00",
     "End_Time": "08:00",
     "League": "Twenty20 International",
