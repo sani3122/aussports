@@ -1,36 +1,6 @@
 [
   {
     "Date": "2026-11-29",
-    "Start_Time": "17:25",
-    "End_Time": "19:55",
-    "League": "Football",
-    "Matchup": "Udinese vs Fiorentina",
-    "Services": [
-      "Ziggo Sport 5"
-    ]
-  },
-  {
-    "Date": "2026-11-29",
-    "Start_Time": "18:55",
-    "End_Time": "21:25",
-    "League": "Football",
-    "Matchup": "Valencia CF vs Osasuna",
-    "Services": [
-      "Ziggo Sport 2"
-    ]
-  },
-  {
-    "Date": "2026-11-29",
-    "Start_Time": "19:55",
-    "End_Time": "22:25",
-    "League": "Football",
-    "Matchup": "Sassuolo vs Napoli",
-    "Services": [
-      "Ziggo Sport 5"
-    ]
-  },
-  {
-    "Date": "2026-11-29",
     "Start_Time": "20:05",
     "End_Time": "22:35",
     "League": "Premier League",
@@ -72,73 +42,12 @@
   },
   {
     "Date": "2026-11-29",
-    "Start_Time": "21:10",
-    "End_Time": "23:40",
-    "League": "Football",
-    "Matchup": "Deportivo de A Coruña vs FC Barcelona",
-    "Services": [
-      "Ziggo Sport 2"
-    ]
-  },
-  {
-    "Date": "2026-11-29",
     "Start_Time": "22:30",
     "End_Time": "01:00",
     "League": "Premier League",
     "Matchup": "Arsenal vs Manchester City",
     "Services": [
       "Hub Premier 1"
-    ]
-  },
-  {
-    "Date": "2026-11-29",
-    "Start_Time": "22:55",
-    "End_Time": "01:25",
-    "League": "Football",
-    "Matchup": "AS Roma vs Monza",
-    "Services": [
-      "Ziggo Sport 5"
-    ]
-  },
-  {
-    "Date": "2026-11-29",
-    "Start_Time": "23:25",
-    "End_Time": "01:55",
-    "League": "Football",
-    "Matchup": "Celta de Vigo vs Villarreal CF",
-    "Services": [
-      "Ziggo Sport 2"
-    ]
-  },
-  {
-    "Date": "2026-11-30",
-    "Start_Time": "01:40",
-    "End_Time": "04:10",
-    "League": "Football",
-    "Matchup": "Como vs Juventus",
-    "Services": [
-      "Ziggo Sport 5"
-    ]
-  },
-  {
-    "Date": "2026-11-30",
-    "Start_Time": "01:55",
-    "End_Time": "04:25",
-    "League": "Football",
-    "Matchup": "Real Sociedad vs Sevilla FC",
-    "Services": [
-      "Ziggo Sport 2"
-    ]
-  },
-  {
-    "Date": "2026-11-30",
-    "Start_Time": "02:25",
-    "End_Time": "04:55",
-    "League": "Football",
-    "Matchup": "FC Porto vs Sporting CP",
-    "Services": [
-      "Ziggo Sport 1",
-      "Ziggo Sport Kanaal 14"
     ]
   },
   {
@@ -380,6 +289,101 @@
     "Matchup": "FC Barcelona vs Celta de Vigo",
     "Services": [
       "Ziggo Sport 1",
+      "Ziggo Sport Kanaal 14"
+    ]
+  },
+  {
+    "Date": "2026-12-06",
+    "Start_Time": "17:25",
+    "End_Time": "19:55",
+    "League": "Football",
+    "Matchup": "Genoa vs Torino",
+    "Services": [
+      "Ziggo Sport 2"
+    ]
+  },
+  {
+    "Date": "2026-12-06",
+    "Start_Time": "18:55",
+    "End_Time": "21:25",
+    "League": "Football",
+    "Matchup": "Osasuna vs Elche",
+    "Services": [
+      "Ziggo Sport 1",
+      "Ziggo Sport Kanaal 14"
+    ]
+  },
+  {
+    "Date": "2026-12-06",
+    "Start_Time": "19:55",
+    "End_Time": "22:25",
+    "League": "Football",
+    "Matchup": "Lazio vs Atalanta",
+    "Services": [
+      "Ziggo Sport 2"
+    ]
+  },
+  {
+    "Date": "2026-12-06",
+    "Start_Time": "21:10",
+    "End_Time": "23:40",
+    "League": "Football",
+    "Matchup": "Athletic Club vs Real Madrid",
+    "Services": [
+      "Ziggo Sport 1",
+      "Ziggo Sport Kanaal 14"
+    ]
+  },
+  {
+    "Date": "2026-12-06",
+    "Start_Time": "22:55",
+    "End_Time": "01:25",
+    "League": "Football",
+    "Matchup": "Juventus vs Udinese",
+    "Services": [
+      "Ziggo Sport 2"
+    ]
+  },
+  {
+    "Date": "2026-12-06",
+    "Start_Time": "23:25",
+    "End_Time": "01:55",
+    "League": "Football",
+    "Matchup": "Getafe CF vs Valencia CF",
+    "Services": [
+      "Ziggo Sport 4"
+    ]
+  },
+  {
+    "Date": "2026-12-07",
+    "Start_Time": "00:05",
+    "End_Time": "02:35",
+    "League": "Football",
+    "Matchup": "Juventus vs Udinese",
+    "Services": [
+      "Ziggo Sport 1",
+      "Ziggo Sport Kanaal 14"
+    ]
+  },
+  {
+    "Date": "2026-12-07",
+    "Start_Time": "01:40",
+    "End_Time": "04:10",
+    "League": "Football",
+    "Matchup": "AC Milan vs Parma Calcio",
+    "Services": [
+      "Ziggo Sport 2"
+    ]
+  },
+  {
+    "Date": "2026-12-07",
+    "Start_Time": "01:55",
+    "End_Time": "04:25",
+    "League": "Football",
+    "Matchup": "Atlético Madrid vs Real Betis",
+    "Services": [
+      "Ziggo Sport 1",
+      "Ziggo Sport 4",
       "Ziggo Sport Kanaal 14"
     ]
   }
