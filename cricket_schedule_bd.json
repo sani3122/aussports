@@ -1,10 +1,69 @@
 [
   {
-    "Date": "2026-11-28",
+    "Date": "2026-11-29",
+    "Start_Time": "07:00",
+    "End_Time": "11:00",
+    "League": "Twenty20 International",
+    "Matchup": "Brisbane Heat Women vs Perth Scorchers Women",
+    "Services": [
+      "Women's Big Bash League - Live Cricket",
+      "Sky Sports Cricket"
+    ]
+  },
+  {
+    "Date": "2026-11-29",
+    "Start_Time": "10:30",
+    "End_Time": "14:30",
+    "League": "Twenty20 International",
+    "Matchup": "Adelaide Strikers Women vs Hobart Hurricanes Women",
+    "Services": [
+      "Women's Big Bash League - Live Cricket",
+      "Sky Sports Cricket"
+    ]
+  },
+  {
+    "Date": "2026-11-29",
+    "Start_Time": "14:15",
+    "End_Time": "18:15",
+    "League": "Twenty20 International",
+    "Matchup": "Australia vs England",
+    "Services": [
+      "tnt",
+      "HBO Max",
+      "TNT Sports 1",
+      "TNT Sports 3"
+    ]
+  },
+  {
+    "Date": "2026-11-29",
     "Start_Time": "16:00",
     "End_Time": "20:00",
     "League": "Twenty20 International",
-    "Matchup": "Desert Vipers vs MI Emirates",
+    "Matchup": "Pakistan A vs Sri Lanka A",
+    "Services": [
+      "Asia Cup Rising Stars - Live Cricket",
+      "Sony Max"
+    ]
+  },
+  {
+    "Date": "2026-11-29",
+    "Start_Time": "16:00",
+    "End_Time": "20:00",
+    "League": "Twenty20 International",
+    "Matchup": "Abu Dhabi Knight Riders vs Sharjah Warriors",
+    "Services": [
+      "International League T20 - Live Cricket",
+      "tnt",
+      "HBO Max",
+      "TNT Sports"
+    ]
+  },
+  {
+    "Date": "2026-11-29",
+    "Start_Time": "20:30",
+    "End_Time": "00:30",
+    "League": "Twenty20 International",
+    "Matchup": "Desert Vipers vs Gulf Giants",
     "Services": [
       "International League T20 - Live Cricket",
       "tnt",
@@ -13,21 +72,7 @@
     ]
   },
   {
-    "Date": "2026-11-28",
-    "Start_Time": "20:30",
-    "End_Time": "00:30",
-    "League": "Twenty20 International",
-    "Matchup": "Dubai Capitals vs Gulf Giants",
-    "Services": [
-      "International League T20 - Live Cricket",
-      "tnt",
-      "HBO Max",
-      "TNT Sports 2",
-      "TNT Sports"
-    ]
-  },
-  {
-    "Date": "2026-11-29",
+    "Date": "2026-11-30",
     "Start_Time": "04:00",
     "End_Time": "08:00",
     "League": "Twenty20 International",
@@ -36,7 +81,7 @@
       "Test Match Cricket - Live Cricket",
       "tnt",
       "HBO Max",
-      "TNT Sports 1"
+      "TNT Sports 2"
     ]
   }
 ]
