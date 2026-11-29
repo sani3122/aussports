@@ -1,47 +1,6 @@
 [
   {
     "Date": "2026-11-29",
-    "Start_Time": "20:05",
-    "End_Time": "22:35",
-    "League": "Premier League",
-    "Matchup": "Brighton and Hove Albion vs Newcastle United",
-    "Services": [
-      "Hub Premier 2"
-    ]
-  },
-  {
-    "Date": "2026-11-29",
-    "Start_Time": "20:05",
-    "End_Time": "22:35",
-    "League": "Premier League",
-    "Matchup": "Crystal Palace vs Hull City",
-    "Services": [
-      "Hub Premier 4"
-    ]
-  },
-  {
-    "Date": "2026-11-29",
-    "Start_Time": "20:05",
-    "End_Time": "22:35",
-    "League": "Premier League",
-    "Matchup": "Fulham vs Bournemouth",
-    "Services": [
-      "Hub Premier 3"
-    ]
-  },
-  {
-    "Date": "2026-11-29",
-    "Start_Time": "20:05",
-    "End_Time": "22:35",
-    "League": "Premier League",
-    "Matchup": "Sunderland vs Tottenham Hotspur",
-    "Services": [
-      "Hub Premier 1",
-      "Hub Premier 5"
-    ]
-  },
-  {
-    "Date": "2026-11-29",
     "Start_Time": "22:30",
     "End_Time": "01:00",
     "League": "Premier League",
