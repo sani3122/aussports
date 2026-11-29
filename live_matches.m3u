@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Arsenal vs Manchester City" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/arsenal_vs_manchester_city.png" group-title="🔴 LIVE NOW", Arsenal vs Manchester City
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein1.m3u8
 #EXTINF:-1 tvg-name="Roma vs Monza" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/roma_vs_monza.png" group-title="🔴 LIVE NOW", Roma vs Monza
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fziggos5.m3u8
 #EXTINF:-1 tvg-name="Celta Vigo vs Villarreal - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/celta_vigo_vs_villarreal.png" group-title="🔴 LIVE NOW", Celta Vigo vs Villarreal - Stream 1
@@ -11,3 +9,5 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fziggos2.m3u8
 #EXTINF:-1 tvg-name="Borussia Dortmund vs Bayer Leverkusen" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/borussia_dortmund_vs_bayer_leverkusen.png" group-title="🔴 LIVE NOW", Borussia Dortmund vs Bayer Leverkusen
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fsportvbr.m3u8
+#EXTINF:-1 tvg-name="Al Hilal Omdurman vs Horoya" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/al_hilal_omdurman_vs_horoya.png" group-title="🔴 LIVE NOW", Al Hilal Omdurman vs Horoya
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein5.m3u8
