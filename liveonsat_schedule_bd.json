@@ -4,18 +4,6 @@
     "Start_Time": "18:00",
     "End_Time": "20:30",
     "League": "Premier League",
-    "Matchup": "Everton - Liverpool FC",
-    "Services": [
-      "NBC Universo",
-      "USA Network",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-11-29",
-    "Start_Time": "18:00",
-    "End_Time": "20:30",
-    "League": "Premier League",
     "Matchup": "Everton vs Liverpool",
     "Services": [
       "Arena M1 Premium MKD HD",
@@ -289,42 +277,6 @@
     "Start_Time": "20:05",
     "End_Time": "22:35",
     "League": "Premier League",
-    "Matchup": "Brighton & Hove Albion - Newcastle United",
-    "Services": [
-      "NBC Universo",
-      "USA Network",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-11-29",
-    "Start_Time": "20:05",
-    "End_Time": "22:35",
-    "League": "Premier League",
-    "Matchup": "Crystal Palace - Hull City",
-    "Services": [
-      "Peacock",
-      "NBCSN Extra",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-11-29",
-    "Start_Time": "20:05",
-    "End_Time": "22:35",
-    "League": "Premier League",
-    "Matchup": "Fulham - AFC Bournemouth",
-    "Services": [
-      "Peacock",
-      "NBCSN Extra",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-11-29",
-    "Start_Time": "20:05",
-    "End_Time": "22:35",
-    "League": "Premier League",
     "Matchup": "Brighton vs Newcastle United",
     "Services": [
       "Arena Premium 1 BiH HD",
@@ -560,18 +512,6 @@
     "Matchup": "Petro de Luanda vs Nouadhibou",
     "Services": [
       "beIN Sports MENA Xtra 3 HD"
-    ]
-  },
-  {
-    "Date": "2026-11-29",
-    "Start_Time": "22:30",
-    "End_Time": "01:00",
-    "League": "Premier League",
-    "Matchup": "Arsenal FC - Manchester City",
-    "Services": [
-      "Telemundo",
-      "USA Network",
-      "DAZN Canada"
     ]
   },
   {
@@ -1241,9 +1181,9 @@
     ]
   },
   {
-    "Date": "2026-12-02",
-    "Start_Time": "02:00",
-    "End_Time": "04:30",
+    "Date": "2026-12-01",
+    "Start_Time": "13:00",
+    "End_Time": "15:30",
     "League": "Premier League",
     "Matchup": "Coventry City - Ipswich Town",
     "Services": [
@@ -1296,6 +1236,84 @@
       "ViaPlay Suomi HD",
       "ViaPlay Sverige HD",
       "VOYO Pro TV Romania"
+    ]
+  },
+  {
+    "Date": "2026-12-02",
+    "Start_Time": "12:30",
+    "End_Time": "15:00",
+    "League": "Premier League",
+    "Matchup": "Chelsea - Crystal Palace",
+    "Services": [
+      "Peacock",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2026-12-02",
+    "Start_Time": "12:30",
+    "End_Time": "15:00",
+    "League": "Premier League",
+    "Matchup": "Hull City - Nottingham Forest",
+    "Services": [
+      "Peacock",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2026-12-02",
+    "Start_Time": "12:30",
+    "End_Time": "15:00",
+    "League": "Premier League",
+    "Matchup": "Manchester City - Leeds United",
+    "Services": [
+      "Peacock",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2026-12-02",
+    "Start_Time": "13:15",
+    "End_Time": "15:45",
+    "League": "Premier League",
+    "Matchup": "AFC Bournemouth - Brighton & Hove Albion",
+    "Services": [
+      "Peacock",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2026-12-02",
+    "Start_Time": "13:15",
+    "End_Time": "15:45",
+    "League": "Premier League",
+    "Matchup": "Aston Villa - Everton",
+    "Services": [
+      "Peacock",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2026-12-02",
+    "Start_Time": "13:15",
+    "End_Time": "15:45",
+    "League": "Premier League",
+    "Matchup": "Brentford - Arsenal FC",
+    "Services": [
+      "Peacock",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2026-12-02",
+    "Start_Time": "13:15",
+    "End_Time": "15:45",
+    "League": "Premier League",
+    "Matchup": "Newcastle United - Manchester United",
+    "Services": [
+      "Peacock",
+      "NBCS Network",
+      "DAZN Canada"
     ]
   }
 ]
