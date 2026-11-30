@@ -1,105 +1,6 @@
 [
   {
     "Date": "2026-11-30",
-    "Start_Time": "02:00",
-    "End_Time": "04:30",
-    "League": "La Liga",
-    "Matchup": "Real Sociedad vs Sevilla",
-    "Services": [
-      "Arena M3 Premium MKD HD",
-      "Arena Premium 1 Srbija HD",
-      "Arena Premium 3 BiH HD",
-      "ART Motion Sport 1 HD",
-      "Azam Sports 4 HD",
-      "beIN Sports 2 HD",
-      "beIN Sports Australia 2 HD",
-      "beIN Sports MENA 6 HD",
-      "beIN Sports MENA English 1 HD",
-      "Canal+ Sport 1 Polska HD",
-      "Canal+ Sport 6 Polska HD",
-      "Cytavision Sports 4K 2 UHD",
-      "Cytavision Sports 8 HD",
-      "DAZN 2 Portugal HD",
-      "DAZN Belgium",
-      "DAZN Deutsch",
-      "DAZN España",
-      "DAZN France",
-      "DAZN Italia",
-      "DAZN Japan",
-      "DAZN LaLiga HD",
-      "DAZN Portugal",
-      "Digi 4K UHD",
-      "Digi Sport 4 Romania",
-      "Disney+ Danmark",
-      "Disney+ Suomi",
-      "Disney+ Sverige",
-      "ESPN+ USA",
-      "Fast Sports",
-      "LaLiga TV Bar HD",
-      "Magenta Hellas Sport 3 League",
-      "MATCH! Futbol 2 HD",
-      "MAX Sport 4 Bulgaria HD",
-      "Megogo Futbol 2",
-      "Nova Sport 4 Czech HD",
-      "Persiana Sports 3 HD",
-      "Premier Sports 1 Ireland HD",
-      "Premier Sports 1 UK HD",
-      "Premier Sports GB Player HD",
-      "Prima Sport RO 4 HD",
-      "S Sport 1 Türkiye HD",
-      "S Sport+ Streaming",
-      "Setanta Sports Qazaqstan HD",
-      "Silk Universal HD",
-      "SportKlub 2 Slovenija",
-      "SportKlub 5 Hrvatska",
-      "Spíler 2 TV Hungary HD",
-      "ST Sports Premium HD",
-      "SuperSport LaLiga HD",
-      "SuperSport MáXimo 3A HD",
-      "TSN Malta 4 HD",
-      "TV2 Play Norge",
-      "TV2 Sport Premium HD",
-      "ViaPlay Norge HD",
-      "Ziggo Sport 2"
-    ]
-  },
-  {
-    "Date": "2026-11-30",
-    "Start_Time": "02:00",
-    "End_Time": "04:30",
-    "League": "La Liga",
-    "Matchup": "Almería vs Sporting Gijón",
-    "Services": [
-      "DAZN España",
-      "LaLiga Hypermotion HD",
-      "Megogo Futbol 5",
-      "Orange Fútbol 2 HD",
-      "Prima Sport RO PPV 1",
-      "ST Sports Life"
-    ]
-  },
-  {
-    "Date": "2026-11-30",
-    "Start_Time": "03:30",
-    "End_Time": "06:00",
-    "League": "Brazilian Série A",
-    "Matchup": "Corinthians vs Grêmio",
-    "Services": [
-      "MATCH! Futbol 3 HD"
-    ]
-  },
-  {
-    "Date": "2026-11-30",
-    "Start_Time": "04:30",
-    "End_Time": "07:00",
-    "League": "Brazilian Série A",
-    "Matchup": "Atlético Mineiro vs Vasco da Gama",
-    "Services": [
-      "Canal 11 Portugal HD"
-    ]
-  },
-  {
-    "Date": "2026-11-30",
     "Start_Time": "23:30",
     "End_Time": "02:00",
     "League": "Serie A",
@@ -133,6 +34,7 @@
       "Eleven Sports 1 Polska HD",
       "Magenta Hellas Sport 1 HD",
       "MATCH! Futbol 1 HD",
+      "MATCH! Russia HD",
       "MAX Sport 3 Bulgaria HD",
       "MTV Katsomon+",
       "Paramount+ USA",
@@ -148,7 +50,8 @@
       "TV4 Play Sverige",
       "TV4 Sportkanalen HD",
       "VG+ Sport Norge",
-      "Ziggo Sport 1 HD"
+      "Ziggo Sport 1 HD",
+      "Q Sport League HD"
     ]
   },
   {
@@ -186,6 +89,7 @@
       "HBO Max",
       "Magenta Hellas Sport 2 HD",
       "MATCH! Futbol 1 HD",
+      "MATCH! Russia HD",
       "MAX Sport 3 Bulgaria HD",
       "MTV Katsomon+",
       "Paramount+ USA",
@@ -204,7 +108,8 @@
       "TV4 Fotboll HD",
       "TV4 Play Sverige",
       "VG+ Sport Norge",
-      "Ziggo Sport 3"
+      "Ziggo Sport 3",
+      "Q Sport League HD"
     ]
   },
   {
@@ -257,6 +162,85 @@
     ]
   },
   {
+    "Date": "2026-12-01",
+    "Start_Time": "16:00",
+    "End_Time": "18:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Kashiwa Reysol vs Công An Hà Nôi",
+    "Services": [
+      "DAZN Japan",
+      "YouTube: The AFC Hub"
+    ]
+  },
+  {
+    "Date": "2026-12-01",
+    "Start_Time": "16:00",
+    "End_Time": "18:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Vissel Kobe vs Newcastle United",
+    "Services": [
+      "beIN Sports MENA 2 HD",
+      "beIN Sports MENA English 1 HD",
+      "DAZN Japan",
+      "Diema Sport 3 HD",
+      "YouTube: The AFC Hub"
+    ]
+  },
+  {
+    "Date": "2026-12-01",
+    "Start_Time": "16:00",
+    "End_Time": "18:30",
+    "League": "UEFA Champions League",
+    "Matchup": "Pohang Steelers vs Shanghai Port",
+    "Services": [
+      "beIN Sports MENA 4 HD",
+      "beIN Sports MENA English 2 HD",
+      "DAZN Japan",
+      "Nova Sport Bulgaria HD",
+      "YouTube: The AFC Hub"
+    ]
+  },
+  {
+    "Date": "2026-12-01",
+    "Start_Time": "18:15",
+    "End_Time": "20:45",
+    "League": "UEFA Champions League",
+    "Matchup": "Beijing Guoan vs Ratchaburi",
+    "Services": [
+      "beIN Sports MENA 6 HD",
+      "DAZN Japan",
+      "Nova Sport Bulgaria HD",
+      "YouTube: The AFC Hub"
+    ]
+  },
+  {
+    "Date": "2026-12-01",
+    "Start_Time": "18:15",
+    "End_Time": "20:45",
+    "League": "UEFA Champions League",
+    "Matchup": "Johor Darul Ta'zim vs Daejeon Citizen",
+    "Services": [
+      "beIN Sports MENA 5 HD",
+      "beIN Sports MENA English 1 HD",
+      "DAZN Japan",
+      "Diema Sport 3 HD",
+      "YouTube: The AFC Hub"
+    ]
+  },
+  {
+    "Date": "2026-12-01",
+    "Start_Time": "18:15",
+    "End_Time": "20:45",
+    "League": "UEFA Champions League",
+    "Matchup": "Buriram United vs Kyoto Sanga",
+    "Services": [
+      "beIN Sports MENA 7 HD",
+      "beIN Sports MENA English 2 HD",
+      "DAZN Japan",
+      "YouTube: The AFC Hub"
+    ]
+  },
+  {
     "Date": "2026-12-02",
     "Start_Time": "02:00",
     "End_Time": "04:30",
@@ -287,13 +271,17 @@
       "DAZN Canada",
       "DAZN España",
       "DAZN Portugal",
+      "Diema Sport 2 HD",
       "Monomax Streaming",
       "Premier League+",
       "See Dansk HD",
       "Sky Go UK",
       "Sky Sport 1 Austria HD",
       "Sky Sport 8 NZ HD",
+      "Sky Sport Calcio HD",
+      "Sky Sport Italia 4K UHD",
       "Sky Sport Premier League DE HD",
+      "Sky Sport Uno Italia HD",
       "Sky Sports Main Event HD",
       "Sky Sports Main Event UHD",
       "Sky Sports Premier League HD",
@@ -325,6 +313,7 @@
       "beIN Sports Australia 2 HD",
       "beIN Sports MENA 1 HD",
       "beIN Sports MENA English 1 HD",
+      "DAZN 1 Italia HD",
       "DAZN Belgium",
       "DAZN Deutsch",
       "DAZN France",
@@ -341,6 +330,7 @@
       "M+ LaLiga HDR",
       "MATCH! Futbol 2 HD",
       "MATCH! Russia HD",
+      "MAX Sport 4 Bulgaria HD",
       "Movistar Plus+ HD",
       "Premier Sports 2 Ireland HD",
       "Premier Sports 2 UK HD",
@@ -434,9 +424,12 @@
       "M+ #Vamos Bar 2",
       "M+ Vamos 2 España HD",
       "Monomax Streaming",
+      "Nova Sport Bulgaria HD",
       "Premier League+",
       "Sky Go UK",
       "Sky Sport 3 NZ HD",
+      "Sky Sport Calcio HD",
+      "Sky Sport Italia 4K UHD",
       "Sky Sports+",
       "Sky Sports+ TV HD",
       "SuperSport Extra HD",
@@ -470,6 +463,7 @@
       "Premier League+",
       "Sky Go UK",
       "Sky Sport 2 NZ HD",
+      "Sky Sport 252 Italia HD",
       "Sky Sports Cricket HD",
       "SuperSport Kickoff HD",
       "SÝN Sport 4 Ísland HD",
@@ -544,6 +538,7 @@
       "DAZN Canada",
       "DAZN España",
       "DAZN Portugal",
+      "Diema Sport 3 HD",
       "M+ #Vamos Bar 1",
       "M+ Liga de Campeones HD",
       "M+ Vamos 1 España HD",
@@ -551,7 +546,9 @@
       "Movistar Plus+ HD",
       "Premier League+",
       "Sky Go UK",
+      "Sky Sport 251 Italia HD",
       "Sky Sport 9 NZ HD",
+      "Sky Sport Arena Italia HD",
       "Sky Sports Football HD",
       "Sky UK Ultra HD 2",
       "SuperSport Football Plus HD",
@@ -582,10 +579,12 @@
       "DAZN Canada",
       "DAZN España",
       "DAZN Portugal",
+      "Diema Sport 2 HD",
       "Monomax Streaming",
       "Premier League+",
       "See Dansk HD",
       "Sky Go UK",
+      "Sky Sport 255 Italia HD",
       "Sky Sport 6 NZ HD",
       "Sky Sports Premier League HD",
       "SuperSport Action HD",
@@ -619,6 +618,7 @@
       "Monomax Streaming",
       "Premier League+",
       "Sky Go UK",
+      "Sky Sport 257 Italia HD",
       "Sky Sport Select NZ HD",
       "Sky Sports F1 UK HD",
       "Sky Sports F1 UK UHD",
@@ -651,6 +651,7 @@
       "Monomax Streaming",
       "Premier League+",
       "Sky Go UK",
+      "Sky Sport 256 Italia HD",
       "Sky Sport 7 NZ HD",
       "Sky Sports Tennis HD",
       "SuperSport PSL HD",
@@ -690,6 +691,7 @@
       "Fast Sports",
       "MATCH! Futbol 2 HD",
       "MATCH! Russia HD",
+      "MAX Sport 4 Bulgaria HD",
       "Premier Sports 2 Ireland HD",
       "Premier Sports 2 UK HD",
       "Premier Sports GB Player HD",
