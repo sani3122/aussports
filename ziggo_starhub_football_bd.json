@@ -53,9 +53,9 @@
     ]
   },
   {
-    "Date": "2026-12-03",
-    "Start_Time": "00:00",
-    "End_Time": "02:30",
+    "Date": "2026-12-02",
+    "Start_Time": "23:55",
+    "End_Time": "02:25",
     "League": "Football",
     "Matchup": "Real Sociedad vs Real Madrid",
     "Services": [
@@ -168,8 +168,8 @@
   },
   {
     "Date": "2026-12-03",
-    "Start_Time": "02:30",
-    "End_Time": "05:00",
+    "Start_Time": "02:25",
+    "End_Time": "04:55",
     "League": "Football",
     "Matchup": "FC Barcelona vs Atlético Madrid",
     "Services": [
