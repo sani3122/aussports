@@ -1,25 +1,40 @@
 [
   {
-    "Date": "2026-12-01",
-    "Start_Time": "17:30",
-    "End_Time": "21:30",
+    "Date": "2026-12-02",
+    "Start_Time": "14:15",
+    "End_Time": "18:15",
     "League": "Twenty20 International",
-    "Matchup": "South Africa vs Bangladesh",
+    "Matchup": "Australia vs England",
     "Services": [
-      "One Day International - Live Cricket",
-      "Sky Sports Cricket"
+      "tnt",
+      "HBO Max",
+      "TNT Sports 1"
     ]
   },
   {
-    "Date": "2026-12-01",
-    "Start_Time": "20:30",
-    "End_Time": "00:30",
+    "Date": "2026-12-02",
+    "Start_Time": "16:00",
+    "End_Time": "20:00",
     "League": "Twenty20 International",
-    "Matchup": "Sharjah Warriors vs Gulf Giants",
+    "Matchup": "Abu Dhabi Knight Riders vs Desert Vipers",
     "Services": [
       "International League T20 - Live Cricket",
       "tnt",
-      "HBO Max"
+      "HBO Max",
+      "TNT Sports 2"
+    ]
+  },
+  {
+    "Date": "2026-12-02",
+    "Start_Time": "20:30",
+    "End_Time": "00:30",
+    "League": "Twenty20 International",
+    "Matchup": "Dubai Capitals vs MI Emirates",
+    "Services": [
+      "International League T20 - Live Cricket",
+      "tnt",
+      "HBO Max",
+      "TNT Sports 2"
     ]
   }
 ]
