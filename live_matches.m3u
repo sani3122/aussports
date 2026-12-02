@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Real Sociedad vs Real Madrid - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/real_sociedad_vs_real_madrid.png" group-title="🔴 LIVE NOW", Real Sociedad vs Real Madrid - Stream 1
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein1.m3u8
-#EXTINF:-1 tvg-name="Real Sociedad vs Real Madrid - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/real_sociedad_vs_real_madrid.png" group-title="🔴 LIVE NOW", Real Sociedad vs Real Madrid - Stream 2
-https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd%7CdrmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
 #EXTINF:-1 tvg-name="Hull City vs Nottingham Forest" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/hull_city_vs_nottingham_forest.png" group-title="🔴 LIVE NOW", Hull City vs Nottingham Forest
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein9.m3u8
 #EXTINF:-1 tvg-name="Manchester City vs Leeds United" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/manchester_city_vs_leeds_united.png" group-title="🔴 LIVE NOW", Manchester City vs Leeds United
@@ -15,3 +11,7 @@ https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubuserco
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein8.m3u8
 #EXTINF:-1 tvg-name="Bournemouth vs Brighton" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/bournemouth_vs_brighton.png" group-title="🔴 LIVE NOW", Bournemouth vs Brighton
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein7.m3u8
+#EXTINF:-1 tvg-name="Barcelona vs Atletico Madrid - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/barcelona_vs_atletico_madrid.png" group-title="🔴 LIVE NOW", Barcelona vs Atletico Madrid - Stream 1
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein1.m3u8
+#EXTINF:-1 tvg-name="Barcelona vs Atletico Madrid - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/barcelona_vs_atletico_madrid.png" group-title="🔴 LIVE NOW", Barcelona vs Atletico Madrid - Stream 2
+https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd%7CdrmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
