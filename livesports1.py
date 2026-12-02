@@ -26,6 +26,24 @@ OUTPUT_FILE = "liveonsat_schedule_bd.json"
 INTER_MIAMI_CUSTOM_CHANNELS = ["Inter Miami", "Alwan Sport 1"]  # Change to your desired channel name(s)
 REPLACE_INTER_MIAMI_CHANNELS = True          # True = set ONLY custom channel(s); False = add alongside scraped channels
 
+# Dictionary-based custom channel rules per team keyword (case-insensitive substring match)
+# Format:
+# "team_keyword": {
+#     "channels": ["Custom Channel Name"],
+#     "replace": True   # True = only use custom channels; False = prepend alongside scraped channels
+# }
+CUSTOM_TEAM_CHANNELS = {
+    "inter miami": {
+        "channels": INTER_MIAMI_CUSTOM_CHANNELS,
+        "replace": REPLACE_INTER_MIAMI_CHANNELS,
+    },
+    # Add more teams here whenever needed, e.g.:
+    # "barcelona": {
+    #     "channels": ["Barca TV"],
+    #     "replace": False,
+    # },
+}
+
 FOOTONSAT_URLS = [
     "https://raw.githubusercontent.com/fairbird/footonsat-api/refs/heads/main/premierleague.json",
     "https://raw.githubusercontent.com/fairbird/footonsat-api/refs/heads/main/seriea.json",
@@ -229,16 +247,22 @@ def is_match_allowed(league: str, matchup: str) -> bool:
     return any(team in matchup_lower for team in allowed_teams)
 
 def apply_custom_channels(matchup: str, channels: list) -> list:
-    """Assigns INTER_MIAMI_CUSTOM_CHANNELS whenever Inter Miami is in the matchup."""
-    if "inter miami" in matchup.lower():
-        if REPLACE_INTER_MIAMI_CHANNELS:
-            return list(INTER_MIAMI_CUSTOM_CHANNELS)
-        merged = list(INTER_MIAMI_CUSTOM_CHANNELS)
-        for ch in channels:
-            if ch not in merged:
-                merged.append(ch)
-        return merged
-    return list(dict.fromkeys(channels))
+    """Assigns custom channels from CUSTOM_TEAM_CHANNELS whenever a matching team plays."""
+    matchup_lower = (matchup or "").lower()
+    deduped = list(dict.fromkeys(channels or []))
+
+    for team_key, rule in CUSTOM_TEAM_CHANNELS.items():
+        if team_key in matchup_lower:
+            custom_list = list(rule.get("channels", []))
+            if rule.get("replace", True):
+                return custom_list
+            merged = list(custom_list)
+            for ch in deduped:
+                if ch not in merged:
+                    merged.append(ch)
+            return merged
+
+    return deduped
 
 # ==================== LIVESPORTSONTV CONFIG (FOOTBALL ONLY) ====================
 LEAGUES_CONFIG = {
