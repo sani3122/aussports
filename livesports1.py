@@ -36,12 +36,15 @@ CUSTOM_TEAM_CHANNELS = {
     "inter miami": {
         "channels": INTER_MIAMI_CUSTOM_CHANNELS,
         "replace": REPLACE_INTER_MIAMI_CHANNELS,
+    }
     "los angeles fc": {
         "channels": ["Los Angeles FC"],
         "replace": True
+    }
     "philadelphia union": {
         "channels": ["PH Union"],
         "replace": True
+    }
     },
     # Add more teams here whenever needed, e.g.:
     # "barcelona": {
