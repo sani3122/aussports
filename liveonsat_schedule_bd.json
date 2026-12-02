@@ -439,6 +439,16 @@
   },
   {
     "Date": "2026-12-03",
+    "Start_Time": "06:00",
+    "End_Time": "08:30",
+    "League": "MLS",
+    "Matchup": "New England Revolution - Philadelphia Union",
+    "Services": [
+      "Apple TV"
+    ]
+  },
+  {
+    "Date": "2026-12-03",
     "Start_Time": "06:30",
     "End_Time": "09:00",
     "League": "Brazilian Série A",
@@ -545,6 +555,16 @@
     "Matchup": "Remo vs Corinthians",
     "Services": [
       "- - -"
+    ]
+  },
+  {
+    "Date": "2026-12-03",
+    "Start_Time": "07:30",
+    "End_Time": "10:00",
+    "League": "MLS",
+    "Matchup": "St. Louis City - Los Angeles FC",
+    "Services": [
+      "Apple TV"
     ]
   },
   {
@@ -705,9 +725,9 @@
     ]
   },
   {
-    "Date": "2026-12-04",
-    "Start_Time": "12:30",
-    "End_Time": "15:00",
+    "Date": "2026-12-05",
+    "Start_Time": "01:30",
+    "End_Time": "04:00",
     "League": "Bundesliga",
     "Matchup": "Bayern München - Paderborn",
     "Services": [
@@ -854,18 +874,6 @@
   },
   {
     "Date": "2026-12-05",
-    "Start_Time": "07:30",
-    "End_Time": "10:00",
-    "League": "Bundesliga",
-    "Matchup": "Bayer Leverkusen - Borussia Mönchengladbach",
-    "Services": [
-      "Peacock ES",
-      "Fandango",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-12-05",
     "Start_Time": "18:30",
     "End_Time": "21:00",
     "League": "Premier League",
@@ -939,6 +947,18 @@
       "SuperSport LaLiga HD",
       "TV2 Play Norge",
       "ViaPlay Norge HD"
+    ]
+  },
+  {
+    "Date": "2026-12-05",
+    "Start_Time": "20:30",
+    "End_Time": "23:00",
+    "League": "Bundesliga",
+    "Matchup": "Bayer Leverkusen - Borussia Mönchengladbach",
+    "Services": [
+      "Peacock ES",
+      "Fandango",
+      "DAZN Canada"
     ]
   },
   {
