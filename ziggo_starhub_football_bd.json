@@ -1,26 +1,5 @@
 [
   {
-    "Date": "2026-12-02",
-    "Start_Time": "22:55",
-    "End_Time": "01:25",
-    "League": "Football",
-    "Matchup": "Bayer Leverkusen vs RB Leipzig",
-    "Services": [
-      "Ziggo Sport 2"
-    ]
-  },
-  {
-    "Date": "2026-12-02",
-    "Start_Time": "23:55",
-    "End_Time": "02:25",
-    "League": "Football",
-    "Matchup": "Real Sociedad vs Real Madrid",
-    "Services": [
-      "Ziggo Sport 1",
-      "Ziggo Sport Kanaal 14"
-    ]
-  },
-  {
     "Date": "2026-12-03",
     "Start_Time": "01:30",
     "End_Time": "04:00",
@@ -63,27 +42,6 @@
   },
   {
     "Date": "2026-12-03",
-    "Start_Time": "01:40",
-    "End_Time": "04:10",
-    "League": "Football",
-    "Matchup": "Eintracht Frankfurt vs Borussia Dortmund",
-    "Services": [
-      "Ziggo Sport 2",
-      "Ziggo Sport 4"
-    ]
-  },
-  {
-    "Date": "2026-12-03",
-    "Start_Time": "01:55",
-    "End_Time": "04:25",
-    "League": "Football",
-    "Matchup": "Como vs Cremonese",
-    "Services": [
-      "Ziggo Sport 3"
-    ]
-  },
-  {
-    "Date": "2026-12-03",
     "Start_Time": "02:15",
     "End_Time": "04:45",
     "League": "Premier League",
@@ -121,17 +79,6 @@
     "Services": [
       "Hub Premier 1",
       "Hub Premier 3"
-    ]
-  },
-  {
-    "Date": "2026-12-03",
-    "Start_Time": "02:25",
-    "End_Time": "04:55",
-    "League": "Football",
-    "Matchup": "FC Barcelona vs Atlético Madrid",
-    "Services": [
-      "Ziggo Sport 1",
-      "Ziggo Sport Kanaal 14"
     ]
   },
   {
@@ -455,6 +402,79 @@
     "Services": [
       "Ziggo Sport 1",
       "Ziggo Sport Kanaal 14"
+    ]
+  },
+  {
+    "Date": "2026-12-09",
+    "Start_Time": "23:40",
+    "End_Time": "02:10",
+    "League": "Football",
+    "Matchup": "Slovan Bratislava vs Sjachtar Donetsk",
+    "Services": [
+      "Ziggo Sport 3"
+    ]
+  },
+  {
+    "Date": "2026-12-09",
+    "Start_Time": "23:45",
+    "End_Time": "02:15",
+    "League": "Football",
+    "Matchup": "Real Betis vs Como",
+    "Services": [
+      "Ziggo Sport 1",
+      "Ziggo Sport 2",
+      "Ziggo Sport Kanaal 14"
+    ]
+  },
+  {
+    "Date": "2026-12-10",
+    "Start_Time": "01:55",
+    "End_Time": "04:25",
+    "League": "Football",
+    "Matchup": "Liverpool vs FC Porto",
+    "Services": [
+      "Ziggo Sport 3"
+    ]
+  },
+  {
+    "Date": "2026-12-10",
+    "Start_Time": "01:55",
+    "End_Time": "04:25",
+    "League": "Football",
+    "Matchup": "Borussia Dortmund vs Internazionale",
+    "Services": [
+      "Ziggo Sport 5"
+    ]
+  },
+  {
+    "Date": "2026-12-10",
+    "Start_Time": "01:55",
+    "End_Time": "04:25",
+    "League": "Football",
+    "Matchup": "Lask vs Fenerbahçe",
+    "Services": [
+      "Ziggo Sport 6"
+    ]
+  },
+  {
+    "Date": "2026-12-10",
+    "Start_Time": "02:00",
+    "End_Time": "04:30",
+    "League": "Football",
+    "Matchup": "PSV vs Atlético Madrid",
+    "Services": [
+      "Ziggo Sport 1",
+      "Ziggo Sport Kanaal 14"
+    ]
+  },
+  {
+    "Date": "2026-12-10",
+    "Start_Time": "02:00",
+    "End_Time": "04:30",
+    "League": "Football",
+    "Matchup": "Arsenal vs Real Madrid",
+    "Services": [
+      "Ziggo Sport 2"
     ]
   }
 ]
