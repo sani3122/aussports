@@ -1,10 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Hull City vs Nottingham Forest" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/hull_city_vs_nottingham_forest.png" group-title="🔴 LIVE NOW", Hull City vs Nottingham Forest
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein9.m3u8
-#EXTINF:-1 tvg-name="Manchester City vs Leeds United" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/manchester_city_vs_leeds_united.png" group-title="🔴 LIVE NOW", Manchester City vs Leeds United
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein6.m3u8
-#EXTINF:-1 tvg-name="Chelsea vs Crystal Palace" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/chelsea_vs_crystal_palace.png" group-title="🔴 LIVE NOW", Chelsea vs Crystal Palace
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein5.m3u8
 #EXTINF:-1 tvg-name="Brentford vs Arsenal" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/brentford_vs_arsenal.png" group-title="🔴 LIVE NOW", Brentford vs Arsenal
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein3.m3u8
 #EXTINF:-1 tvg-name="Aston Villa vs Everton" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/aston_villa_vs_everton.png" group-title="🔴 LIVE NOW", Aston Villa vs Everton
