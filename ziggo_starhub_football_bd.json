@@ -1,47 +1,6 @@
 [
   {
     "Date": "2026-12-03",
-    "Start_Time": "01:30",
-    "End_Time": "04:00",
-    "League": "Premier League",
-    "Matchup": "Chelsea vs Crystal Palace",
-    "Services": [
-      "Hub Premier 5"
-    ]
-  },
-  {
-    "Date": "2026-12-03",
-    "Start_Time": "01:30",
-    "End_Time": "04:00",
-    "League": "Premier League",
-    "Matchup": "Hull City vs Nottingham Forest",
-    "Services": [
-      "PL+ App"
-    ]
-  },
-  {
-    "Date": "2026-12-03",
-    "Start_Time": "01:30",
-    "End_Time": "04:00",
-    "League": "Premier League",
-    "Matchup": "Liverpool vs Sunderland",
-    "Services": [
-      "Hub Premier 1",
-      "Hub Premier 6"
-    ]
-  },
-  {
-    "Date": "2026-12-03",
-    "Start_Time": "01:30",
-    "End_Time": "04:00",
-    "League": "Premier League",
-    "Matchup": "Manchester City vs Leeds United",
-    "Services": [
-      "Hub Premier 2"
-    ]
-  },
-  {
-    "Date": "2026-12-03",
     "Start_Time": "02:15",
     "End_Time": "04:45",
     "League": "Premier League",
