@@ -1,46 +1,5 @@
 [
   {
-    "Date": "2026-12-03",
-    "Start_Time": "02:15",
-    "End_Time": "04:45",
-    "League": "Premier League",
-    "Matchup": "Aston Villa vs Everton",
-    "Services": [
-      "PL+ App"
-    ]
-  },
-  {
-    "Date": "2026-12-03",
-    "Start_Time": "02:15",
-    "End_Time": "04:45",
-    "League": "Premier League",
-    "Matchup": "Bournemouth vs Brighton and Hove Albion",
-    "Services": [
-      "PL+ App"
-    ]
-  },
-  {
-    "Date": "2026-12-03",
-    "Start_Time": "02:15",
-    "End_Time": "04:45",
-    "League": "Premier League",
-    "Matchup": "Brentford vs Arsenal",
-    "Services": [
-      "Hub Premier 4"
-    ]
-  },
-  {
-    "Date": "2026-12-03",
-    "Start_Time": "02:15",
-    "End_Time": "04:45",
-    "League": "Premier League",
-    "Matchup": "Newcastle United vs Manchester United",
-    "Services": [
-      "Hub Premier 1",
-      "Hub Premier 3"
-    ]
-  },
-  {
     "Date": "2026-12-04",
     "Start_Time": "01:55",
     "End_Time": "04:25",
