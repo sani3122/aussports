@@ -1,9 +1,7 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="MC Alger vs Zamalek" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_mc_alger_vs_zamalek_live.png" group-title="FOOTBALL||🔴LIVE NOW", MC Alger vs Zamalek
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein2.m3u8
-#EXTINF:-1 tvg-name="Alavés vs Espanyol (La Liga) - Starts 02:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_alav_s_vs_espanyol_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Alavés vs Espanyol (La Liga) - Starts 02:00 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/aussports/refs/heads/main/icons/lv_0_20261204064310%20(1)%20(1)%20(1).mp4
-#EXTINF:-1 tvg-name="Sheffield United vs West Ham United (English Championship) - Starts 02:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_sheffield_united_vs_west_ham_united_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Sheffield United vs West Ham United (English Championship) - Starts 02:00 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/aussports/refs/heads/main/icons/lv_0_20261204064310%20(1)%20(1)%20(1).mp4
+#EXTINF:-1 tvg-name="Alavés vs Espanyol" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_alav_s_vs_espanyol_live.png" group-title="FOOTBALL||🔴LIVE NOW", Alavés vs Espanyol
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein3.m3u8
+#EXTINF:-1 tvg-name="Sheffield United vs West Ham United" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_sheffield_united_vs_west_ham_united_live.png" group-title="FOOTBALL||🔴LIVE NOW", Sheffield United vs West Ham United
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein4.m3u8
