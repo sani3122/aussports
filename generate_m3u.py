@@ -30,10 +30,10 @@ CHANNELS_TXT_URL = f"{GITHUB_RAW_BASE}/channels.txt"
 
 # Stadium VS background image (used as the poster background canvas)
 BG_IMAGE_LOCAL_CANDIDATES = [
-    Path("icons/file_0000000073d88211a98938feb9e984e6.png"),
-    Path("icons/flie_00000000073d86211a98938feb9e984e6.png"),
+    Path("icons/file_0000000042cc8211bc7bbe8af441fc53.png"),
+    Path("icons/file_0000000042cc8211bc7bbe8af441fc53.png"),
 ]
-BG_IMAGE_URL = f"{GITHUB_RAW_BASE}/icons/file_0000000073d88211a98938feb9e984e6.png"
+BG_IMAGE_URL = "https://raw.githubusercontent.com/sani3122/aussports/refs/heads/main/icons/file_0000000042cc8211bc7bbe8af441fc53.png"
 
 ICON_FOLDERS = [
     "LaLiga",
