@@ -42,7 +42,7 @@ ENABLE_DIRECT_SCRAPE = False
 UPCOMING_WINDOW_HOURS = 5
 
 # Blank placeholder for your looping "stream starting soon" video (add URL later)
-UPCOMING_SOON_STREAM_URL = ""
+UPCOMING_SOON_STREAM_URL = "https://raw.githubusercontent.com/sani3122/aussports/refs/heads/main/icons/lv_0_20261204064310%20(1)%20(1)%20(1).mp4"
 UPCOMING_LOOP_STREAM = True
 
 # Group titles
