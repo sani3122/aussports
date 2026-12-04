@@ -53,7 +53,7 @@ GROUP_UPCOMING_CRICKET = "CRICKET||🔜UPCOMING EVENT"
 
 # Upcoming window (in hours) & loop video placeholder
 UPCOMING_WINDOW_HOURS = 5
-UPCOMING_SOON_STREAM_URL = "raw.githubusercontent.com/sani3122/aussports/refs/heads/main/icons/soon_stream/stream.m3u8"
+UPCOMING_SOON_STREAM_URL = "https://raw.githubusercontent.com/sani3122/aussports/refs/heads/main/icons/lv_0_20261204064310%20(1)%20(1)%20(1).mp4"
 UPCOMING_LOOP_STREAM = True
 
 M3U_OUTPUT_FILE = "live_matches.m3u"
