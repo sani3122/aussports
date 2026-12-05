@@ -2,3 +2,9 @@
 #EXTINF:-1 tvg-name="Chelsea vs Liverpool (Premier League) - Starts 18:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_chelsea_vs_liverpool_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Chelsea vs Liverpool (Premier League) - Starts 18:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
+#EXTINF:-1 tvg-name="Racing Santander vs Deportivo A Coruña (La Liga) - Starts 19:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_racing_santander_vs_deportivo_a_coru_a_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Racing Santander vs Deportivo A Coruña (La Liga) - Starts 19:00 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
+#EXTINF:-1 tvg-name="Orlando Pirates vs Nahdat Berkane (UEFA Champions League) - Starts 19:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_orlando_pirates_vs_nahdat_berkane_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Orlando Pirates vs Nahdat Berkane (UEFA Champions League) - Starts 19:00 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
