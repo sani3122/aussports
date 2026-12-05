@@ -196,7 +196,7 @@ TEAM_NAME_MAPPING = {
     "real sociedad": "Real Sociedad", "real betis": "Real Betis", "athletic bilbao": "Athletic Bilbao",
     "valencia": "Valencia", "villarreal": "Villarreal", "sevilla": "Sevilla", "getafe": "Getafe",
     "espanyol": "Espanyol", "osasuna": "Osasuna", "rayo vallecano": "Rayo Vallecano", "girona": "Girona",
-    "deportivo-a-coruña": "Deportivo",
+    "Deportivo-A-Coruña": "Deportivo",
 
     # Serie A
     "ac milan": "AC Milan", "milan": "AC Milan", "inter milan": "Inter Milan", "inter": "Inter Milan",
