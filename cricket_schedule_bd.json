@@ -1,7 +1,7 @@
 [
   {
-    "Date": "2026-12-05",
-    "Start_Time": "06:30",
+    "Date": "2026-12-07",
+    "Start_Time": "17:30",
     "End_Time": "01:30",
     "League": "One Day International",
     "Matchup": "South Africa vs Bangladesh",
@@ -24,8 +24,8 @@
     ]
   },
   {
-    "Date": "2026-12-05",
-    "Start_Time": "05:20",
+    "Date": "2026-12-09",
+    "Start_Time": "08:20",
     "End_Time": "16:20",
     "League": "Test Match Cricket",
     "Matchup": "Australia vs New Zealand",
@@ -106,6 +106,41 @@
       "HBO Max",
       "TNT Sports 2",
       "TNT Sports 6"
+    ]
+  },
+  {
+    "Date": "2026-12-11",
+    "Start_Time": "08:20",
+    "End_Time": "16:20",
+    "League": "Test Match Cricket",
+    "Matchup": "Australia vs New Zealand",
+    "Services": [
+      "TNT Sports",
+      "HBO Max",
+      "TNT Sports 1"
+    ]
+  },
+  {
+    "Date": "2026-12-11",
+    "Start_Time": "14:00",
+    "End_Time": "22:00",
+    "League": "Test Match Cricket",
+    "Matchup": "South Africa Women vs India Women",
+    "Services": [
+      "Sky Sports Cricket",
+      "Sky Sports"
+    ]
+  },
+  {
+    "Date": "2026-12-12",
+    "Start_Time": "06:00",
+    "End_Time": "10:00",
+    "League": "Women's T20",
+    "Matchup": "New Zealand Women vs Bangladesh Women",
+    "Services": [
+      "TNT Sports",
+      "HBO Max",
+      "TNT Sports 3"
     ]
   }
 ]
