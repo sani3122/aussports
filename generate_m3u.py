@@ -6,6 +6,7 @@ Output: live_matches.m3u & cleaned generated_logos/ folder
 """
 
 import json
+import math
 import os
 import re
 from datetime import datetime, timedelta
@@ -41,13 +42,16 @@ CRICKET_ICON_FOLDER = "Cricket"
 
 # Card canvas & logo styling
 CARD_W, CARD_H = 1280, 720
-LOGO_MAX_SIZE = (205, 205)
+LOGO_MAX_SIZE = (210, 210)
 LOGO_STROKE_WIDTH = 6
-LOGO_STROKE_COLOR = (255, 255, 255, 235)
+LOGO_STROKE_COLOR = (255, 255, 255, 240)
 LOGO_SHADOW_COLOR = (0, 0, 0, 155)
 
-# Background color darkening factor (0.35 - 0.55 keeps rich hue while making logos pop)
-BG_DARKEN_FACTOR = 0.44
+# Tilted split background & brightness tuning
+SPLIT_ANGLE_DEG = -14.0      # Angled transition across the middle
+SPLIT_BLEND_WIDTH = 0.28     # Width of smooth blend band across center
+BG_BRIGHTNESS_FACTOR = 0.72  # Brighter & richer than 0.44 while keeping contrast
+BG_SATURATION_BOOST = 1.35
 
 # Group titles
 GROUP_LIVE_FOOTBALL = "FOOTBALL||🔴LIVE NOW"
@@ -93,7 +97,7 @@ def load_font(size: int, bold: bool = False):
 FONT_BADGE = load_font(24, bold=True)
 FONT_TIME = load_font(22, bold=True)
 FONT_SPORT = load_font(22, bold=True)
-FONT_VS = load_font(42, bold=True)
+FONT_VS = load_font(62, bold=True)
 FONT_TEAM = load_font(34, bold=True)
 FONT_LEAGUE = load_font(40, bold=True)
 FONT_BRAND = load_font(18, bold=True)
@@ -215,100 +219,116 @@ def fetch_raw_logo_from_folders(team_name: str, folders: list[str]) -> Image.Ima
     return None
 
 
-def extract_dominant_dark_rgb(
+def extract_vibrant_bg_rgb(
     logo: Image.Image | None,
     fallback_rgb: tuple[int, int, int],
-    darken: float = BG_DARKEN_FACTOR,
+    brightness: float = BG_BRIGHTNESS_FACTOR,
+    sat_boost: float = BG_SATURATION_BOOST,
 ) -> tuple[int, int, int]:
-    """Extracts a vibrant/representative RGB color from a logo and darkens it for high contrast."""
+    """Extracts a vivid color from a logo and tunes brightness/saturation for pop."""
     if logo is None:
         r, g, b = fallback_rgb
-        return (int(r * darken), int(g * darken), int(b * darken))
+    else:
+        small = logo.copy().resize((64, 64), Image.Resampling.BILINEAR)
+        px = small.getdata()
 
-    small = logo.copy().resize((64, 64), Image.Resampling.BILINEAR)
-    px = small.getdata()
+        best_score = -1.0
+        best_rgb = None
+        fallback_pool = []
 
-    best_score = -1.0
-    best_rgb = None
-    fallback_pool = []
+        for r, g, b, a in px:
+            if a < 140:
+                continue
+            fallback_pool.append((r, g, b))
+            mx = max(r, g, b)
+            mn = min(r, g, b)
+            sat = (mx - mn) / max(1, mx)
+            if mx < 40 or (sat < 0.25 and mx > 205):
+                continue
+            score = sat * 1.6 + (mx / 255.0) * 0.5
+            if score > best_score:
+                best_score = score
+                best_rgb = (r, g, b)
 
-    for r, g, b, a in px:
-        if a < 140:
-            continue
-        fallback_pool.append((r, g, b))
-        mx = max(r, g, b)
-        mn = min(r, g, b)
-        sat = (mx - mn) / max(1, mx)
-        # Skip near-white or near-black pixels when picking team accent color
-        if mx < 35 or (sat < 0.22 and mx > 210):
-            continue
-        score = sat * 1.4 + (mx / 255.0) * 0.6
-        if score > best_score:
-            best_score = score
-            best_rgb = (r, g, b)
-
-    if best_rgb is None:
-        if fallback_pool:
-            avg_r = sum(c[0] for c in fallback_pool) // len(fallback_pool)
-            avg_g = sum(c[1] for c in fallback_pool) // len(fallback_pool)
-            avg_b = sum(c[2] for c in fallback_pool) // len(fallback_pool)
-            best_rgb = (avg_r, avg_g, avg_b)
+        if best_rgb is not None:
+            r, g, b = best_rgb
+        elif fallback_pool:
+            r = sum(c[0] for c in fallback_pool) / len(fallback_pool)
+            g = sum(c[1] for c in fallback_pool) / len(fallback_pool)
+            b = sum(c[2] for c in fallback_pool) / len(fallback_pool)
         else:
-            best_rgb = fallback_rgb
+            r, g, b = fallback_rgb
 
-    # Boost saturation slightly before darkening so split halves look rich and moody
-    r, g, b = best_rgb
     avg = (r + g + b) / 3.0
-    r = max(0, min(255, avg + (r - avg) * 1.25))
-    g = max(0, min(255, avg + (g - avg) * 1.25))
-    b = max(0, min(255, avg + (b - avg) * 1.25))
+    r = max(0.0, min(255.0, avg + (r - avg) * sat_boost))
+    g = max(0.0, min(255.0, avg + (g - avg) * sat_boost))
+    b = max(0.0, min(255.0, avg + (b - avg) * sat_boost))
+
+    # Ensure vibrant channel stays lively even when darkened slightly
+    peak = max(r, g, b)
+    if peak < 150 and peak > 0:
+        scale = 150.0 / peak
+        r = min(255.0, r * scale)
+        g = min(255.0, g * scale)
+        b = min(255.0, b * scale)
 
     return (
-        max(8, min(255, int(r * darken))),
-        max(8, min(255, int(g * darken))),
-        max(8, min(255, int(b * darken))),
+        max(14, min(255, int(r * brightness))),
+        max(14, min(255, int(g * brightness))),
+        max(14, min(255, int(b * brightness))),
     )
 
 
-def build_split_team_background(
+def build_angled_split_background(
     left_rgb: tuple[int, int, int],
     right_rgb: tuple[int, int, int],
+    angle_deg: float = SPLIT_ANGLE_DEG,
+    blend_width: float = SPLIT_BLEND_WIDTH,
 ) -> Image.Image:
-    """Creates a smooth dual-color dark split background with subtle vignette."""
-    canvas = Image.new("RGBA", (CARD_W, CARD_H), (12, 14, 22, 255))
+    """Creates a tilted/angled dual-color gradient with soft center & edge shading."""
+    canvas = Image.new("RGBA", (CARD_W, CARD_H), (16, 18, 28, 255))
     grad = Image.new("RGBA", (CARD_W, CARD_H))
     px = grad.load()
 
     r1, g1, b1 = left_rgb
     r2, g2, b2 = right_rgb
 
-    # Blend smoothly across the center 36% of the width (0.32 to 0.68)
-    blend_start = CARD_W * 0.32
-    blend_end = CARD_W * 0.68
+    rad = math.radians(angle_deg)
+    cos_a = math.cos(rad)
+    sin_a = math.sin(rad)
 
-    for x in range(CARD_W):
-        if x <= blend_start:
-            t = 0.0
-        elif x >= blend_end:
-            t = 1.0
-        else:
-            raw_t = (x - blend_start) / (blend_end - blend_start)
-            # Smoothstep ease
-            t = raw_t * raw_t * (3.0 - 2.0 * raw_t)
+    cx = CARD_W * 0.5
+    cy = CARD_H * 0.5
+    half_band = (CARD_W * blend_width) * 0.5
 
-        base_r = r1 + (r2 - r1) * t
-        base_g = g1 + (g2 - g1) * t
-        base_b = b1 + (b2 - b1) * t
+    for y in range(CARD_H):
+        dy = y - cy
+        ny = abs((y / max(1, CARD_H - 1)) - 0.5) * 2.0
+        for x in range(CARD_W):
+            dx = x - cx
+            # Rotated horizontal offset from center
+            rot_x = dx * cos_a - dy * sin_a
 
-        # Subtle center glow and edge vignette so text/logos pop cleanly
-        center_dist_x = abs((x / max(1, CARD_W - 1)) - 0.5) * 2.0
-        for y in range(CARD_H):
-            center_dist_y = abs((y / max(1, CARD_H - 1)) - 0.5) * 2.0
-            vignette = 1.0 - 0.28 * ((center_dist_x * 0.55 + center_dist_y * 0.65) ** 1.5)
+            if rot_x <= -half_band:
+                t = 0.0
+            elif rot_x >= half_band:
+                t = 1.0
+            else:
+                u = (rot_x + half_band) / max(1.0, half_band * 2.0)
+                t = u * u * (3.0 - 2.0 * u)
+
+            base_r = r1 + (r2 - r1) * t
+            base_g = g1 + (g2 - g1) * t
+            base_b = b1 + (b2 - b1) * t
+
+            # Gentle top/bottom vignette so text & logos stay crisp without crushing color
+            nx = abs((x / max(1, CARD_W - 1)) - 0.5) * 2.0
+            shade = 1.0 - 0.18 * ((nx * 0.35 + ny * 0.75) ** 1.6)
+
             px[x, y] = (
-                max(0, min(255, int(base_r * vignette))),
-                max(0, min(255, int(base_g * vignette))),
-                max(0, min(255, int(base_b * vignette))),
+                max(0, min(255, int(base_r * shade))),
+                max(0, min(255, int(base_g * shade))),
+                max(0, min(255, int(base_b * shade))),
                 255,
             )
 
@@ -363,10 +383,22 @@ def get_raw_and_styled_logo(team_name: str, sport: str) -> tuple[Image.Image | N
 
 
 # ==================== POSTER RENDERER ====================
-def draw_centered_text(draw: ImageDraw.ImageDraw, text: str, cx: int, y: int, font, fill):
+def draw_centered_text(
+    draw: ImageDraw.ImageDraw,
+    text: str,
+    cx: int,
+    y: int,
+    font,
+    fill,
+    shadow_fill=(0, 0, 0, 140),
+    shadow_offset=(0, 3),
+):
     bbox = draw.textbbox((0, 0), text, font=font)
     tw = bbox[2] - bbox[0]
-    draw.text((cx - tw // 2, y), text, font=font, fill=fill)
+    x = cx - tw // 2
+    if shadow_fill:
+        draw.text((x + shadow_offset[0], y + shadow_offset[1]), text, font=font, fill=shadow_fill)
+    draw.text((x, y), text, font=font, fill=fill)
 
 
 def create_match_poster(
@@ -382,25 +414,25 @@ def create_match_poster(
     raw_away, away_logo = get_raw_and_styled_logo(away_team, sport) if away_team else (None, None)
 
     if sport == "cricket":
-        left_fallback = (22, 115, 62)
-        right_fallback = (165, 28, 42)
+        left_fallback = (26, 155, 78)
+        right_fallback = (210, 34, 52)
     else:
-        left_fallback = (28, 74, 155)
-        right_fallback = (165, 32, 46)
+        left_fallback = (34, 98, 205)
+        right_fallback = (210, 38, 56)
 
-    left_rgb = extract_dominant_dark_rgb(raw_home, left_fallback)
+    left_rgb = extract_vibrant_bg_rgb(raw_home, left_fallback)
     if away_team:
-        right_rgb = extract_dominant_dark_rgb(raw_away, right_fallback)
+        right_rgb = extract_vibrant_bg_rgb(raw_away, right_fallback)
     else:
-        right_rgb = extract_dominant_dark_rgb(raw_home, right_fallback)
+        right_rgb = extract_vibrant_bg_rgb(raw_home, right_fallback)
 
-    card = build_split_team_background(left_rgb, right_rgb)
+    card = build_angled_split_background(left_rgb, right_rgb)
     draw = ImageDraw.Draw(card)
 
     is_live = status == "LIVE"
     badge_text = "● LIVE" if is_live else "● UPCOMING"
-    badge_bg = (145, 22, 34, 235) if is_live else (130, 96, 16, 235)
-    badge_fg = (255, 110, 125, 255) if is_live else (255, 220, 85, 255)
+    badge_bg = (165, 24, 38, 240) if is_live else (155, 115, 18, 240)
+    badge_fg = (255, 120, 135, 255) if is_live else (255, 228, 95, 255)
 
     # Top-left status pill
     draw.rounded_rectangle([40, 32, 225, 78], radius=22, fill=badge_bg)
@@ -410,14 +442,15 @@ def create_match_poster(
     time_label = start_dt.strftime("%b %d, %Y %I:%M %p BST").upper()
     t_bbox = draw.textbbox((0, 0), time_label, font=FONT_TIME)
     t_w = t_bbox[2] - t_bbox[0]
-    draw.text((CARD_W - 40 - t_w, 42), time_label, font=FONT_TIME, fill=(240, 244, 252, 240))
+    draw.text((CARD_W - 40 - t_w + 1, 43), time_label, font=FONT_TIME, fill=(0, 0, 0, 140))
+    draw.text((CARD_W - 40 - t_w, 42), time_label, font=FONT_TIME, fill=(248, 250, 255, 245))
 
     # Sport label
-    draw_centered_text(draw, sport.upper(), CARD_W // 2, 122, FONT_SPORT, (235, 240, 250, 225))
+    draw_centered_text(draw, sport.upper(), CARD_W // 2, 120, FONT_SPORT, (245, 248, 255, 235))
 
     if away_team:
-        left_cx = int(CARD_W * 0.24)
-        right_cx = int(CARD_W * 0.76)
+        left_cx = int(CARD_W * 0.23)
+        right_cx = int(CARD_W * 0.77)
         slot_top = 205
         slot_h = 235
 
@@ -430,7 +463,7 @@ def create_match_poster(
         else:
             draw.ellipse(
                 [left_cx - 80, slot_top + 35, left_cx + 80, slot_top + 195],
-                fill=(255, 255, 255, 35),
+                fill=(255, 255, 255, 40),
                 outline=LOGO_STROKE_COLOR,
                 width=4,
             )
@@ -446,14 +479,17 @@ def create_match_poster(
         else:
             draw.ellipse(
                 [right_cx - 80, slot_top + 35, right_cx + 80, slot_top + 195],
-                fill=(255, 255, 255, 35),
+                fill=(255, 255, 255, 40),
                 outline=LOGO_STROKE_COLOR,
                 width=4,
             )
             abbr = "".join(w[0] for w in away_team.split()[:2]).upper() or "A"
             draw_centered_text(draw, abbr, right_cx, slot_top + 94, FONT_LEAGUE, (255, 255, 255, 255))
 
-        draw_centered_text(draw, "VS", CARD_W // 2, slot_top + 95, FONT_VS, (255, 255, 255, 255))
+        # Larger VS centered cleanly between logos
+        draw_centered_text(draw, "VS", CARD_W // 2, slot_top + 82, FONT_VS, (255, 255, 255, 255))
+
+        # Team labels at bottom
         draw_centered_text(draw, home_team.upper()[:22], left_cx, 495, FONT_TEAM, (255, 255, 255, 255))
         draw_centered_text(draw, away_team.upper()[:22], right_cx, 495, FONT_TEAM, (255, 255, 255, 255))
     else:
@@ -468,7 +504,7 @@ def create_match_poster(
         draw_centered_text(draw, title_text, CARD_W // 2, 485, FONT_LEAGUE, (255, 255, 255, 255))
 
     # Bottom branding watermark ("SANIFY TV")
-    draw_centered_text(draw, BRANDING_TEXT.upper(), CARD_W // 2, CARD_H - 42, FONT_BRAND, (225, 232, 245, 175))
+    draw_centered_text(draw, BRANDING_TEXT.upper(), CARD_W // 2, CARD_H - 42, FONT_BRAND, (240, 245, 255, 200))
 
     os.makedirs(GENERATED_LOGOS_DIR, exist_ok=True)
     out_filename = f"{poster_key}.png"
@@ -625,3 +661,4 @@ def generate_m3u():
 
 if __name__ == "__main__":
     generate_m3u()
+       
