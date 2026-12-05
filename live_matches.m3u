@@ -1,17 +1,9 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Nottingham Forest vs Brighton" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_nottingham_forest_vs_brighton_live.png" group-title="FOOTBALL||🔴LIVE NOW", Nottingham Forest vs Brighton
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein1.m3u8
-#EXTINF:-1 tvg-name="Villarreal vs Real Sociedad - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_villarreal_vs_real_sociedad_live.png" group-title="FOOTBALL||🔴LIVE NOW", Villarreal vs Real Sociedad - Stream 1
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein3.m3u8
-#EXTINF:-1 tvg-name="Villarreal vs Real Sociedad - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_villarreal_vs_real_sociedad_live.png" group-title="FOOTBALL||🔴LIVE NOW", Villarreal vs Real Sociedad - Stream 2
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fziggos2.m3u8
 #EXTINF:-1 tvg-name="Maghreb Fès vs Al Hilal Omdurman" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_maghreb_f_s_vs_al_hilal_omdurman_live.png" group-title="FOOTBALL||🔴LIVE NOW", Maghreb Fès vs Al Hilal Omdurman
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein2.m3u8
 #EXTINF:-1 tvg-name="Napoli vs Lecce" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_napoli_vs_lecce_live.png" group-title="FOOTBALL||🔴LIVE NOW", Napoli vs Lecce
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Ftntsports2.m3u8
-#EXTINF:-1 tvg-name="Brentford vs Manchester City (Premier League) - Starts 02:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_brentford_vs_manchester_city_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Brentford vs Manchester City (Premier League) - Starts 02:00 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
-#EXTINF:-1 tvg-name="Barcelona vs Celta Vigo (La Liga) - Starts 02:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_barcelona_vs_celta_vigo_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Barcelona vs Celta Vigo (La Liga) - Starts 02:00 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
+#EXTINF:-1 tvg-name="Brentford vs Manchester City" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_brentford_vs_manchester_city_live.png" group-title="FOOTBALL||🔴LIVE NOW", Brentford vs Manchester City
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein1.m3u8
+#EXTINF:-1 tvg-name="Barcelona vs Celta Vigo" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_barcelona_vs_celta_vigo_live.png" group-title="FOOTBALL||🔴LIVE NOW", Barcelona vs Celta Vigo
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein3.m3u8
