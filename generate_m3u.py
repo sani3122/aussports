@@ -19,6 +19,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 BANGLADESH_TZ = pytz.timezone("Asia/Dhaka")
 
 GITHUB_RAW_BASE = "https://raw.githubusercontent.com/sani3122/aussports/main"
+BRANDING_TEXT = "SANIFY TV"
 
 FOOTBALL_JSON_LOCAL = "liveonsat_schedule_bd.json"
 CRICKET_JSON_LOCAL = "cricket_schedule_bd.json"
@@ -27,13 +28,6 @@ CHANNELS_TXT_LOCAL = "channels.txt"
 FOOTBALL_JSON_URL = f"{GITHUB_RAW_BASE}/liveonsat_schedule_bd.json"
 CRICKET_JSON_URL = f"{GITHUB_RAW_BASE}/cricket_schedule_bd.json"
 CHANNELS_TXT_URL = f"{GITHUB_RAW_BASE}/channels.txt"
-
-BG_IMAGE_LOCAL_CANDIDATES = [
-    Path("icons/file_0000000042cc6211bc7bbe8af441fc53.png"),
-]
-BG_IMAGE_URL = (
-    f"{GITHUB_RAW_BASE}/icons/file_0000000042cc6211bc7bbe8af441fc53.png"
-)
 
 FOOTBALL_ICON_FOLDERS = [
     "LaLiga",
@@ -50,7 +44,10 @@ CARD_W, CARD_H = 1280, 720
 LOGO_MAX_SIZE = (205, 205)
 LOGO_STROKE_WIDTH = 6
 LOGO_STROKE_COLOR = (255, 255, 255, 235)
-LOGO_SHADOW_COLOR = (0, 0, 0, 150)
+LOGO_SHADOW_COLOR = (0, 0, 0, 155)
+
+# Background color darkening factor (0.35 - 0.55 keeps rich hue while making logos pop)
+BG_DARKEN_FACTOR = 0.44
 
 # Group titles
 GROUP_LIVE_FOOTBALL = "FOOTBALL||🔴LIVE NOW"
@@ -61,8 +58,7 @@ GROUP_UPCOMING_CRICKET = "CRICKET||🔜UPCOMING EVENT"
 # Upcoming window (in hours) & loop video placeholder
 UPCOMING_WINDOW_HOURS = 5
 UPCOMING_SOON_STREAM_URL = (
-    "https://raw.githubusercontent.com/sani3122/aussports/refs/heads/main/icons/"
-    "lv_0_20261204064310%20(1)%20(1)%20(1).mp4"
+    "https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8"
 )
 UPCOMING_LOOP_STREAM = True
 
@@ -100,6 +96,7 @@ FONT_SPORT = load_font(22, bold=True)
 FONT_VS = load_font(42, bold=True)
 FONT_TEAM = load_font(34, bold=True)
 FONT_LEAGUE = load_font(40, bold=True)
+FONT_BRAND = load_font(18, bold=True)
 
 
 # ==================== LOADERS ====================
@@ -155,38 +152,7 @@ def fetch_channel_links() -> dict:
     return channel_map
 
 
-# ==================== IMAGE & LOGO PROCESSING ====================
-def get_background_image() -> Image.Image:
-    cache_key = "bg:poster"
-    if cache_key in IMAGE_CACHE and IMAGE_CACHE[cache_key] is not None:
-        return IMAGE_CACHE[cache_key].copy()
-
-    bg = None
-    for candidate in BG_IMAGE_LOCAL_CANDIDATES:
-        if candidate.exists():
-            try:
-                bg = Image.open(candidate).convert("RGBA")
-                break
-            except Exception:
-                pass
-
-    if bg is None:
-        try:
-            resp = requests.get(BG_IMAGE_URL, timeout=10)
-            if resp.status_code == 200:
-                bg = Image.open(BytesIO(resp.content)).convert("RGBA")
-        except Exception:
-            pass
-
-    if bg is None:
-        bg = Image.new("RGBA", (CARD_W, CARD_H), (18, 22, 36, 255))
-    else:
-        bg = bg.resize((CARD_W, CARD_H), Image.Resampling.LANCZOS)
-
-    IMAGE_CACHE[cache_key] = bg
-    return bg.copy()
-
-
+# ==================== LOGO & COLOR EXTRACTION ====================
 def build_candidate_filenames(team_name: str) -> list[str]:
     raw = re.sub(r"\s+", " ", (team_name or "").strip())
     if not raw:
@@ -249,6 +215,107 @@ def fetch_raw_logo_from_folders(team_name: str, folders: list[str]) -> Image.Ima
     return None
 
 
+def extract_dominant_dark_rgb(
+    logo: Image.Image | None,
+    fallback_rgb: tuple[int, int, int],
+    darken: float = BG_DARKEN_FACTOR,
+) -> tuple[int, int, int]:
+    """Extracts a vibrant/representative RGB color from a logo and darkens it for high contrast."""
+    if logo is None:
+        r, g, b = fallback_rgb
+        return (int(r * darken), int(g * darken), int(b * darken))
+
+    small = logo.copy().resize((64, 64), Image.Resampling.BILINEAR)
+    px = small.getdata()
+
+    best_score = -1.0
+    best_rgb = None
+    fallback_pool = []
+
+    for r, g, b, a in px:
+        if a < 140:
+            continue
+        fallback_pool.append((r, g, b))
+        mx = max(r, g, b)
+        mn = min(r, g, b)
+        sat = (mx - mn) / max(1, mx)
+        # Skip near-white or near-black pixels when picking team accent color
+        if mx < 35 or (sat < 0.22 and mx > 210):
+            continue
+        score = sat * 1.4 + (mx / 255.0) * 0.6
+        if score > best_score:
+            best_score = score
+            best_rgb = (r, g, b)
+
+    if best_rgb is None:
+        if fallback_pool:
+            avg_r = sum(c[0] for c in fallback_pool) // len(fallback_pool)
+            avg_g = sum(c[1] for c in fallback_pool) // len(fallback_pool)
+            avg_b = sum(c[2] for c in fallback_pool) // len(fallback_pool)
+            best_rgb = (avg_r, avg_g, avg_b)
+        else:
+            best_rgb = fallback_rgb
+
+    # Boost saturation slightly before darkening so split halves look rich and moody
+    r, g, b = best_rgb
+    avg = (r + g + b) / 3.0
+    r = max(0, min(255, avg + (r - avg) * 1.25))
+    g = max(0, min(255, avg + (g - avg) * 1.25))
+    b = max(0, min(255, avg + (b - avg) * 1.25))
+
+    return (
+        max(8, min(255, int(r * darken))),
+        max(8, min(255, int(g * darken))),
+        max(8, min(255, int(b * darken))),
+    )
+
+
+def build_split_team_background(
+    left_rgb: tuple[int, int, int],
+    right_rgb: tuple[int, int, int],
+) -> Image.Image:
+    """Creates a smooth dual-color dark split background with subtle vignette."""
+    canvas = Image.new("RGBA", (CARD_W, CARD_H), (12, 14, 22, 255))
+    grad = Image.new("RGBA", (CARD_W, CARD_H))
+    px = grad.load()
+
+    r1, g1, b1 = left_rgb
+    r2, g2, b2 = right_rgb
+
+    # Blend smoothly across the center 36% of the width (0.32 to 0.68)
+    blend_start = CARD_W * 0.32
+    blend_end = CARD_W * 0.68
+
+    for x in range(CARD_W):
+        if x <= blend_start:
+            t = 0.0
+        elif x >= blend_end:
+            t = 1.0
+        else:
+            raw_t = (x - blend_start) / (blend_end - blend_start)
+            # Smoothstep ease
+            t = raw_t * raw_t * (3.0 - 2.0 * raw_t)
+
+        base_r = r1 + (r2 - r1) * t
+        base_g = g1 + (g2 - g1) * t
+        base_b = b1 + (b2 - b1) * t
+
+        # Subtle center glow and edge vignette so text/logos pop cleanly
+        center_dist_x = abs((x / max(1, CARD_W - 1)) - 0.5) * 2.0
+        for y in range(CARD_H):
+            center_dist_y = abs((y / max(1, CARD_H - 1)) - 0.5) * 2.0
+            vignette = 1.0 - 0.28 * ((center_dist_x * 0.55 + center_dist_y * 0.65) ** 1.5)
+            px[x, y] = (
+                max(0, min(255, int(base_r * vignette))),
+                max(0, min(255, int(base_g * vignette))),
+                max(0, min(255, int(base_b * vignette))),
+                255,
+            )
+
+    canvas.alpha_composite(grad)
+    return canvas
+
+
 def apply_logo_stroke(
     logo: Image.Image,
     max_size: tuple[int, int] = LOGO_MAX_SIZE,
@@ -267,14 +334,12 @@ def apply_logo_stroke(
 
     alpha = img.split()[3]
 
-    # Soft drop shadow
     shadow_mask = Image.new("RGBA", (canvas_w, canvas_h), (0, 0, 0, 0))
     shadow_layer = Image.new("RGBA", img.size, shadow_color)
     shadow_mask.paste(shadow_layer, (pad, pad + 5), alpha)
     shadow_mask = shadow_mask.filter(ImageFilter.GaussianBlur(radius=5))
     result.alpha_composite(shadow_mask)
 
-    # Outer stroke ring using dilated alpha mask
     stroke_mask = Image.new("L", (canvas_w, canvas_h), 0)
     stroke_mask.paste(alpha, (pad, pad))
     if stroke_width > 0:
@@ -283,23 +348,18 @@ def apply_logo_stroke(
     stroke_layer = Image.new("RGBA", (canvas_w, canvas_h), stroke_color)
     result.paste(stroke_layer, (0, 0), stroke_mask)
 
-    # Foreground logo
     result.paste(img, (pad, pad), img)
     return result
 
 
-def get_styled_team_logo(team_name: str, sport: str) -> Image.Image | None:
-    if sport == "cricket":
-        # Strictly only icons/Cricket for cricket matches
-        folders = [CRICKET_ICON_FOLDER]
-    else:
-        # Football uses football folders only; never touches icons/Cricket
-        folders = FOOTBALL_ICON_FOLDERS
-
+def get_raw_and_styled_logo(team_name: str, sport: str) -> tuple[Image.Image | None, Image.Image | None]:
+    if not team_name:
+        return None, None
+    folders = [CRICKET_ICON_FOLDER] if sport == "cricket" else FOOTBALL_ICON_FOLDERS
     raw = fetch_raw_logo_from_folders(team_name, folders)
     if raw is None:
-        return None
-    return apply_logo_stroke(raw)
+        return None, None
+    return raw, apply_logo_stroke(raw)
 
 
 # ==================== POSTER RENDERER ====================
@@ -318,7 +378,23 @@ def create_match_poster(
     start_dt: datetime,
     poster_key: str,
 ) -> str:
-    card = get_background_image()
+    raw_home, home_logo = get_raw_and_styled_logo(home_team, sport)
+    raw_away, away_logo = get_raw_and_styled_logo(away_team, sport) if away_team else (None, None)
+
+    if sport == "cricket":
+        left_fallback = (22, 115, 62)
+        right_fallback = (165, 28, 42)
+    else:
+        left_fallback = (28, 74, 155)
+        right_fallback = (165, 32, 46)
+
+    left_rgb = extract_dominant_dark_rgb(raw_home, left_fallback)
+    if away_team:
+        right_rgb = extract_dominant_dark_rgb(raw_away, right_fallback)
+    else:
+        right_rgb = extract_dominant_dark_rgb(raw_home, right_fallback)
+
+    card = build_split_team_background(left_rgb, right_rgb)
     draw = ImageDraw.Draw(card)
 
     is_live = status == "LIVE"
@@ -338,9 +414,6 @@ def create_match_poster(
 
     # Sport label
     draw_centered_text(draw, sport.upper(), CARD_W // 2, 122, FONT_SPORT, (235, 240, 250, 225))
-
-    home_logo = get_styled_team_logo(home_team, sport)
-    away_logo = get_styled_team_logo(away_team, sport) if away_team else None
 
     if away_team:
         left_cx = int(CARD_W * 0.24)
@@ -384,7 +457,7 @@ def create_match_poster(
         draw_centered_text(draw, home_team.upper()[:22], left_cx, 495, FONT_TEAM, (255, 255, 255, 255))
         draw_centered_text(draw, away_team.upper()[:22], right_cx, 495, FONT_TEAM, (255, 255, 255, 255))
     else:
-        center_logo = home_logo or get_styled_team_logo(league, sport)
+        center_logo = home_logo
         if center_logo:
             card.paste(
                 center_logo,
@@ -393,6 +466,9 @@ def create_match_poster(
             )
         title_text = (home_team or league).upper()[:30]
         draw_centered_text(draw, title_text, CARD_W // 2, 485, FONT_LEAGUE, (255, 255, 255, 255))
+
+    # Bottom branding watermark ("SANIFY TV")
+    draw_centered_text(draw, BRANDING_TEXT.upper(), CARD_W // 2, CARD_H - 42, FONT_BRAND, (225, 232, 245, 175))
 
     os.makedirs(GENERATED_LOGOS_DIR, exist_ok=True)
     out_filename = f"{poster_key}.png"
