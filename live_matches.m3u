@@ -28,3 +28,6 @@ https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stre
 #EXTINF:-1 tvg-name="Villarreal vs Real Sociedad (La Liga) - Starts 23:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_villarreal_vs_real_sociedad_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Villarreal vs Real Sociedad (La Liga) - Starts 23:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
+#EXTINF:-1 tvg-name="Maghreb Fès vs Al Hilal Omdurman (UEFA Champions League) - Starts 01:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_maghreb_f_s_vs_al_hilal_omdurman_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Maghreb Fès vs Al Hilal Omdurman (UEFA Champions League) - Starts 01:00 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
