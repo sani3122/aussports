@@ -1,47 +1,6 @@
 [
   {
     "Date": "2026-12-05",
-    "Start_Time": "21:00",
-    "End_Time": "23:30",
-    "League": "Premier League",
-    "Matchup": "Aston Villa vs Crystal Palace",
-    "Services": [
-      "Hub Premier 2"
-    ]
-  },
-  {
-    "Date": "2026-12-05",
-    "Start_Time": "21:00",
-    "End_Time": "23:30",
-    "League": "Premier League",
-    "Matchup": "Bournemouth vs Hull City",
-    "Services": [
-      "Hub Premier 3"
-    ]
-  },
-  {
-    "Date": "2026-12-05",
-    "Start_Time": "21:00",
-    "End_Time": "23:30",
-    "League": "Premier League",
-    "Matchup": "Leeds United vs Ipswich Town",
-    "Services": [
-      "Hub Premier 4"
-    ]
-  },
-  {
-    "Date": "2026-12-05",
-    "Start_Time": "21:00",
-    "End_Time": "23:30",
-    "League": "Premier League",
-    "Matchup": "Manchester United vs Coventry City",
-    "Services": [
-      "Hub Premier 1",
-      "Hub Premier 5"
-    ]
-  },
-  {
-    "Date": "2026-12-05",
     "Start_Time": "23:30",
     "End_Time": "02:00",
     "League": "Premier League",
