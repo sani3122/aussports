@@ -21,21 +21,7 @@ BANGLADESH_TZ = pytz.timezone("Asia/Dhaka")
 # 👇 ADD YOUR ALLOWED TEAMS HERE (Case-insensitive)
 # Only matches involving at least ONE team in this list will be saved.
 # Leave empty [] if you want to scrape ALL teams.
-ALLOWED_TEAMS = [
-    "Bangladesh",
-    "India",
-    "Australia",
-    "England",
-    "Pakistan",
-    "South Africa",
-    "New Zealand",
-    "Sri Lanka",
-    "West Indies",
-    "Afghanistan",
-    # Add franchise/league teams below whenever you want:
-    # "Sharjah Warriors",
-    # "MI Emirates",
-]
+ALLOWED_TEAMS = []
 
 # Set TIME_RANGE_HOURS_AFTER = None to include ALL upcoming fixtures on the page
 TIME_RANGE_HOURS_BEFORE = 6
