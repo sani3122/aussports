@@ -1,17 +1,5 @@
 [
   {
-    "Date": "2026-12-05",
-    "Start_Time": "20:30",
-    "End_Time": "00:30",
-    "League": "International League T20",
-    "Matchup": "Abu Dhabi Knight Riders vs Gulf Giants",
-    "Services": [
-      "TNT Sports",
-      "HBO Max",
-      "TNT Sports 10"
-    ]
-  },
-  {
     "Date": "2026-12-06",
     "Start_Time": "16:00",
     "End_Time": "20:00",
@@ -237,6 +225,73 @@
     "End_Time": "10:00",
     "League": "Women's T20",
     "Matchup": "New Zealand Women vs Bangladesh Women",
+    "Services": [
+      "TNT Sports",
+      "HBO Max",
+      "TNT Sports 3"
+    ]
+  },
+  {
+    "Date": "2026-12-12",
+    "Start_Time": "08:20",
+    "End_Time": "16:20",
+    "League": "Test Match Cricket",
+    "Matchup": "Australia vs New Zealand",
+    "Services": [
+      "TNT Sports",
+      "HBO Max",
+      "TNT Sports 1"
+    ]
+  },
+  {
+    "Date": "2026-12-12",
+    "Start_Time": "14:00",
+    "End_Time": "22:00",
+    "League": "Test Match Cricket",
+    "Matchup": "South Africa Women vs India Women",
+    "Services": [
+      "Sky Sports Cricket",
+      "Sky Sports"
+    ]
+  },
+  {
+    "Date": "2026-12-12",
+    "Start_Time": "15:10",
+    "End_Time": "19:10",
+    "League": "Big Bash League",
+    "Matchup": "Melbourne Renegades vs Perth Scorchers",
+    "Services": [
+      "Sky Sports Cricket"
+    ]
+  },
+  {
+    "Date": "2026-12-12",
+    "Start_Time": "18:30",
+    "End_Time": "22:30",
+    "League": "Twenty20 International",
+    "Matchup": "South Africa vs Bangladesh",
+    "Services": [
+      "Sky Sports Cricket"
+    ]
+  },
+  {
+    "Date": "2026-12-12",
+    "Start_Time": "20:30",
+    "End_Time": "00:30",
+    "League": "International League T20",
+    "Matchup": "Abu Dhabi Knight Riders vs Desert Vipers",
+    "Services": [
+      "TNT Sports",
+      "HBO Max",
+      "TNT Sports 3"
+    ]
+  },
+  {
+    "Date": "2026-12-13",
+    "Start_Time": "04:30",
+    "End_Time": "08:30",
+    "League": "Women's T20",
+    "Matchup": "West Indies Women vs Pakistan Women",
     "Services": [
       "TNT Sports",
       "HBO Max",
