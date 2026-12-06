@@ -1,10 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="AC Milan vs Parma - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_ac_milan_vs_parma_live.png" group-title="FOOTBALL||🔴LIVE NOW", AC Milan vs Parma - Stream 1
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Ftntsports2.m3u8
-#EXTINF:-1 tvg-name="AC Milan vs Parma - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_ac_milan_vs_parma_live.png" group-title="FOOTBALL||🔴LIVE NOW", AC Milan vs Parma - Stream 2
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fziggos2.m3u8
-#EXTINF:-1 tvg-name="Marseille vs Nice" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_marseille_vs_nice_live.png" group-title="FOOTBALL||🔴LIVE NOW", Marseille vs Nice
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein3.m3u8
 #EXTINF:-1 tvg-name="Atletico Madrid vs Real Betis - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_atletico_madrid_vs_real_betis_live.png" group-title="FOOTBALL||🔴LIVE NOW", Atletico Madrid vs Real Betis - Stream 1
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein1.m3u8
 #EXTINF:-1 tvg-name="Atletico Madrid vs Real Betis - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_atletico_madrid_vs_real_betis_live.png" group-title="FOOTBALL||🔴LIVE NOW", Atletico Madrid vs Real Betis - Stream 2
