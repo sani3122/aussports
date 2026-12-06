@@ -1,7 +1,7 @@
 [
   {
     "Date": "2026-12-06",
-    "Start_Time": "16:00",
+    "Start_Time": "15:30",
     "End_Time": "20:00",
     "League": "International League T20",
     "Matchup": "MI Emirates vs Sharjah Warriors",
@@ -14,7 +14,7 @@
   },
   {
     "Date": "2026-12-06",
-    "Start_Time": "20:30",
+    "Start_Time": "20:00",
     "End_Time": "00:30",
     "League": "International League T20",
     "Matchup": "Dubai Capitals vs Desert Vipers",
@@ -26,7 +26,7 @@
   },
   {
     "Date": "2026-12-07",
-    "Start_Time": "17:30",
+    "Start_Time": "17:00",
     "End_Time": "01:30",
     "League": "One Day International",
     "Matchup": "South Africa vs Bangladesh",
@@ -38,7 +38,7 @@
   },
   {
     "Date": "2026-12-07",
-    "Start_Time": "20:30",
+    "Start_Time": "20:00",
     "End_Time": "00:30",
     "League": "International League T20",
     "Matchup": "Gulf Giants vs MI Emirates",
@@ -51,7 +51,7 @@
   },
   {
     "Date": "2026-12-08",
-    "Start_Time": "20:30",
+    "Start_Time": "20:00",
     "End_Time": "00:30",
     "League": "International League T20",
     "Matchup": "Dubai Capitals vs Sharjah Warriors",
@@ -64,7 +64,7 @@
   },
   {
     "Date": "2026-12-09",
-    "Start_Time": "04:30",
+    "Start_Time": "04:00",
     "End_Time": "08:30",
     "League": "Women's T20",
     "Matchup": "West Indies Women vs Pakistan Women",
@@ -76,7 +76,7 @@
   },
   {
     "Date": "2026-12-09",
-    "Start_Time": "08:20",
+    "Start_Time": "07:50",
     "End_Time": "16:20",
     "League": "Test Match Cricket",
     "Matchup": "Australia vs New Zealand",
@@ -88,7 +88,7 @@
   },
   {
     "Date": "2026-12-09",
-    "Start_Time": "14:00",
+    "Start_Time": "13:30",
     "End_Time": "22:00",
     "League": "Test Match Cricket",
     "Matchup": "South Africa Women vs India Women",
@@ -100,7 +100,7 @@
   },
   {
     "Date": "2026-12-09",
-    "Start_Time": "20:30",
+    "Start_Time": "20:00",
     "End_Time": "00:30",
     "League": "International League T20",
     "Matchup": "Sharjah Warriors vs Abu Dhabi Knight Riders",
@@ -113,7 +113,7 @@
   },
   {
     "Date": "2026-12-10",
-    "Start_Time": "08:20",
+    "Start_Time": "07:50",
     "End_Time": "16:20",
     "League": "Test Match Cricket",
     "Matchup": "Australia vs New Zealand",
@@ -125,7 +125,7 @@
   },
   {
     "Date": "2026-12-10",
-    "Start_Time": "09:00",
+    "Start_Time": "08:30",
     "End_Time": "13:00",
     "League": "Women's T20",
     "Matchup": "New Zealand Women vs Bangladesh Women",
@@ -137,7 +137,7 @@
   },
   {
     "Date": "2026-12-10",
-    "Start_Time": "14:00",
+    "Start_Time": "13:30",
     "End_Time": "22:00",
     "League": "Test Match Cricket",
     "Matchup": "South Africa Women vs India Women",
@@ -149,7 +149,7 @@
   },
   {
     "Date": "2026-12-10",
-    "Start_Time": "20:30",
+    "Start_Time": "20:00",
     "End_Time": "00:30",
     "League": "International League T20",
     "Matchup": "Dubai Capitals vs Gulf Giants",
@@ -161,7 +161,7 @@
   },
   {
     "Date": "2026-12-10",
-    "Start_Time": "22:00",
+    "Start_Time": "21:30",
     "End_Time": "02:00",
     "League": "Twenty20 International",
     "Matchup": "South Africa vs Bangladesh",
@@ -173,7 +173,7 @@
   },
   {
     "Date": "2026-12-11",
-    "Start_Time": "04:30",
+    "Start_Time": "04:00",
     "End_Time": "08:30",
     "League": "Women's T20",
     "Matchup": "West Indies Women vs Pakistan Women",
@@ -186,7 +186,7 @@
   },
   {
     "Date": "2026-12-11",
-    "Start_Time": "08:20",
+    "Start_Time": "07:50",
     "End_Time": "16:20",
     "League": "Test Match Cricket",
     "Matchup": "Australia vs New Zealand",
@@ -198,7 +198,7 @@
   },
   {
     "Date": "2026-12-11",
-    "Start_Time": "14:00",
+    "Start_Time": "13:30",
     "End_Time": "22:00",
     "League": "Test Match Cricket",
     "Matchup": "South Africa Women vs India Women",
@@ -209,7 +209,7 @@
   },
   {
     "Date": "2026-12-11",
-    "Start_Time": "20:30",
+    "Start_Time": "20:00",
     "End_Time": "00:30",
     "League": "International League T20",
     "Matchup": "Sharjah Warriors vs MI Emirates",
@@ -221,7 +221,7 @@
   },
   {
     "Date": "2026-12-12",
-    "Start_Time": "06:00",
+    "Start_Time": "05:30",
     "End_Time": "10:00",
     "League": "Women's T20",
     "Matchup": "New Zealand Women vs Bangladesh Women",
@@ -233,7 +233,7 @@
   },
   {
     "Date": "2026-12-12",
-    "Start_Time": "08:20",
+    "Start_Time": "07:50",
     "End_Time": "16:20",
     "League": "Test Match Cricket",
     "Matchup": "Australia vs New Zealand",
@@ -245,7 +245,7 @@
   },
   {
     "Date": "2026-12-12",
-    "Start_Time": "14:00",
+    "Start_Time": "13:30",
     "End_Time": "22:00",
     "League": "Test Match Cricket",
     "Matchup": "South Africa Women vs India Women",
@@ -256,7 +256,7 @@
   },
   {
     "Date": "2026-12-12",
-    "Start_Time": "15:10",
+    "Start_Time": "14:40",
     "End_Time": "19:10",
     "League": "Big Bash League",
     "Matchup": "Melbourne Renegades vs Perth Scorchers",
@@ -266,7 +266,7 @@
   },
   {
     "Date": "2026-12-12",
-    "Start_Time": "18:30",
+    "Start_Time": "18:00",
     "End_Time": "22:30",
     "League": "Twenty20 International",
     "Matchup": "South Africa vs Bangladesh",
@@ -276,7 +276,7 @@
   },
   {
     "Date": "2026-12-12",
-    "Start_Time": "20:30",
+    "Start_Time": "20:00",
     "End_Time": "00:30",
     "League": "International League T20",
     "Matchup": "Abu Dhabi Knight Riders vs Desert Vipers",
@@ -288,7 +288,7 @@
   },
   {
     "Date": "2026-12-13",
-    "Start_Time": "04:30",
+    "Start_Time": "04:00",
     "End_Time": "08:30",
     "League": "Women's T20",
     "Matchup": "West Indies Women vs Pakistan Women",
