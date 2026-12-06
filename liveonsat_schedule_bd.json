@@ -1,7 +1,7 @@
 [
   {
     "Date": "2026-12-06",
-    "Start_Time": "18:15",
+    "Start_Time": "17:45",
     "End_Time": "20:45",
     "League": "FA Cup",
     "Matchup": "Salisbury - Blackpool",
@@ -15,7 +15,7 @@
   },
   {
     "Date": "2026-12-06",
-    "Start_Time": "19:00",
+    "Start_Time": "18:30",
     "End_Time": "21:30",
     "League": "La Liga",
     "Matchup": "Osasuna vs Elche",
@@ -76,7 +76,7 @@
   },
   {
     "Date": "2026-12-06",
-    "Start_Time": "20:00",
+    "Start_Time": "19:30",
     "End_Time": "22:30",
     "League": "Premier League",
     "Matchup": "Everton - Fulham",
@@ -88,7 +88,7 @@
   },
   {
     "Date": "2026-12-06",
-    "Start_Time": "20:00",
+    "Start_Time": "19:30",
     "End_Time": "22:30",
     "League": "Serie A",
     "Matchup": "Lazio - Atalanta",
@@ -100,7 +100,7 @@
   },
   {
     "Date": "2026-12-06",
-    "Start_Time": "20:00",
+    "Start_Time": "19:30",
     "End_Time": "22:30",
     "League": "Premier League",
     "Matchup": "Everton vs Fulham",
@@ -150,7 +150,7 @@
   },
   {
     "Date": "2026-12-06",
-    "Start_Time": "20:00",
+    "Start_Time": "19:30",
     "End_Time": "22:30",
     "League": "Serie A",
     "Matchup": "Lazio vs Atalanta",
@@ -206,7 +206,7 @@
   },
   {
     "Date": "2026-12-06",
-    "Start_Time": "20:30",
+    "Start_Time": "20:00",
     "End_Time": "23:00",
     "League": "Bundesliga",
     "Matchup": "Schalke 04 - Borussia Dortmund",
@@ -221,7 +221,7 @@
   },
   {
     "Date": "2026-12-06",
-    "Start_Time": "20:30",
+    "Start_Time": "20:00",
     "End_Time": "23:00",
     "League": "FA Cup",
     "Matchup": "Fylde - Luton Town",
@@ -233,7 +233,7 @@
   },
   {
     "Date": "2026-12-06",
-    "Start_Time": "20:30",
+    "Start_Time": "20:00",
     "End_Time": "23:00",
     "League": "Bundesliga",
     "Matchup": "Schalke 04 vs Borussia Dortmund",
@@ -287,7 +287,7 @@
   },
   {
     "Date": "2026-12-06",
-    "Start_Time": "21:15",
+    "Start_Time": "20:45",
     "End_Time": "23:45",
     "League": "FA Cup",
     "Matchup": "Crewe Alexandra - Plymouth Argyle",
@@ -299,7 +299,7 @@
   },
   {
     "Date": "2026-12-06",
-    "Start_Time": "21:15",
+    "Start_Time": "20:45",
     "End_Time": "23:45",
     "League": "La Liga",
     "Matchup": "Athletic Bilbao vs Real Madrid",
@@ -368,7 +368,7 @@
   },
   {
     "Date": "2026-12-06",
-    "Start_Time": "21:15",
+    "Start_Time": "20:45",
     "End_Time": "23:45",
     "League": "La Liga",
     "Matchup": "Castellón vs Almería",
@@ -385,7 +385,7 @@
   },
   {
     "Date": "2026-12-06",
-    "Start_Time": "22:00",
+    "Start_Time": "21:30",
     "End_Time": "00:30",
     "League": "UEFA Champions League",
     "Matchup": "Horoya vs Pyramids",
@@ -395,7 +395,7 @@
   },
   {
     "Date": "2026-12-06",
-    "Start_Time": "22:00",
+    "Start_Time": "21:30",
     "End_Time": "00:30",
     "League": "UEFA Champions League",
     "Matchup": "Colombe vs Simba",
@@ -405,7 +405,7 @@
   },
   {
     "Date": "2026-12-06",
-    "Start_Time": "22:00",
+    "Start_Time": "21:30",
     "End_Time": "00:30",
     "League": "UEFA Champions League",
     "Matchup": "Wiliete vs Petro de Luanda",
@@ -415,7 +415,7 @@
   },
   {
     "Date": "2026-12-06",
-    "Start_Time": "22:30",
+    "Start_Time": "22:00",
     "End_Time": "01:00",
     "League": "Premier League",
     "Matchup": "Tottenham Hotspur - Arsenal FC",
@@ -428,7 +428,7 @@
   },
   {
     "Date": "2026-12-06",
-    "Start_Time": "22:30",
+    "Start_Time": "22:00",
     "End_Time": "01:00",
     "League": "Premier League",
     "Matchup": "Tottenham Hotspur vs Arsenal",
@@ -512,7 +512,7 @@
   },
   {
     "Date": "2026-12-06",
-    "Start_Time": "23:00",
+    "Start_Time": "22:30",
     "End_Time": "01:30",
     "League": "Serie A",
     "Matchup": "Juventus - Udinese",
@@ -524,7 +524,7 @@
   },
   {
     "Date": "2026-12-06",
-    "Start_Time": "23:00",
+    "Start_Time": "22:30",
     "End_Time": "01:30",
     "League": "Serie A",
     "Matchup": "Juventus vs Udinese",
@@ -584,7 +584,7 @@
   },
   {
     "Date": "2026-12-06",
-    "Start_Time": "23:30",
+    "Start_Time": "23:00",
     "End_Time": "02:00",
     "League": "FA Cup",
     "Matchup": "Plymouth Parkway - Barnet",
@@ -598,7 +598,7 @@
   },
   {
     "Date": "2026-12-06",
-    "Start_Time": "23:30",
+    "Start_Time": "23:00",
     "End_Time": "02:00",
     "League": "La Liga",
     "Matchup": "Getafe vs Valencia",
@@ -660,7 +660,7 @@
   },
   {
     "Date": "2026-12-06",
-    "Start_Time": "23:30",
+    "Start_Time": "23:00",
     "End_Time": "02:00",
     "League": "La Liga",
     "Matchup": "Sporting Gijón vs Granada",
@@ -677,7 +677,7 @@
   },
   {
     "Date": "2026-12-06",
-    "Start_Time": "23:30",
+    "Start_Time": "23:00",
     "End_Time": "02:00",
     "League": "La Liga",
     "Matchup": "Ceuta vs Albacete",
@@ -689,7 +689,7 @@
   },
   {
     "Date": "2026-12-07",
-    "Start_Time": "01:00",
+    "Start_Time": "00:30",
     "End_Time": "03:30",
     "League": "UEFA Champions League",
     "Matchup": "Nouadhibou vs Espérance ST",
@@ -699,7 +699,7 @@
   },
   {
     "Date": "2026-12-07",
-    "Start_Time": "01:00",
+    "Start_Time": "00:30",
     "End_Time": "03:30",
     "League": "Brazilian Série A",
     "Matchup": "Grêmio vs Palmeiras",
@@ -712,7 +712,7 @@
   },
   {
     "Date": "2026-12-07",
-    "Start_Time": "01:45",
+    "Start_Time": "01:15",
     "End_Time": "04:15",
     "League": "Serie A",
     "Matchup": "AC Milan - Parma",
@@ -725,7 +725,7 @@
   },
   {
     "Date": "2026-12-07",
-    "Start_Time": "01:45",
+    "Start_Time": "01:15",
     "End_Time": "04:15",
     "League": "Ligue 1",
     "Matchup": "Olympique Marseille - Nice",
@@ -738,7 +738,7 @@
   },
   {
     "Date": "2026-12-07",
-    "Start_Time": "01:45",
+    "Start_Time": "01:15",
     "End_Time": "04:15",
     "League": "Serie A",
     "Matchup": "AC Milan vs Parma",
@@ -799,7 +799,7 @@
   },
   {
     "Date": "2026-12-07",
-    "Start_Time": "01:45",
+    "Start_Time": "01:15",
     "End_Time": "04:15",
     "League": "Ligue 1",
     "Matchup": "Marseille vs Nice",
@@ -843,7 +843,7 @@
   },
   {
     "Date": "2026-12-07",
-    "Start_Time": "02:00",
+    "Start_Time": "01:30",
     "End_Time": "04:30",
     "League": "La Liga",
     "Matchup": "Atletico Madrid vs Real Betis",
@@ -918,7 +918,7 @@
   },
   {
     "Date": "2026-12-07",
-    "Start_Time": "02:00",
+    "Start_Time": "01:30",
     "End_Time": "04:30",
     "League": "La Liga",
     "Matchup": "Girona vs Real Valladolid",
@@ -932,7 +932,7 @@
   },
   {
     "Date": "2026-12-07",
-    "Start_Time": "03:00",
+    "Start_Time": "02:30",
     "End_Time": "05:30",
     "League": "La Liga",
     "Matchup": "River Plate vs Independiente",
@@ -951,7 +951,7 @@
   },
   {
     "Date": "2026-12-07",
-    "Start_Time": "19:45",
+    "Start_Time": "19:15",
     "End_Time": "22:15",
     "League": "UEFA Champions League",
     "Matchup": "Pakhtakor vs Tractor Sazi",
@@ -964,7 +964,7 @@
   },
   {
     "Date": "2026-12-07",
-    "Start_Time": "21:15",
+    "Start_Time": "20:45",
     "End_Time": "23:45",
     "League": "La Liga",
     "Matchup": "Burgos vs Cádiz",
@@ -975,7 +975,7 @@
   },
   {
     "Date": "2026-12-07",
-    "Start_Time": "22:00",
+    "Start_Time": "21:30",
     "End_Time": "00:30",
     "League": "UEFA Champions League",
     "Matchup": "Al Qadisiyah vs Al Shamal",
@@ -988,7 +988,7 @@
   },
   {
     "Date": "2026-12-07",
-    "Start_Time": "22:00",
+    "Start_Time": "21:30",
     "End_Time": "00:30",
     "League": "UEFA Champions League",
     "Matchup": "Al Wasl vs Al Ittihad",
@@ -1001,7 +1001,7 @@
   },
   {
     "Date": "2026-12-07",
-    "Start_Time": "23:30",
+    "Start_Time": "23:00",
     "End_Time": "02:00",
     "League": "La Liga",
     "Matchup": "Córdoba vs Las Palmas",
@@ -1013,8 +1013,8 @@
     ]
   },
   {
-    "Date": "2026-12-08",
-    "Start_Time": "00:15",
+    "Date": "2026-12-07",
+    "Start_Time": "23:45",
     "End_Time": "02:45",
     "League": "UEFA Champions League",
     "Matchup": "Esteghlal Tehran vs Neftchi",
@@ -1025,8 +1025,8 @@
     ]
   },
   {
-    "Date": "2026-12-08",
-    "Start_Time": "00:15",
+    "Date": "2026-12-07",
+    "Start_Time": "23:45",
     "End_Time": "02:45",
     "League": "UEFA Champions League",
     "Matchup": "Al Hilal vs Al Ain",
@@ -1039,8 +1039,8 @@
     ]
   },
   {
-    "Date": "2026-12-08",
-    "Start_Time": "00:15",
+    "Date": "2026-12-07",
+    "Start_Time": "23:45",
     "End_Time": "02:45",
     "League": "UEFA Champions League",
     "Matchup": "Al Sadd vs Air Force Club",
@@ -1053,7 +1053,7 @@
   },
   {
     "Date": "2026-12-08",
-    "Start_Time": "01:30",
+    "Start_Time": "01:00",
     "End_Time": "04:00",
     "League": "FA Cup",
     "Matchup": "Guiseley - Notts County",
@@ -1067,7 +1067,7 @@
   },
   {
     "Date": "2026-12-08",
-    "Start_Time": "02:00",
+    "Start_Time": "01:30",
     "End_Time": "04:30",
     "League": "La Liga",
     "Matchup": "Sevilla vs Málaga",
@@ -1111,7 +1111,7 @@
   },
   {
     "Date": "2026-12-08",
-    "Start_Time": "23:45",
+    "Start_Time": "23:15",
     "End_Time": "02:15",
     "League": "UEFA Champions League",
     "Matchup": "Villarreal - Sabah",
@@ -1125,7 +1125,7 @@
   },
   {
     "Date": "2026-12-08",
-    "Start_Time": "23:45",
+    "Start_Time": "23:15",
     "End_Time": "02:15",
     "League": "UEFA Champions League",
     "Matchup": "Viking - Feyenoord",
@@ -1137,7 +1137,7 @@
   },
   {
     "Date": "2026-12-09",
-    "Start_Time": "02:00",
+    "Start_Time": "01:30",
     "End_Time": "04:30",
     "League": "UEFA Champions League",
     "Matchup": "Manchester United - RB Leipzig",
@@ -1149,7 +1149,7 @@
   },
   {
     "Date": "2026-12-09",
-    "Start_Time": "02:00",
+    "Start_Time": "01:30",
     "End_Time": "04:30",
     "League": "UEFA Champions League",
     "Matchup": "Bayern München - Slavia Praha",
@@ -1162,7 +1162,7 @@
   },
   {
     "Date": "2026-12-09",
-    "Start_Time": "02:00",
+    "Start_Time": "01:30",
     "End_Time": "04:30",
     "League": "UEFA Champions League",
     "Matchup": "FC Barcelona - Manchester City",
@@ -1176,7 +1176,7 @@
   },
   {
     "Date": "2026-12-09",
-    "Start_Time": "02:00",
+    "Start_Time": "01:30",
     "End_Time": "04:30",
     "League": "UEFA Champions League",
     "Matchup": "Roma - Sporting CP",
@@ -1189,7 +1189,7 @@
   },
   {
     "Date": "2026-12-09",
-    "Start_Time": "02:00",
+    "Start_Time": "01:30",
     "End_Time": "04:30",
     "League": "UEFA Champions League",
     "Matchup": "Aston Villa - PSG",
@@ -1201,7 +1201,7 @@
   },
   {
     "Date": "2026-12-09",
-    "Start_Time": "02:00",
+    "Start_Time": "01:30",
     "End_Time": "04:30",
     "League": "UEFA Champions League",
     "Matchup": "Napoli - Club Brugge",
@@ -1213,7 +1213,7 @@
   },
   {
     "Date": "2026-12-09",
-    "Start_Time": "02:00",
+    "Start_Time": "01:30",
     "End_Time": "04:30",
     "League": "UEFA Champions League",
     "Matchup": "AEK Athens - Galatasaray",
