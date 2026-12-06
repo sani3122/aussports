@@ -15,6 +15,29 @@
   },
   {
     "Date": "2026-12-06",
+    "Start_Time": "17:45",
+    "End_Time": "20:45",
+    "League": "FA Cup",
+    "Matchup": "Salisbury vs Blackpool",
+    "Services": [
+      "Arena Premium 1 Slovenija",
+      "Arena Sport 5 Hrvatska HD",
+      "BBC iPlayer",
+      "BBC iPlayer 4K",
+      "BBC Sport",
+      "BBC Sport Website",
+      "BBC Two HD",
+      "HBO Max",
+      "Megogo Futbol 4",
+      "Nova Sport 1 Czech HD",
+      "Stan Sport Australia",
+      "TNT Sports 2 HD",
+      "TSN Malta 8 HD",
+      "V Sport 3 Norge HD"
+    ]
+  },
+  {
+    "Date": "2026-12-06",
     "Start_Time": "18:30",
     "End_Time": "21:30",
     "League": "La Liga",
@@ -287,6 +310,23 @@
   },
   {
     "Date": "2026-12-06",
+    "Start_Time": "20:00",
+    "End_Time": "23:00",
+    "League": "FA Cup",
+    "Matchup": "Fylde vs Luton Town",
+    "Services": [
+      "Arena Sport 5 Hrvatska HD",
+      "Cytavision Sports 6 HD",
+      "HBO Max",
+      "Megogo Futbol 5",
+      "Nova Sport 2 Czech HD",
+      "Stan Sport Australia",
+      "TNT Sports 1 HD",
+      "TSN Malta 7 HD"
+    ]
+  },
+  {
+    "Date": "2026-12-06",
     "Start_Time": "20:45",
     "End_Time": "23:45",
     "League": "FA Cup",
@@ -364,6 +404,22 @@
       "ViaPlay Norge HD",
       "Ziggo Sport 1 HD",
       "Zor TV Uzbekistan"
+    ]
+  },
+  {
+    "Date": "2026-12-06",
+    "Start_Time": "20:45",
+    "End_Time": "23:45",
+    "League": "FA Cup",
+    "Matchup": "Crewe Alexandra vs Plymouth Argyle",
+    "Services": [
+      "Arena Sport 8 Hrvatska HD",
+      "HBO Max",
+      "Megogo Futbol 7",
+      "Stan Sport Australia",
+      "Tabii Spor 1",
+      "TNT Sports 2 HD",
+      "TSN Malta 8 HD"
     ]
   },
   {
@@ -656,6 +712,23 @@
       "TV2 Play Norge",
       "ViaPlay Norge HD",
       "Ziggo Sport 4"
+    ]
+  },
+  {
+    "Date": "2026-12-06",
+    "Start_Time": "23:00",
+    "End_Time": "02:00",
+    "League": "FA Cup",
+    "Matchup": "Plymouth Parkway vs Barnet",
+    "Services": [
+      "Arena Sport 8 Hrvatska HD",
+      "HBO Max",
+      "Megogo Futbol 5",
+      "Nova Sport 2 Czech HD",
+      "Stan Sport Australia",
+      "TNT Sports 1 HD",
+      "TSN Malta 1 HD",
+      "V Sport 3 Norge HD"
     ]
   },
   {
@@ -1063,6 +1136,22 @@
       "SN World",
       "SN NOW",
       "Sportsnet+"
+    ]
+  },
+  {
+    "Date": "2026-12-08",
+    "Start_Time": "01:00",
+    "End_Time": "04:00",
+    "League": "FA Cup",
+    "Matchup": "Guiseley vs Notts County",
+    "Services": [
+      "Arena Sport 1 Srbija HD",
+      "Arena Sport 2 Slovenija HD",
+      "Cytavision Sports 6 HD",
+      "HBO Max",
+      "Stan Sport Australia",
+      "TNT Sports 1 HD",
+      "TSN Malta 6 HD"
     ]
   },
   {
