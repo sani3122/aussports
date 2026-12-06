@@ -1,12 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Everton vs Fulham - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_everton_vs_fulham_live.png" group-title="FOOTBALL||🔴LIVE NOW", Everton vs Fulham - Stream 1
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein5.m3u8
-#EXTINF:-1 tvg-name="Everton vs Fulham - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_everton_vs_fulham_live.png" group-title="FOOTBALL||🔴LIVE NOW", Everton vs Fulham - Stream 2
-https://novanetwork.satlabscloud.com.br/ESPN2_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
-#EXTINF:-1 tvg-name="Lazio vs Atalanta - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_lazio_vs_atalanta_live.png" group-title="FOOTBALL||🔴LIVE NOW", Lazio vs Atalanta - Stream 1
-https://novanetwork.satlabscloud.com.br/ESPN4_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
-#EXTINF:-1 tvg-name="Lazio vs Atalanta - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_lazio_vs_atalanta_live.png" group-title="FOOTBALL||🔴LIVE NOW", Lazio vs Atalanta - Stream 2
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fziggos2.m3u8
 #EXTINF:-1 tvg-name="Schalke 04 vs Borussia Dortmund" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_schalke_04_vs_borussia_dortmund_live.png" group-title="FOOTBALL||🔴LIVE NOW", Schalke 04 vs Borussia Dortmund
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbeinspf1.m3u8
 #EXTINF:-1 tvg-name="Athletic Bilbao vs Real Madrid - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_athletic_bilbao_vs_real_madrid_live.png" group-title="FOOTBALL||🔴LIVE NOW", Athletic Bilbao vs Real Madrid - Stream 1
@@ -21,9 +13,8 @@ https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubuserco
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein1.m3u8
 #EXTINF:-1 tvg-name="Tottenham Hotspur vs Arsenal - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_tottenham_hotspur_vs_arsenal_live.png" group-title="FOOTBALL||🔴LIVE NOW", Tottenham Hotspur vs Arsenal - Stream 2
 https://novanetwork.satlabscloud.com.br/ESPN_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
-#EXTINF:-1 tvg-name="Juventus vs Udinese (Serie A) - Starts 22:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_juventus_vs_udinese_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Juventus vs Udinese (Serie A) - Starts 22:30 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
+#EXTINF:-1 tvg-name="Juventus vs Udinese" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_juventus_vs_udinese_live.png" group-title="FOOTBALL||🔴LIVE NOW", Juventus vs Udinese
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fziggos2.m3u8
 #EXTINF:-1 tvg-name="Getafe vs Valencia (La Liga) - Starts 23:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_getafe_vs_valencia_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Getafe vs Valencia (La Liga) - Starts 23:00 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
