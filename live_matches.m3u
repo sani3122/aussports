@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Nouadhibou vs Espérance ST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_nouadhibou_vs_esp_rance_st_live.png" group-title="FOOTBALL||🔴LIVE NOW", Nouadhibou vs Espérance ST
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein2.m3u8
-#EXTINF:-1 tvg-name="Grêmio vs Palmeiras" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_gr_mio_vs_palmeiras_live.png" group-title="FOOTBALL||🔴LIVE NOW", Grêmio vs Palmeiras
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fsportvbr.m3u8
 #EXTINF:-1 tvg-name="AC Milan vs Parma - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_ac_milan_vs_parma_live.png" group-title="FOOTBALL||🔴LIVE NOW", AC Milan vs Parma - Stream 1
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Ftntsports2.m3u8
 #EXTINF:-1 tvg-name="AC Milan vs Parma - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_ac_milan_vs_parma_live.png" group-title="FOOTBALL||🔴LIVE NOW", AC Milan vs Parma - Stream 2
