@@ -3,9 +3,13 @@
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein4.m3u8
 #EXTINF:-1 tvg-name="Osasuna vs Elche - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_osasuna_vs_elche_live.png" group-title="FOOTBALL||🔴LIVE NOW", Osasuna vs Elche - Stream 2
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd%7CdrmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-#EXTINF:-1 tvg-name="Everton vs Fulham" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_everton_vs_fulham_live.png" group-title="FOOTBALL||🔴LIVE NOW", Everton vs Fulham
+#EXTINF:-1 tvg-name="Everton vs Fulham - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_everton_vs_fulham_live.png" group-title="FOOTBALL||🔴LIVE NOW", Everton vs Fulham - Stream 1
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein5.m3u8
-#EXTINF:-1 tvg-name="Lazio vs Atalanta" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_lazio_vs_atalanta_live.png" group-title="FOOTBALL||🔴LIVE NOW", Lazio vs Atalanta
+#EXTINF:-1 tvg-name="Everton vs Fulham - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_everton_vs_fulham_live.png" group-title="FOOTBALL||🔴LIVE NOW", Everton vs Fulham - Stream 2
+https://novanetwork.satlabscloud.com.br/ESPN2_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
+#EXTINF:-1 tvg-name="Lazio vs Atalanta - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_lazio_vs_atalanta_live.png" group-title="FOOTBALL||🔴LIVE NOW", Lazio vs Atalanta - Stream 1
+https://novanetwork.satlabscloud.com.br/ESPN4_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
+#EXTINF:-1 tvg-name="Lazio vs Atalanta - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_lazio_vs_atalanta_live.png" group-title="FOOTBALL||🔴LIVE NOW", Lazio vs Atalanta - Stream 2
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fziggos2.m3u8
 #EXTINF:-1 tvg-name="Schalke 04 vs Borussia Dortmund" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_schalke_04_vs_borussia_dortmund_live.png" group-title="FOOTBALL||🔴LIVE NOW", Schalke 04 vs Borussia Dortmund
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbeinspf1.m3u8
