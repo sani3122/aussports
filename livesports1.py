@@ -76,7 +76,7 @@ ALLOWED_TEAMS_PER_LEAGUE = {
     "La Liga": None,
     "Bundesliga": {"bayern munich", "borussia dortmund", "bayer leverkusen"},
     "Ligue 1": {"psg", "paris saint-germain", "marseille", "olympique marseille"},
-    "FA Cup": PREMIER_LEAGUE_TEAMS,
+    "FA Cup": None,
     "Carabao Cup": PREMIER_LEAGUE_TEAMS,
     "UEFA Champions League": None,
     "FIFA World Cup": None,
