@@ -1,1 +1,49 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Osasuna vs Elche (La Liga) - Starts 19:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_osasuna_vs_elche_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Osasuna vs Elche (La Liga) - Starts 19:00 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
+#EXTINF:-1 tvg-name="Everton vs Fulham (Premier League) - Starts 20:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_everton_vs_fulham_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Everton vs Fulham (Premier League) - Starts 20:00 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
+#EXTINF:-1 tvg-name="Lazio vs Atalanta (Serie A) - Starts 20:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_lazio_vs_atalanta_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Lazio vs Atalanta (Serie A) - Starts 20:00 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
+#EXTINF:-1 tvg-name="Athletic Bilbao vs Real Madrid (La Liga) - Starts 21:15 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_athletic_bilbao_vs_real_madrid_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Athletic Bilbao vs Real Madrid (La Liga) - Starts 21:15 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
+#EXTINF:-1 tvg-name="Castellón vs Almería (La Liga) - Starts 21:15 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_castell_n_vs_almer_a_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Castellón vs Almería (La Liga) - Starts 21:15 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
+#EXTINF:-1 tvg-name="Horoya vs Pyramids (UEFA Champions League) - Starts 22:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_horoya_vs_pyramids_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Horoya vs Pyramids (UEFA Champions League) - Starts 22:00 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
+#EXTINF:-1 tvg-name="Tottenham Hotspur vs Arsenal (Premier League) - Starts 22:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_tottenham_hotspur_vs_arsenal_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Tottenham Hotspur vs Arsenal (Premier League) - Starts 22:30 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
+#EXTINF:-1 tvg-name="Juventus vs Udinese (Serie A) - Starts 23:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_juventus_vs_udinese_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Juventus vs Udinese (Serie A) - Starts 23:00 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
+#EXTINF:-1 tvg-name="Getafe vs Valencia (La Liga) - Starts 23:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_getafe_vs_valencia_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Getafe vs Valencia (La Liga) - Starts 23:30 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
+#EXTINF:-1 tvg-name="Nouadhibou vs Espérance ST (UEFA Champions League) - Starts 01:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_nouadhibou_vs_esp_rance_st_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Nouadhibou vs Espérance ST (UEFA Champions League) - Starts 01:00 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
+#EXTINF:-1 tvg-name="AC Milan vs Parma (Serie A) - Starts 01:45 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_ac_milan_vs_parma_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", AC Milan vs Parma (Serie A) - Starts 01:45 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
+#EXTINF:-1 tvg-name="Marseille vs Nice (Ligue 1) - Starts 01:45 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_marseille_vs_nice_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Marseille vs Nice (Ligue 1) - Starts 01:45 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
+#EXTINF:-1 tvg-name="Atletico Madrid vs Real Betis (La Liga) - Starts 02:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_atletico_madrid_vs_real_betis_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Atletico Madrid vs Real Betis (La Liga) - Starts 02:00 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
+#EXTINF:-1 tvg-name="Girona vs Real Valladolid (La Liga) - Starts 02:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_girona_vs_real_valladolid_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Girona vs Real Valladolid (La Liga) - Starts 02:00 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
+#EXTINF:-1 tvg-name="River Plate vs Independiente (La Liga) - Starts 03:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_river_plate_vs_independiente_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", River Plate vs Independiente (La Liga) - Starts 03:00 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
+#EXTINF:-1 tvg-name="MI Emirates vs Sharjah Warriors (International League T20) - Starts 16:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/cricket_mi_emirates_vs_sharjah_warriors_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", MI Emirates vs Sharjah Warriors (International League T20) - Starts 16:00 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
