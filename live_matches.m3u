@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Schalke 04 vs Borussia Dortmund" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_schalke_04_vs_borussia_dortmund_live.png" group-title="FOOTBALL||🔴LIVE NOW", Schalke 04 vs Borussia Dortmund
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbeinspf1.m3u8
 #EXTINF:-1 tvg-name="Athletic Bilbao vs Real Madrid - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_athletic_bilbao_vs_real_madrid_live.png" group-title="FOOTBALL||🔴LIVE NOW", Athletic Bilbao vs Real Madrid - Stream 1
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein3.m3u8
 #EXTINF:-1 tvg-name="Athletic Bilbao vs Real Madrid - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_athletic_bilbao_vs_real_madrid_live.png" group-title="FOOTBALL||🔴LIVE NOW", Athletic Bilbao vs Real Madrid - Stream 2
@@ -15,9 +13,12 @@ https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubuserco
 https://novanetwork.satlabscloud.com.br/ESPN_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 #EXTINF:-1 tvg-name="Juventus vs Udinese" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_juventus_vs_udinese_live.png" group-title="FOOTBALL||🔴LIVE NOW", Juventus vs Udinese
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fziggos2.m3u8
-#EXTINF:-1 tvg-name="Getafe vs Valencia (La Liga) - Starts 23:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_getafe_vs_valencia_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Getafe vs Valencia (La Liga) - Starts 23:00 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
+#EXTINF:-1 tvg-name="Getafe vs Valencia - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_getafe_vs_valencia_live.png" group-title="FOOTBALL||🔴LIVE NOW", Getafe vs Valencia - Stream 1
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein4.m3u8
+#EXTINF:-1 tvg-name="Getafe vs Valencia - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_getafe_vs_valencia_live.png" group-title="FOOTBALL||🔴LIVE NOW", Getafe vs Valencia - Stream 2
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd%7CdrmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
+#EXTINF:-1 tvg-name="Getafe vs Valencia - Stream 3" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_getafe_vs_valencia_live.png" group-title="FOOTBALL||🔴LIVE NOW", Getafe vs Valencia - Stream 3
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fziggos4.m3u8
 #EXTINF:-1 tvg-name="Nouadhibou vs Espérance ST (UEFA Champions League) - Starts 00:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_nouadhibou_vs_esp_rance_st_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Nouadhibou vs Espérance ST (UEFA Champions League) - Starts 00:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
