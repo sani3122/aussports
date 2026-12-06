@@ -32,3 +32,9 @@ Sky Sports Cricket,https://sxcce.dpdns.org/live/1084880.m3u8
 beIN Sports France 1 HD,https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbeinspf1.m3u8
 beIN Sports France 2 HD,https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbeinspf2.m3u8
 beIN Sports France 3 HD,https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbeinspf3.m3u8
+ESPN 1 Brazil HD,https://novanetwork.satlabscloud.com.br/ESPN_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
+ESPN 2 Brazil HD,https://novanetwork.satlabscloud.com.br/ESPN2_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
+ESPN 3 Brazil HD,https://novanetwork.satlabscloud.com.br/ESPN3_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
+ESPN 4 Brazil HD,https://novanetwork.satlabscloud.com.br/ESPN4_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
+ESPN 5 Brazil HD,https://novanetwork.satlabscloud.com.br/FOX_SPORTS_2/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
+ESPN 6 Brazil HD,https://novanetwork.satlabscloud.com.br/ESPN_EXTRA_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
