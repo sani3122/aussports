@@ -26,6 +26,7 @@ ALLOWED_TEAMS = []
 # Set TIME_RANGE_HOURS_AFTER = None to include ALL upcoming fixtures on the page
 TIME_RANGE_HOURS_BEFORE = 6
 TIME_RANGE_HOURS_AFTER = 2160  # ~90 days ahead
+PRE_MATCH_EARLY_MINUTES = 30   # Start_Time is 30 mins earlier; End_Time stays based on real start
 OUTPUT_FILE = "cricket_schedule_bd.json"
 
 
@@ -304,10 +305,11 @@ async def scrape_cricket_wheresthematch():
         league = re.sub(r'\s+', ' ', item.get("league") or "Cricket").strip()
         duration_hours = get_duration_hours(league)
 
-        bd_start_dt = uk_dt.astimezone(BANGLADESH_TZ)
-        bd_end_dt = bd_start_dt + timedelta(hours=duration_hours)
+        bd_kickoff_dt = uk_dt.astimezone(BANGLADESH_TZ)
+        bd_start_dt = bd_kickoff_dt - timedelta(minutes=PRE_MATCH_EARLY_MINUTES)
+        bd_end_dt = bd_kickoff_dt + timedelta(hours=duration_hours)
 
-        if not is_within_range(bd_start_dt, ref_bd_now):
+        if not is_within_range(bd_kickoff_dt, ref_bd_now):
             continue
 
         key = (
