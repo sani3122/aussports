@@ -49,3 +49,6 @@ https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stre
 https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
 #EXTINF:-1 tvg-name="MI Emirates vs Sharjah Warriors" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/cricket_mi_emirates_vs_sharjah_warriors_live.png" group-title="CRICKET||🔴LIVE NOW", MI Emirates vs Sharjah Warriors
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Ftntsports1.m3u8
+#EXTINF:-1 tvg-name="South Africa vs Bangladesh (One Day International) - Starts 17:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/cricket_south_africa_vs_bangladesh_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", South Africa vs Bangladesh (One Day International) - Starts 17:00 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
