@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Osasuna vs Elche - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_osasuna_vs_elche_live.png" group-title="FOOTBALL||🔴LIVE NOW", Osasuna vs Elche - Stream 1
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein4.m3u8
-#EXTINF:-1 tvg-name="Osasuna vs Elche - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_osasuna_vs_elche_live.png" group-title="FOOTBALL||🔴LIVE NOW", Osasuna vs Elche - Stream 2
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd%7CdrmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 #EXTINF:-1 tvg-name="Everton vs Fulham - Stream 1" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_everton_vs_fulham_live.png" group-title="FOOTBALL||🔴LIVE NOW", Everton vs Fulham - Stream 1
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein5.m3u8
 #EXTINF:-1 tvg-name="Everton vs Fulham - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_everton_vs_fulham_live.png" group-title="FOOTBALL||🔴LIVE NOW", Everton vs Fulham - Stream 2
@@ -19,9 +15,8 @@ https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubuserco
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd%7CdrmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 #EXTINF:-1 tvg-name="Castellón vs Almería" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_castell_n_vs_almer_a_live.png" group-title="FOOTBALL||🔴LIVE NOW", Castellón vs Almería
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein4.m3u8
-#EXTINF:-1 tvg-name="Horoya vs Pyramids (UEFA Champions League) - Starts 21:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_horoya_vs_pyramids_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Horoya vs Pyramids (UEFA Champions League) - Starts 21:30 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
+#EXTINF:-1 tvg-name="Horoya vs Pyramids" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_horoya_vs_pyramids_live.png" group-title="FOOTBALL||🔴LIVE NOW", Horoya vs Pyramids
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein7.m3u8
 #EXTINF:-1 tvg-name="Tottenham Hotspur vs Arsenal (Premier League) - Starts 22:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_tottenham_hotspur_vs_arsenal_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Tottenham Hotspur vs Arsenal (Premier League) - Starts 22:00 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
@@ -53,6 +48,12 @@ https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stre
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
 #EXTINF:-1 tvg-name="Pakhtakor vs Tractor Sazi (UEFA Champions League) - Starts 19:15 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_pakhtakor_vs_tractor_sazi_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Pakhtakor vs Tractor Sazi (UEFA Champions League) - Starts 19:15 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
+#EXTINF:-1 tvg-name="Al Qadisiyah vs Al Shamal (UEFA Champions League) - Starts 21:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_al_qadisiyah_vs_al_shamal_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Al Qadisiyah vs Al Shamal (UEFA Champions League) - Starts 21:30 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
+#EXTINF:-1 tvg-name="Al Wasl vs Al Ittihad (UEFA Champions League) - Starts 21:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_al_wasl_vs_al_ittihad_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Al Wasl vs Al Ittihad (UEFA Champions League) - Starts 21:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
 #EXTINF:-1 tvg-name="South Africa vs Bangladesh (One Day International) - Starts 17:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/cricket_south_africa_vs_bangladesh_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", South Africa vs Bangladesh (One Day International) - Starts 17:00 BST
