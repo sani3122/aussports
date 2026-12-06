@@ -20,18 +20,15 @@ WITA_TZ = pytz.timezone("Asia/Makassar")     # GMT+8 (Page default render timezo
 
 TIME_RANGE_HOURS_BEFORE = 4
 TIME_RANGE_HOURS_AFTER = 72
+PRE_MATCH_EARLY_MINUTES = 30                 # Start_Time is shifted 30 mins earlier than kickoff
+MATCH_DURATION_HOURS = 2
+MATCH_DURATION_MINUTES = 30                  # End_Time is calculated from real kickoff time
 OUTPUT_FILE = "liveonsat_schedule_bd.json"
 
 # Custom channel(s) to assign whenever Inter Miami plays
-INTER_MIAMI_CUSTOM_CHANNELS = ["Inter Miami", "Alwan Sport 1"]  # Change to your desired channel name(s)
-REPLACE_INTER_MIAMI_CHANNELS = True          # True = set ONLY custom channel(s); False = add alongside scraped channels
+INTER_MIAMI_CUSTOM_CHANNELS = ["Inter Miami", "Alwan Sport 1"]
+REPLACE_INTER_MIAMI_CHANNELS = True
 
-# Dictionary-based custom channel rules per team keyword (case-insensitive substring match)
-# Format:
-# "team_keyword": {
-#     "channels": ["Custom Channel Name"],
-#     "replace": True   # True = only use custom channels; False = prepend alongside scraped channels
-# }
 CUSTOM_TEAM_CHANNELS = {
     "inter miami": {
         "channels": INTER_MIAMI_CUSTOM_CHANNELS,
@@ -45,11 +42,6 @@ CUSTOM_TEAM_CHANNELS = {
         "channels": ["PH Union"],
         "replace": True
     },
-    # Add more teams here whenever needed, e.g.:
-    # "barcelona": {
-    #     "channels": ["Barca TV"],
-    #     "replace": False,
-    # },
 }
 
 FOOTONSAT_URLS = [
@@ -196,7 +188,7 @@ TEAM_NAME_MAPPING = {
     "real sociedad": "Real Sociedad", "real betis": "Real Betis", "athletic bilbao": "Athletic Bilbao",
     "valencia": "Valencia", "villarreal": "Villarreal", "sevilla": "Sevilla", "getafe": "Getafe",
     "espanyol": "Espanyol", "osasuna": "Osasuna", "rayo vallecano": "Rayo Vallecano", "girona": "Girona",
-    "Deportivo-A-Coruña": "Deportivo",
+    "deportivo a coruna": "Deportivo", "deportivo a coruña": "Deportivo",
 
     # Serie A
     "ac milan": "AC Milan", "milan": "AC Milan", "inter milan": "Inter Milan", "inter": "Inter Milan",
@@ -414,10 +406,11 @@ async def scrape_league(league_name: str, cfg: dict, ref_bd_time: datetime):
                     continue
 
                 page_dt = WITA_TZ.localize(datetime(event_date.year, event_date.month, event_date.day, hour, minute))
-                bd_start_dt = page_dt.astimezone(BANGLADESH_TZ)
-                bd_end_dt = bd_start_dt + timedelta(hours=2, minutes=30)
+                bd_kickoff_dt = page_dt.astimezone(BANGLADESH_TZ)
+                bd_start_dt = bd_kickoff_dt - timedelta(minutes=PRE_MATCH_EARLY_MINUTES)
+                bd_end_dt = bd_kickoff_dt + timedelta(hours=MATCH_DURATION_HOURS, minutes=MATCH_DURATION_MINUTES)
 
-                if not is_within_time_range(bd_start_dt, ref_bd_time):
+                if not is_within_time_range(bd_kickoff_dt, ref_bd_time):
                     continue
 
                 matchup = raw['title']
@@ -473,9 +466,11 @@ def parse_footonsat_items(items, ref_bd_time):
     def helper_append(match_obj, channels_list):
         try:
             dt_utc = pytz.utc.localize(datetime.strptime(f"{match_obj['date']} {match_obj['time']}", "%Y-%m-%d %H:%M"))
-            dt_bd = dt_utc.astimezone(BANGLADESH_TZ)
-            dt_end = dt_bd + timedelta(hours=2, minutes=30)
-            if is_within_time_range(dt_bd, ref_bd_time):
+            bd_kickoff_dt = dt_utc.astimezone(BANGLADESH_TZ)
+            bd_start_dt = bd_kickoff_dt - timedelta(minutes=PRE_MATCH_EARLY_MINUTES)
+            bd_end_dt = bd_kickoff_dt + timedelta(hours=MATCH_DURATION_HOURS, minutes=MATCH_DURATION_MINUTES)
+
+            if is_within_time_range(bd_kickoff_dt, ref_bd_time):
                 league_raw = match_obj['compet'].strip()
                 raw_match = match_obj['match'].strip()
                 if not is_youth_or_women(raw_match, league_raw):
@@ -484,9 +479,9 @@ def parse_footonsat_items(items, ref_bd_time):
                     if is_match_allowed(league, norm_matchup):
                         services = apply_custom_channels(norm_matchup, channels_list)
                         matches.append({
-                            "Date": dt_bd.strftime("%Y-%m-%d"),
-                            "Start_Time": dt_bd.strftime("%H:%M"),
-                            "End_Time": dt_end.strftime("%H:%M"),
+                            "Date": bd_start_dt.strftime("%Y-%m-%d"),
+                            "Start_Time": bd_start_dt.strftime("%H:%M"),
+                            "End_Time": bd_end_dt.strftime("%H:%M"),
                             "League": league,
                             "Matchup": norm_matchup,
                             "Services": services
