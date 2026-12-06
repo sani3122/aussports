@@ -29,6 +29,9 @@ https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stre
 #EXTINF:-1 tvg-name="Nouadhibou vs Espérance ST (UEFA Champions League) - Starts 01:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_nouadhibou_vs_esp_rance_st_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Nouadhibou vs Espérance ST (UEFA Champions League) - Starts 01:00 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
+#EXTINF:-1 tvg-name="Grêmio vs Palmeiras (Brazilian Série A) - Starts 01:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_gr_mio_vs_palmeiras_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Grêmio vs Palmeiras (Brazilian Série A) - Starts 01:00 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
 #EXTINF:-1 tvg-name="AC Milan vs Parma (Serie A) - Starts 01:45 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_ac_milan_vs_parma_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", AC Milan vs Parma (Serie A) - Starts 01:45 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
