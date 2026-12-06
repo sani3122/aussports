@@ -3,12 +3,10 @@
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein4.m3u8
 #EXTINF:-1 tvg-name="Osasuna vs Elche - Stream 2" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_osasuna_vs_elche_live.png" group-title="FOOTBALL||🔴LIVE NOW", Osasuna vs Elche - Stream 2
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd%7CdrmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-#EXTINF:-1 tvg-name="Everton vs Fulham (Premier League) - Starts 19:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_everton_vs_fulham_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Everton vs Fulham (Premier League) - Starts 19:30 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
-#EXTINF:-1 tvg-name="Lazio vs Atalanta (Serie A) - Starts 19:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_lazio_vs_atalanta_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Lazio vs Atalanta (Serie A) - Starts 19:30 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
+#EXTINF:-1 tvg-name="Everton vs Fulham" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_everton_vs_fulham_live.png" group-title="FOOTBALL||🔴LIVE NOW", Everton vs Fulham
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein5.m3u8
+#EXTINF:-1 tvg-name="Lazio vs Atalanta" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_lazio_vs_atalanta_live.png" group-title="FOOTBALL||🔴LIVE NOW", Lazio vs Atalanta
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fziggos2.m3u8
 #EXTINF:-1 tvg-name="Athletic Bilbao vs Real Madrid (La Liga) - Starts 20:45 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_athletic_bilbao_vs_real_madrid_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Athletic Bilbao vs Real Madrid (La Liga) - Starts 20:45 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
@@ -46,6 +44,9 @@ https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stre
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
 #EXTINF:-1 tvg-name="River Plate vs Independiente (La Liga) - Starts 02:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_river_plate_vs_independiente_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", River Plate vs Independiente (La Liga) - Starts 02:30 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
+#EXTINF:-1 tvg-name="Pakhtakor vs Tractor Sazi (UEFA Champions League) - Starts 19:15 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_pakhtakor_vs_tractor_sazi_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Pakhtakor vs Tractor Sazi (UEFA Champions League) - Starts 19:15 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
 #EXTINF:-1 tvg-name="MI Emirates vs Sharjah Warriors" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/cricket_mi_emirates_vs_sharjah_warriors_live.png" group-title="CRICKET||🔴LIVE NOW", MI Emirates vs Sharjah Warriors
