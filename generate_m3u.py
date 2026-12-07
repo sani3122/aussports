@@ -40,6 +40,8 @@ FOOTBALL_ICON_FOLDERS = [
     "Ligue 1",
     "Brazilian Série A",
     "Bundesliga",
+    "AFC Champions League Elite",
+    "English Championship"
 ]
 CRICKET_ICON_FOLDER = "Cricket"
 
