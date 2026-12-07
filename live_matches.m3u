@@ -1,12 +1,10 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="Pakhtakor vs Tractor Sazi" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_pakhtakor_vs_tractor_sazi_live.png" group-title="FOOTBALL||🔴LIVE NOW", Pakhtakor vs Tractor Sazi
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein2.m3u8
-#EXTINF:-1 tvg-name="Al Qadisiyah vs Al Shamal (AFC Champions League Elite) - Starts 21:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_al_qadisiyah_vs_al_shamal_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Al Qadisiyah vs Al Shamal (AFC Champions League Elite) - Starts 21:30 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
-#EXTINF:-1 tvg-name="Al Wasl vs Al Ittihad (AFC Champions League Elite) - Starts 21:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_al_wasl_vs_al_ittihad_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Al Wasl vs Al Ittihad (AFC Champions League Elite) - Starts 21:30 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
+#EXTINF:-1 tvg-name="Al Qadisiyah vs Al Shamal" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_al_qadisiyah_vs_al_shamal_live.png" group-title="FOOTBALL||🔴LIVE NOW", Al Qadisiyah vs Al Shamal
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein1.m3u8
+#EXTINF:-1 tvg-name="Al Wasl vs Al Ittihad" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_al_wasl_vs_al_ittihad_live.png" group-title="FOOTBALL||🔴LIVE NOW", Al Wasl vs Al Ittihad
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein2.m3u8
 #EXTINF:-1 tvg-name="Venezia vs Sassuolo (Serie A) - Starts 23:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_venezia_vs_sassuolo_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Venezia vs Sassuolo (Serie A) - Starts 23:00 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
@@ -20,6 +18,15 @@ https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stre
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
 #EXTINF:-1 tvg-name="Sevilla vs Málaga (La Liga) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_sevilla_vs_m_laga_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Sevilla vs Málaga (La Liga) - Starts 01:30 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
+#EXTINF:-1 tvg-name="Al Shorta vs East Bengal (AFC Champions League Elite) - Starts 21:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_al_shorta_vs_east_bengal_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Al Shorta vs East Bengal (AFC Champions League Elite) - Starts 21:30 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
+#EXTINF:-1 tvg-name="Al Gharafa vs Al Nassr (AFC Champions League Elite) - Starts 21:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_al_gharafa_vs_al_nassr_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Al Gharafa vs Al Nassr (AFC Champions League Elite) - Starts 21:30 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
+#EXTINF:-1 tvg-name="Al Hussein vs Al Seeb (AFC Champions League Elite) - Starts 21:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_al_hussein_vs_al_seeb_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Al Hussein vs Al Seeb (AFC Champions League Elite) - Starts 21:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
 #EXTINF:-1 tvg-name="South Africa vs Bangladesh" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/cricket_south_africa_vs_bangladesh_live.png" group-title="CRICKET||🔴LIVE NOW", South Africa vs Bangladesh
