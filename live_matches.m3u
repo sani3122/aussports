@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Al Qadisiyah vs Al Shamal" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_al_qadisiyah_vs_al_shamal_live.png" group-title="FOOTBALL||🔴LIVE NOW", Al Qadisiyah vs Al Shamal
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein1.m3u8
-#EXTINF:-1 tvg-name="Al Wasl vs Al Ittihad" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_al_wasl_vs_al_ittihad_live.png" group-title="FOOTBALL||🔴LIVE NOW", Al Wasl vs Al Ittihad
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein2.m3u8
 #EXTINF:-1 tvg-name="Venezia vs Sassuolo" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_venezia_vs_sassuolo_live.png" group-title="FOOTBALL||🔴LIVE NOW", Venezia vs Sassuolo
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fziggos1.m3u8
 #EXTINF:-1 tvg-name="Esteghlal Tehran vs Neftchi" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_esteghlal_tehran_vs_neftchi_live.png" group-title="FOOTBALL||🔴LIVE NOW", Esteghlal Tehran vs Neftchi
@@ -30,8 +26,6 @@ https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stre
 https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
 #EXTINF:-1 tvg-name="South Africa vs Bangladesh" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/cricket_south_africa_vs_bangladesh_live.png" group-title="CRICKET||🔴LIVE NOW", South Africa vs Bangladesh
 https://sxcce.dpdns.org/live/1084880.m3u8
-#EXTINF:-1 tvg-name="Gulf Giants vs MI Emirates" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/cricket_gulf_giants_vs_mi_emirates_live.png" group-title="CRICKET||🔴LIVE NOW", Gulf Giants vs MI Emirates
-https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Ftntsports1.m3u8
 #EXTINF:-1 tvg-name="Dubai Capitals vs Sharjah Warriors (International League T20) - Starts 20:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/cricket_dubai_capitals_vs_sharjah_warriors_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", Dubai Capitals vs Sharjah Warriors (International League T20) - Starts 20:00 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
