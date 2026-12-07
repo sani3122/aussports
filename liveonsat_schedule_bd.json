@@ -1,24 +1,6 @@
 [
   {
     "Date": "2026-12-07",
-    "Start_Time": "19:15",
-    "End_Time": "22:15",
-    "League": "UEFA Champions League",
-    "Matchup": "Pakhtakor vs Tractor Sazi",
-    "Services": [
-      "beIN Sports MENA 2 HD",
-      "beIN Sports MENA English 2 HD",
-      "DAZN Japan",
-      "Futbol TV Uzbekistan",
-      "IRIB Varzesh HD",
-      "Sport 1 Baltic",
-      "Sport 1 Ukraine",
-      "TV Start Triumph HD",
-      "YouTube: The AFC Hub"
-    ]
-  },
-  {
-    "Date": "2026-12-07",
     "Start_Time": "20:45",
     "End_Time": "23:45",
     "League": "La Liga",
@@ -26,36 +8,6 @@
     "Services": [
       "DAZN España",
       "LaLiga Hypermotion HD"
-    ]
-  },
-  {
-    "Date": "2026-12-07",
-    "Start_Time": "21:30",
-    "End_Time": "00:30",
-    "League": "UEFA Champions League",
-    "Matchup": "Al Qadisiyah vs Al Shamal",
-    "Services": [
-      "beIN Sports MENA 1 HD",
-      "beIN Sports MENA English 2 HD",
-      "DAZN Japan",
-      "TV Start Russia HD",
-      "YouTube: The AFC Hub"
-    ]
-  },
-  {
-    "Date": "2026-12-07",
-    "Start_Time": "21:30",
-    "End_Time": "00:30",
-    "League": "UEFA Champions League",
-    "Matchup": "Al Wasl vs Al Ittihad",
-    "Services": [
-      "beIN Sports MENA 2 HD",
-      "beIN Sports MENA English 1 HD",
-      "DAZN Japan",
-      "Futbol TV Uzbekistan",
-      "Sport 1 Baltic",
-      "TV Start Triumph HD",
-      "YouTube: The AFC Hub"
     ]
   },
   {
@@ -69,49 +21,6 @@
       "LaLiga Hypermotion 2",
       "LaLiga Hypermotion HD",
       "S Sport+ Streaming"
-    ]
-  },
-  {
-    "Date": "2026-12-07",
-    "Start_Time": "23:45",
-    "End_Time": "02:45",
-    "League": "UEFA Champions League",
-    "Matchup": "Esteghlal Tehran vs Neftchi",
-    "Services": [
-      "beIN Sports MENA 3 HD",
-      "DAZN Japan",
-      "Futbol TV Uzbekistan",
-      "TV Start Triumph HD",
-      "YouTube: The AFC Hub"
-    ]
-  },
-  {
-    "Date": "2026-12-07",
-    "Start_Time": "23:45",
-    "End_Time": "02:45",
-    "League": "UEFA Champions League",
-    "Matchup": "Al Hilal vs Al Ain",
-    "Services": [
-      "beIN Sports MENA 1 HD",
-      "beIN Sports MENA English 2 HD",
-      "DAZN Japan",
-      "IRIB Varzesh HD",
-      "Sportdigital 1+ Deutsch HD",
-      "TV Start Russia HD",
-      "YouTube: The AFC Hub"
-    ]
-  },
-  {
-    "Date": "2026-12-07",
-    "Start_Time": "23:45",
-    "End_Time": "02:45",
-    "League": "UEFA Champions League",
-    "Matchup": "Al Sadd vs Air Force Club",
-    "Services": [
-      "beIN Sports MENA 2 HD",
-      "beIN Sports MENA English 1 HD",
-      "DAZN Japan",
-      "YouTube: The AFC Hub"
     ]
   },
   {
@@ -170,42 +79,6 @@
       "TV2 Play Norge",
       "ViaPlay Norge HD",
       "Ziggo Sport 2"
-    ]
-  },
-  {
-    "Date": "2026-12-08",
-    "Start_Time": "21:30",
-    "End_Time": "00:30",
-    "League": "UEFA Champions League",
-    "Matchup": "Al Shorta vs East Bengal",
-    "Services": [
-      "beIN Sports MENA 6 HD"
-    ]
-  },
-  {
-    "Date": "2026-12-08",
-    "Start_Time": "21:30",
-    "End_Time": "00:30",
-    "League": "UEFA Champions League",
-    "Matchup": "Al Gharafa vs Al Nassr",
-    "Services": [
-      "beIN Sports MENA 3 HD",
-      "DAZN Japan",
-      "Sport 1 Baltic",
-      "Sport 1 Ukraine",
-      "Sport 24 At Sea HD",
-      "Sport 24 In Flight HD",
-      "YouTube: The AFC Hub"
-    ]
-  },
-  {
-    "Date": "2026-12-08",
-    "Start_Time": "21:30",
-    "End_Time": "00:30",
-    "League": "UEFA Champions League",
-    "Matchup": "Al Hussein vs Al Seeb",
-    "Services": [
-      "beIN Sports MENA 1 HD"
     ]
   },
   {
@@ -276,20 +149,6 @@
       "TNT Sports 8",
       "ViaPlay Danmark HD",
       "ViaPlay Sverige HD"
-    ]
-  },
-  {
-    "Date": "2026-12-08",
-    "Start_Time": "23:45",
-    "End_Time": "02:45",
-    "League": "UEFA Champions League",
-    "Matchup": "Al Ahli vs Shabab Al Ahli",
-    "Services": [
-      "beIN Sports MENA 3 HD",
-      "DAZN Japan",
-      "Sport 1 Baltic",
-      "Sport 1 Ukraine",
-      "YouTube: The AFC Hub"
     ]
   },
   {
