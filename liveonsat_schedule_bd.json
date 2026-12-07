@@ -310,17 +310,6 @@
     "Start_Time": "21:30",
     "End_Time": "00:30",
     "League": "AFC Champions League Elite",
-    "Matchup": "Al Shorta vs East Bengal",
-    "Services": [
-      "beIN Sports MENA 6 HD",
-      "Diema Sport 2 HD"
-    ]
-  },
-  {
-    "Date": "2026-12-08",
-    "Start_Time": "21:30",
-    "End_Time": "00:30",
-    "League": "AFC Champions League Elite",
     "Matchup": "Al Gharafa vs Al Nassr",
     "Services": [
       "beIN Sports MENA 3 HD",
@@ -331,19 +320,6 @@
       "Sport 24 At Sea HD",
       "Sport 24 In Flight HD",
       "YouTube: The AFC Hub"
-    ]
-  },
-  {
-    "Date": "2026-12-08",
-    "Start_Time": "21:30",
-    "End_Time": "00:30",
-    "League": "AFC Champions League Elite",
-    "Matchup": "Al Hussein vs Al Seeb",
-    "Services": [
-      "beIN Sports MENA 1 HD",
-      "Diema Sport 3 HD",
-      "Sport 2 Baltic",
-      "Sport 2 Ukraine"
     ]
   },
   {
@@ -788,6 +764,17 @@
       "CBSSN",
       "ViX",
       "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2026-12-10",
+    "Start_Time": "21:00",
+    "End_Time": "00:00",
+    "League": "UEFA Europa Conference League",
+    "Matchup": "Kairat - Universitatea Craiova",
+    "Services": [
+      "Paramount+",
+      "ViX"
     ]
   }
 ]
