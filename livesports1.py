@@ -9,6 +9,7 @@ Output: liveonsat_schedule_bd.json
 import asyncio
 import json
 import re
+import unicodedata
 import aiohttp
 from datetime import datetime, timedelta
 import pytz
@@ -89,6 +90,12 @@ ALLOWED_TEAMS_PER_LEAGUE = {
 }
 
 # ==================== HELPER FUNCTIONS ====================
+def strip_accents(text: str) -> str:
+    return "".join(
+        ch for ch in unicodedata.normalize("NFKD", text or "")
+        if not unicodedata.combining(ch)
+    )
+
 def parse_short_date(date_str: str, ref_date):
     if not date_str:
         return None
@@ -132,7 +139,7 @@ def is_youth_or_women(matchup: str, league: str) -> bool:
     return False
 
 def normalize_league(league: str) -> str:
-    league_lower = league.lower()
+    league_lower = strip_accents(league or "").lower()
     if "major league soccer" in league_lower or re.search(r'\bmls\b', league_lower):
         return "MLS"
     if "fa cup" in league_lower:
@@ -169,7 +176,7 @@ def normalize_league(league: str) -> str:
         return "FIFA World Cup"
     if "friendly" in league_lower:
         return "International Friendlies"
-    return league.strip()
+    return re.sub(r'\s+', ' ', (league or "").strip())
 
 # ==================== TEAM NAME MAPPING ====================
 TEAM_NAME_MAPPING = {
@@ -187,11 +194,11 @@ TEAM_NAME_MAPPING = {
 
     # La Liga
     "real madrid": "Real Madrid", "madrid": "Real Madrid", "fc barcelona": "Barcelona", "barcelona": "Barcelona",
-    "atletico madrid": "Atletico Madrid", "atlético madrid": "Atletico Madrid", "atletico": "Atletico Madrid",
+    "atletico madrid": "Atletico Madrid", "atletico": "Atletico Madrid",
     "real sociedad": "Real Sociedad", "real betis": "Real Betis", "athletic bilbao": "Athletic Bilbao",
     "valencia": "Valencia", "villarreal": "Villarreal", "sevilla": "Sevilla", "getafe": "Getafe",
     "espanyol": "Espanyol", "osasuna": "Osasuna", "rayo vallecano": "Rayo Vallecano", "girona": "Girona",
-    "deportivo a coruna": "Deportivo", "deportivo a coruña": "Deportivo",
+    "deportivo a coruna": "Deportivo", "deportivo la coruna": "Deportivo", "deportivo": "Deportivo",
 
     # Serie A
     "ac milan": "AC Milan", "milan": "AC Milan", "inter milan": "Inter Milan", "inter": "Inter Milan",
@@ -199,37 +206,46 @@ TEAM_NAME_MAPPING = {
     "lazio": "Lazio", "atalanta": "Atalanta", "fiorentina": "Fiorentina", "torino": "Torino", "bologna": "Bologna",
 
     # Bundesliga
-    "bayern munich": "Bayern Munich", "bayern münchen": "Bayern Munich", "bayern": "Bayern Munich",
+    "bayern munich": "Bayern Munich", "bayern": "Bayern Munich",
     "borussia dortmund": "Borussia Dortmund", "dortmund": "Borussia Dortmund", "bayer leverkusen": "Bayer Leverkusen",
     "rb leipzig": "RB Leipzig", "eintracht frankfurt": "Eintracht Frankfurt", "vfb stuttgart": "VfB Stuttgart",
 
     # Ligue 1
     "psg": "Paris Saint-Germain", "paris saint-germain": "Paris Saint-Germain", "marseille": "Marseille",
     "lyon": "Lyon", "monaco": "Monaco", "lille": "Lille", "nice": "Nice", "rennes": "Rennes",
+
+    # Argentina
+    "rosario central": "Rosario Central",
+    "boca juniors": "Boca Juniors",
+    "river plate": "River Plate",
 }
 
 def normalize_team_name(name: str) -> str:
     if not name:
         return name
-    name_lower = name.lower().strip()
-    name_lower = re.sub(r'\b(fc|sc|as|us|ac|ssc|sv|tsv|vfl|cf|cd)\b', '', name_lower)
-    name_lower = re.sub(r'[^\w\s]', '', name_lower).strip()
-    best_match = name
+    cleaned_orig = re.sub(r'\s+', ' ', name).strip()
+    name_lower = strip_accents(cleaned_orig).lower()
+    name_lower = re.sub(r'\b(fc|sc|as|us|ac|ssc|sv|tsv|vfl|cf|cd|ca|club)\b', ' ', name_lower)
+    name_lower = re.sub(r'[^\w\s]', ' ', name_lower)
+    name_lower = re.sub(r'\s+', ' ', name_lower).strip()
+
+    best_match = cleaned_orig
     best_len = 0
     for key, canonical in TEAM_NAME_MAPPING.items():
-        if key in name_lower and len(key) > best_len:
-            best_len = len(key)
+        norm_key = strip_accents(key).lower().strip()
+        if re.search(rf'(?:^|\b){re.escape(norm_key)}(?:$|\b)', name_lower) and len(norm_key) > best_len:
+            best_len = len(norm_key)
             best_match = canonical
     return best_match
 
 def normalize_matchup(matchup: str):
-    matchup = matchup.strip()
+    matchup = re.sub(r'\s+', ' ', (matchup or "")).strip()
     home = away = None
     if '@' in matchup:
         parts = [p.strip() for p in matchup.split('@')]
         if len(parts) == 2:
             away, home = parts
-    elif 'vs' in matchup.lower():
+    elif re.search(r'\s+vs\s+', matchup, flags=re.IGNORECASE):
         parts = [p.strip() for p in re.split(r'\s+vs\s+', matchup, flags=re.IGNORECASE)]
         if len(parts) == 2:
             home, away = parts
@@ -242,21 +258,21 @@ def normalize_matchup(matchup: str):
 def is_match_allowed(league: str, matchup: str) -> bool:
     if league not in ALLOWED_LEAGUES:
         return False
-    if league in {"International Friendlies", "Brazilian Série A"}:
+    if league in {"International Friendlies", "Brazilian Série A", "Argentinean Primera División"}:
         return True
     allowed_teams = ALLOWED_TEAMS_PER_LEAGUE.get(league)
     if allowed_teams is None:
         return True
-    matchup_lower = matchup.lower()
-    return any(team in matchup_lower for team in allowed_teams)
+    matchup_lower = strip_accents(matchup or "").lower()
+    return any(strip_accents(team).lower() in matchup_lower for team in allowed_teams)
 
 def apply_custom_channels(matchup: str, channels: list) -> list:
     """Assigns custom channels from CUSTOM_TEAM_CHANNELS whenever a matching team plays."""
-    matchup_lower = (matchup or "").lower()
+    matchup_lower = strip_accents(matchup or "").lower()
     deduped = list(dict.fromkeys(channels or []))
 
     for team_key, rule in CUSTOM_TEAM_CHANNELS.items():
-        if team_key in matchup_lower:
+        if strip_accents(team_key).lower() in matchup_lower:
             custom_list = list(rule.get("channels", []))
             if rule.get("replace", True):
                 return custom_list
