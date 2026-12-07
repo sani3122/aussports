@@ -1,22 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Pakhtakor vs Tractor Sazi (UEFA Champions League) - Starts 19:15 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_pakhtakor_vs_tractor_sazi_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Pakhtakor vs Tractor Sazi (UEFA Champions League) - Starts 19:15 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
-#EXTINF:-1 tvg-name="Al Qadisiyah vs Al Shamal (UEFA Champions League) - Starts 21:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_al_qadisiyah_vs_al_shamal_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Al Qadisiyah vs Al Shamal (UEFA Champions League) - Starts 21:30 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
-#EXTINF:-1 tvg-name="Al Wasl vs Al Ittihad (UEFA Champions League) - Starts 21:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_al_wasl_vs_al_ittihad_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Al Wasl vs Al Ittihad (UEFA Champions League) - Starts 21:30 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
-#EXTINF:-1 tvg-name="Esteghlal Tehran vs Neftchi (UEFA Champions League) - Starts 23:45 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_esteghlal_tehran_vs_neftchi_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Esteghlal Tehran vs Neftchi (UEFA Champions League) - Starts 23:45 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
-#EXTINF:-1 tvg-name="Al Hilal vs Al Ain (UEFA Champions League) - Starts 23:45 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_al_hilal_vs_al_ain_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Al Hilal vs Al Ain (UEFA Champions League) - Starts 23:45 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
-#EXTINF:-1 tvg-name="Al Sadd vs Air Force Club (UEFA Champions League) - Starts 23:45 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_al_sadd_vs_air_force_club_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Al Sadd vs Air Force Club (UEFA Champions League) - Starts 23:45 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
 #EXTINF:-1 tvg-name="Sevilla vs Málaga (La Liga) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_sevilla_vs_m_laga_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Sevilla vs Málaga (La Liga) - Starts 01:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
