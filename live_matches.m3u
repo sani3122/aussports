@@ -20,6 +20,12 @@ https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stre
 #EXTINF:-1 tvg-name="Al Gharafa vs Al Nassr (AFC Champions League Elite) - Starts 21:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_al_gharafa_vs_al_nassr_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Al Gharafa vs Al Nassr (AFC Champions League Elite) - Starts 21:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
+#EXTINF:-1 tvg-name="Villarreal vs Sabah (UEFA Champions League) - Starts 23:15 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_villarreal_vs_sabah_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Villarreal vs Sabah (UEFA Champions League) - Starts 23:15 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
+#EXTINF:-1 tvg-name="Viking vs Feyenoord (UEFA Champions League) - Starts 23:15 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_viking_vs_feyenoord_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Viking vs Feyenoord (UEFA Champions League) - Starts 23:15 BST
+#EXTVLCOPT:input-repeat=-1
+https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
 #EXTINF:-1 tvg-name="South Africa vs Bangladesh" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/cricket_south_africa_vs_bangladesh_live.png" group-title="CRICKET||🔴LIVE NOW", South Africa vs Bangladesh
 https://sxcce.dpdns.org/live/1084880.m3u8
 #EXTINF:-1 tvg-name="Gulf Giants vs MI Emirates" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/cricket_gulf_giants_vs_mi_emirates_live.png" group-title="CRICKET||🔴LIVE NOW", Gulf Giants vs MI Emirates
