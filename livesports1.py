@@ -167,7 +167,7 @@ def normalize_league(league: str) -> str:
         return "FIFA World Cup"
     if "friendly" in league_lower:
         return "International Friendlies"
-    if "argentinean" in league_lower:
+    if "primera división" in league_lower:
         return "Argentinean Primera División"
     return league.strip()
 
