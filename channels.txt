@@ -38,3 +38,4 @@ ESPN 3 Brazil HD,https://novanetwork.satlabscloud.com.br/ESPN3_HD/index.m3u8?tok
 ESPN 4 Brazil HD,https://novanetwork.satlabscloud.com.br/ESPN4_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 ESPN 5 Brazil HD,https://novanetwork.satlabscloud.com.br/FOX_SPORTS_2/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 ESPN 6 Brazil HD,https://novanetwork.satlabscloud.com.br/ESPN_EXTRA_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
+Sky Sports+,https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fskysportsplus.m3u8
