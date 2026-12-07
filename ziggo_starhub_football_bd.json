@@ -180,16 +180,6 @@
     "Start_Time": "23:40",
     "End_Time": "02:10",
     "League": "Football",
-    "Matchup": "Hapoel Beër Sjeva vs Juventus",
-    "Services": [
-      "Ziggo Sport 3"
-    ]
-  },
-  {
-    "Date": "2026-12-10",
-    "Start_Time": "23:40",
-    "End_Time": "02:10",
-    "League": "Football",
     "Matchup": "Anderlecht vs TSG Hoffenheim",
     "Services": [
       "Ziggo Sport 5"
@@ -200,7 +190,7 @@
     "Start_Time": "23:40",
     "End_Time": "02:10",
     "League": "Football",
-    "Matchup": "Getafe CF vs Inter Club d'Escaldes",
+    "Matchup": "Hapoel Beër Sjeva vs Juventus",
     "Services": [
       "Ziggo Sport 6"
     ]
