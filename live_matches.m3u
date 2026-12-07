@@ -23,9 +23,8 @@ https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stre
 #EXTINF:-1 tvg-name="Sevilla vs Málaga (La Liga) - Starts 01:30 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_sevilla_vs_m_laga_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Sevilla vs Málaga (La Liga) - Starts 01:30 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
-#EXTINF:-1 tvg-name="South Africa vs Bangladesh (One Day International) - Starts 17:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/cricket_south_africa_vs_bangladesh_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", South Africa vs Bangladesh (One Day International) - Starts 17:00 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
+#EXTINF:-1 tvg-name="South Africa vs Bangladesh" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/cricket_south_africa_vs_bangladesh_live.png" group-title="CRICKET||🔴LIVE NOW", South Africa vs Bangladesh
+https://sxcce.dpdns.org/live/1084880.m3u8
 #EXTINF:-1 tvg-name="Gulf Giants vs MI Emirates (International League T20) - Starts 20:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/cricket_gulf_giants_vs_mi_emirates_upcoming.png" group-title="CRICKET||🔜UPCOMING EVENT", Gulf Giants vs MI Emirates (International League T20) - Starts 20:00 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
