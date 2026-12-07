@@ -177,7 +177,7 @@ def normalize_league(league: str) -> str:
         return "FIFA World Cup"
     if "friendly" in league_lower:
         return "International Friendlies"
-    if "champions league" in league_lower and "uefa" not in league_lower and "two" not in league_lower:
+    if "champions league" in league_lower and "uefa" not in league_lower and "2" not in league_lower:
         return "AFC Champions League Elite"  
     return re.sub(r'\s+', ' ', (league or "").strip())
 
