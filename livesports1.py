@@ -85,7 +85,7 @@ ALLOWED_TEAMS_PER_LEAGUE = {
     "International Friendlies": None,
     "MLS": {"inter miami", "los angeles fc", "philadelphia union"},
     "English Championship": {"sheffield united"},
-    "Argentinean Primera División": {"rosario central"}
+    "Argentinean Primera División": None,
 }
 
 # ==================== HELPER FUNCTIONS ====================
