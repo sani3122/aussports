@@ -3,9 +3,8 @@
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein1.m3u8
 #EXTINF:-1 tvg-name="Al Wasl vs Al Ittihad" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_al_wasl_vs_al_ittihad_live.png" group-title="FOOTBALL||🔴LIVE NOW", Al Wasl vs Al Ittihad
 https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fbein2.m3u8
-#EXTINF:-1 tvg-name="Venezia vs Sassuolo (Serie A) - Starts 23:00 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_venezia_vs_sassuolo_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Venezia vs Sassuolo (Serie A) - Starts 23:00 BST
-#EXTVLCOPT:input-repeat=-1
-https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
+#EXTINF:-1 tvg-name="Venezia vs Sassuolo" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_venezia_vs_sassuolo_live.png" group-title="FOOTBALL||🔴LIVE NOW", Venezia vs Sassuolo
+https://proxy.acc-mail-sani.workers.dev/proxy?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsani3122%2FWhy%2Frefs%2Fheads%2Fmain%2Fchannels%2Fziggos1.m3u8
 #EXTINF:-1 tvg-name="Esteghlal Tehran vs Neftchi (AFC Champions League Elite) - Starts 23:45 BST" tvg-logo="https://raw.githubusercontent.com/sani3122/aussports/main/generated_logos/football_esteghlal_tehran_vs_neftchi_upcoming.png" group-title="FOOTBALL||🔜UPCOMING EVENT", Esteghlal Tehran vs Neftchi (AFC Champions League Elite) - Starts 23:45 BST
 #EXTVLCOPT:input-repeat=-1
 https://raw.githubusercontent.com/sani3122/aussports/main/icons/soon_stream/stream.m3u8
