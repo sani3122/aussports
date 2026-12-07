@@ -1,17 +1,5 @@
 [
   {
-    "Date": "2026-12-06",
-    "Start_Time": "20:00",
-    "End_Time": "00:30",
-    "League": "International League T20",
-    "Matchup": "Dubai Capitals vs Desert Vipers",
-    "Services": [
-      "TNT Sports",
-      "HBO Max",
-      "TNT Sports 10"
-    ]
-  },
-  {
     "Date": "2026-12-07",
     "Start_Time": "17:00",
     "End_Time": "01:30",
@@ -283,6 +271,65 @@
       "TNT Sports",
       "HBO Max",
       "TNT Sports 3"
+    ]
+  },
+  {
+    "Date": "2026-12-13",
+    "Start_Time": "07:50",
+    "End_Time": "16:20",
+    "League": "Test Match Cricket",
+    "Matchup": "Australia vs New Zealand",
+    "Services": [
+      "TNT Sports",
+      "HBO Max",
+      "TNT Sports 3"
+    ]
+  },
+  {
+    "Date": "2026-12-13",
+    "Start_Time": "14:00",
+    "End_Time": "22:30",
+    "League": "One Day International",
+    "Matchup": "India vs Sri Lanka",
+    "Services": [
+      "TNT Sports",
+      "HBO Max",
+      "TNT Sports 2"
+    ]
+  },
+  {
+    "Date": "2026-12-13",
+    "Start_Time": "15:30",
+    "End_Time": "20:00",
+    "League": "International League T20",
+    "Matchup": "Dubai Capitals vs MI Emirates",
+    "Services": [
+      "TNT Sports",
+      "HBO Max",
+      "TNT Sports 6"
+    ]
+  },
+  {
+    "Date": "2026-12-13",
+    "Start_Time": "18:00",
+    "End_Time": "22:30",
+    "League": "Twenty20 International",
+    "Matchup": "South Africa vs Bangladesh",
+    "Services": [
+      "Sky Sports Cricket"
+    ]
+  },
+  {
+    "Date": "2026-12-13",
+    "Start_Time": "20:00",
+    "End_Time": "00:30",
+    "League": "International League T20",
+    "Matchup": "Desert Vipers vs Gulf Giants",
+    "Services": [
+      "TNT Sports",
+      "HBO Max",
+      "TNT Sports 4",
+      "TNT Sports 6"
     ]
   }
 ]
