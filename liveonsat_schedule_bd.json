@@ -6,13 +6,19 @@
     "League": "AFC Champions League Elite",
     "Matchup": "Pakhtakor vs Tractor Sazi",
     "Services": [
+      "Al Kass 6 HD",
+      "Astro Arena Bola HD",
       "beIN Sports MENA 2 HD",
       "beIN Sports MENA English 2 HD",
       "DAZN Japan",
       "Futbol TV Uzbekistan",
       "IRIB Varzesh HD",
+      "Nova Sport Bulgaria HD",
+      "Persiana Sport HD",
       "Sport 1 Baltic",
       "Sport 1 Ukraine",
+      "SportKlub 1 Hrvatska HD",
+      "SportKlub 2 Slovenija",
       "TV Start Triumph HD",
       "YouTube: The AFC Hub"
     ]
@@ -35,9 +41,16 @@
     "League": "AFC Champions League Elite",
     "Matchup": "Al Qadisiyah vs Al Shamal",
     "Services": [
+      "Al Kass 5 HD",
+      "Astro Football HD",
       "beIN Sports MENA 1 HD",
       "beIN Sports MENA English 2 HD",
       "DAZN Japan",
+      "ESPN 2 Nederland HD",
+      "Sport 2 Baltic",
+      "Sport 2 Ukraine",
+      "SportKlub 2 Hrvatska",
+      "SportKlub 3 Slovenija",
       "TV Start Russia HD",
       "YouTube: The AFC Hub"
     ]
@@ -49,11 +62,17 @@
     "League": "AFC Champions League Elite",
     "Matchup": "Al Wasl vs Al Ittihad",
     "Services": [
+      "Al Kass 6 HD",
       "beIN Sports MENA 2 HD",
       "beIN Sports MENA English 1 HD",
       "DAZN Japan",
+      "ESPN 3 Nederland HD",
       "Futbol TV Uzbekistan",
+      "Nova Sport Bulgaria HD",
+      "Persiana Sports 2 HD",
       "Sport 1 Baltic",
+      "SportKlub 4 Hrvatska",
+      "SportKlub 4 Slovenija",
       "TV Start Triumph HD",
       "YouTube: The AFC Hub"
     ]
@@ -85,8 +104,10 @@
       "Magenta Hellas Sport 6 HD",
       "MAX Sport 3 Bulgaria HD",
       "MTV Katsomon+",
+      "NBC Universo USA",
       "Paramount+ USA",
       "Peacock Premium USA",
+      "Persiana Sports 3 HD",
       "S Sport+ Streaming",
       "Sport TV2 Portugal HD",
       "SuperSport Football HD",
@@ -120,9 +141,15 @@
     "League": "AFC Champions League Elite",
     "Matchup": "Esteghlal Tehran vs Neftchi",
     "Services": [
+      "Al Kass 7 HD",
+      "Astro Arena Bola 2 HD",
       "beIN Sports MENA 3 HD",
       "DAZN Japan",
       "Futbol TV Uzbekistan",
+      "Nova Sport Bulgaria HD",
+      "Persiana Sport HD",
+      "SportKlub 4 Hrvatska",
+      "SportKlub 4 Slovenija",
       "TV Start Triumph HD",
       "YouTube: The AFC Hub"
     ]
@@ -134,11 +161,20 @@
     "League": "AFC Champions League Elite",
     "Matchup": "Al Hilal vs Al Ain",
     "Services": [
+      "Al Kass 6 HD",
+      "Astro Football HD",
       "beIN Sports MENA 1 HD",
       "beIN Sports MENA English 2 HD",
       "DAZN Japan",
+      "Diema Sport 3 HD",
+      "ESPN 4 Brazil HD",
       "IRIB Varzesh HD",
+      "Persiana Sports 2 HD",
+      "Sport 2 Baltic",
+      "Sport 2 Ukraine",
       "Sportdigital 1+ Deutsch HD",
+      "SportKlub 3 Hrvatska",
+      "SportKlub 3 Slovenija",
       "TV Start Russia HD",
       "YouTube: The AFC Hub"
     ]
@@ -150,9 +186,13 @@
     "League": "AFC Champions League Elite",
     "Matchup": "Al Sadd vs Air Force Club",
     "Services": [
+      "Al Kass 5 HD",
+      "Astro Arena Bola HD",
       "beIN Sports MENA 2 HD",
       "beIN Sports MENA English 1 HD",
       "DAZN Japan",
+      "SportKlub 5 Hrvatska",
+      "SportKlub 6 Slovenija",
       "YouTube: The AFC Hub"
     ]
   },
@@ -197,8 +237,10 @@
       "Magenta Hellas Sport 1 HD",
       "MAX Sport 3 Bulgaria HD",
       "MTV Katsomon+",
+      "NBC Universo USA",
       "Paramount+ USA",
       "Peacock Premium USA",
+      "Persiana Sports 3 HD",
       "S Sport+ Streaming",
       "Sky Sport 251 Italia HD",
       "Sky Sport Calcio HD",
@@ -225,6 +267,7 @@
       "Arena M1 Premium MKD HD",
       "Arena Premium 1 Srbija HD",
       "ART Motion Sport 1 HD",
+      "beIN Sports 1 HD",
       "beIN Sports Australia 1 HD",
       "beIN Sports MENA 4 HD",
       "Cytavision Sports 8 HD",
@@ -245,11 +288,14 @@
       "M+ LaLiga HDR",
       "MAX Sport 4 Bulgaria HD",
       "New World Sport 3 Togo",
+      "Persiana Sport HD",
       "Premier Sports 1 Ireland HD",
       "Premier Sports 1 UK HD",
       "Premier Sports GB Player HD",
       "S Sport 1 Türkiye HD",
       "S Sport+ Streaming",
+      "SportKlub 2 Hrvatska",
+      "SportKlub 2 Slovenija",
       "SuperSport 2 Albania HD",
       "SuperSport Grandstand HD",
       "SuperSport LaLiga HD",
@@ -266,7 +312,8 @@
     "League": "AFC Champions League Elite",
     "Matchup": "Al Shorta vs East Bengal",
     "Services": [
-      "beIN Sports MENA 6 HD"
+      "beIN Sports MENA 6 HD",
+      "Diema Sport 2 HD"
     ]
   },
   {
@@ -278,6 +325,7 @@
     "Services": [
       "beIN Sports MENA 3 HD",
       "DAZN Japan",
+      "Nova Sport Bulgaria HD",
       "Sport 1 Baltic",
       "Sport 1 Ukraine",
       "Sport 24 At Sea HD",
@@ -292,7 +340,10 @@
     "League": "AFC Champions League Elite",
     "Matchup": "Al Hussein vs Al Seeb",
     "Services": [
-      "beIN Sports MENA 1 HD"
+      "beIN Sports MENA 1 HD",
+      "Diema Sport 3 HD",
+      "Sport 2 Baltic",
+      "Sport 2 Ukraine"
     ]
   },
   {
@@ -374,6 +425,7 @@
     "Services": [
       "beIN Sports MENA 3 HD",
       "DAZN Japan",
+      "Nova Sport Bulgaria HD",
       "Sport 1 Baltic",
       "Sport 1 Ukraine",
       "YouTube: The AFC Hub"
