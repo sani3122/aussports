@@ -61,7 +61,7 @@ ALLOWED_LEAGUES = {
     "Premier League", "Serie A", "La Liga", "Bundesliga", "Ligue 1",
     "UEFA Champions League", "FIFA World Cup", "UEFA Nations League",
     "International Friendlies", "FA Cup", "Carabao Cup", "Brazilian Série A",
-    "MLS", "English Championship", "Argentinean Primera División"
+    "MLS", "English Championship", "Argentinean Primera División", "AFC Champions League Elite"
 }
 
 PREMIER_LEAGUE_TEAMS = {
@@ -87,6 +87,7 @@ ALLOWED_TEAMS_PER_LEAGUE = {
     "MLS": {"inter miami", "los angeles fc", "philadelphia union"},
     "English Championship": {"sheffield united"},
     "Argentinean Primera División": None,
+    "AFC Champions League Elite": None,
 }
 
 # ==================== HELPER FUNCTIONS ====================
@@ -176,6 +177,8 @@ def normalize_league(league: str) -> str:
         return "FIFA World Cup"
     if "friendly" in league_lower:
         return "International Friendlies"
+    if "champions league" in league_lower and "uefa" not in league_lower:
+        return "AFC Champions League Elite"  
     return re.sub(r'\s+', ' ', (league or "").strip())
 
 # ==================== TEAM NAME MAPPING ====================
