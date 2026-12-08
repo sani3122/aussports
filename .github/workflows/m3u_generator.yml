@@ -28,11 +28,24 @@ jobs:
       - name: Run M3U & Logo Generator
         run: python generate_m3u.py
 
-      - name: Commit and Push Updated M3U & Generated Logos
+      - name: Publish live_matches.m3u and generated_logos to public repo
+        env:
+          PUBLIC_REPO_TOKEN: ${{ secrets.PUBLIC_REPO_TOKEN }}
         run: |
-          git config --global user.name 'GitHub Actions Bot'
-          git config --global user.email 'actions@github.com'
-          git add live_matches.m3u generated_logos/
-          git pull origin main --rebase || echo "No remote changes to pull"
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update live_matches.m3u & posters [skip ci]" && git push)
-          git push origin main
+          git config --global user.name "actions-user"
+          git config --global user.email "actions@github.com"
+
+          rm -rf /tmp/public_publish
+          git clone "https://x-access-token:${PUBLIC_REPO_TOKEN}@github.com/sani3122/sanify.git" /tmp/public_publish
+
+          cp live_matches.m3u /tmp/public_publish/live_matches.m3u
+          rm -rf /tmp/public_publish/generated_logos
+          cp -r generated_logos /tmp/public_publish/generated_logos
+
+          cd /tmp/public_publish
+          git add live_matches.m3u generated_logos
+          if ! git diff --staged --quiet; then
+            git commit -m "Update live_matches.m3u & posters [skip ci]"
+            git push origin main
+          fi
+
