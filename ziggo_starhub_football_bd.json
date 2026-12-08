@@ -1,77 +1,5 @@
 [
   {
-    "Date": "2026-12-08",
-    "Start_Time": "23:35",
-    "End_Time": "02:05",
-    "League": "Football",
-    "Matchup": "Viking vs Feyenoord",
-    "Services": [
-      "Ziggo Sport 1",
-      "Ziggo Sport Kanaal 14"
-    ]
-  },
-  {
-    "Date": "2026-12-08",
-    "Start_Time": "23:40",
-    "End_Time": "02:10",
-    "League": "Football",
-    "Matchup": "Villarreal CF vs Sabah",
-    "Services": [
-      "Ziggo Sport 2"
-    ]
-  },
-  {
-    "Date": "2026-12-09",
-    "Start_Time": "01:55",
-    "End_Time": "04:25",
-    "League": "Football",
-    "Matchup": "FC Barcelona vs Manchester City",
-    "Services": [
-      "Ziggo Sport 1",
-      "Ziggo Sport Kanaal 14"
-    ]
-  },
-  {
-    "Date": "2026-12-09",
-    "Start_Time": "01:55",
-    "End_Time": "04:25",
-    "League": "Football",
-    "Matchup": "Aston Villa vs Paris Saint-Germain",
-    "Services": [
-      "Ziggo Sport 2"
-    ]
-  },
-  {
-    "Date": "2026-12-09",
-    "Start_Time": "01:55",
-    "End_Time": "04:25",
-    "League": "Football",
-    "Matchup": "Bayern München vs Slavia Praag",
-    "Services": [
-      "Ziggo Sport 3"
-    ]
-  },
-  {
-    "Date": "2026-12-09",
-    "Start_Time": "01:55",
-    "End_Time": "04:25",
-    "League": "Football",
-    "Matchup": "Manchester United vs RB Leipzig",
-    "Services": [
-      "Ziggo Sport 5"
-    ]
-  },
-  {
-    "Date": "2026-12-09",
-    "Start_Time": "01:55",
-    "End_Time": "04:25",
-    "League": "Football",
-    "Matchup": "AS Roma vs Sporting CP",
-    "Services": [
-      "Ziggo Sport 6"
-    ]
-  },
-  {
     "Date": "2026-12-09",
     "Start_Time": "23:35",
     "End_Time": "02:05",
@@ -529,6 +457,17 @@
     "Services": [
       "Ziggo Sport 1",
       "Ziggo Sport 3",
+      "Ziggo Sport Kanaal 14"
+    ]
+  },
+  {
+    "Date": "2026-12-16",
+    "Start_Time": "01:55",
+    "End_Time": "04:25",
+    "League": "Football",
+    "Matchup": "Bologna vs Palermo",
+    "Services": [
+      "Ziggo Sport 1",
       "Ziggo Sport Kanaal 14"
     ]
   }
