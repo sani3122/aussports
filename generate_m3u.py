@@ -28,7 +28,7 @@ CHANNELS_TXT_LOCAL = "channels.txt"
 
 FOOTBALL_JSON_URL = f"{GITHUB_RAW_BASE}/liveonsat_schedule_bd.json"
 CRICKET_JSON_URL = f"{GITHUB_RAW_BASE}/cricket_schedule_bd.json"
-CHANNELS_TXT_URL = f"{GITHUB_RAW_BASE}/channels.txt"
+CHANNELS_TXT_URL = "https://raw.githubusercontent.com/sani3122/Why/refs/heads/main/channels.txt"
 
 FOOTBALL_ICON_FOLDERS = [
     "LaLiga",
