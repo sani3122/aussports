@@ -249,12 +249,43 @@
   },
   {
     "Date": "2026-12-12",
+    "Start_Time": "18:30",
+    "End_Time": "21:00",
+    "League": "Premier League",
+    "Matchup": "Fulham vs Brentford",
+    "Services": [
+      "Hub Premier 3"
+    ]
+  },
+  {
+    "Date": "2026-12-12",
     "Start_Time": "19:55",
     "End_Time": "22:25",
     "League": "Football",
     "Matchup": "Cagliari vs Venezia FC",
     "Services": [
       "Ziggo Sport 2"
+    ]
+  },
+  {
+    "Date": "2026-12-12",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "Premier League",
+    "Matchup": "Ipswich Town vs Newcastle United",
+    "Services": [
+      "Hub Premier 2"
+    ]
+  },
+  {
+    "Date": "2026-12-12",
+    "Start_Time": "21:00",
+    "End_Time": "23:30",
+    "League": "Premier League",
+    "Matchup": "Liverpool vs Leeds United",
+    "Services": [
+      "Hub Premier 1",
+      "Hub Premier 4"
     ]
   },
   {
@@ -287,6 +318,16 @@
     "Services": [
       "Ziggo Sport 1",
       "Ziggo Sport Kanaal 14"
+    ]
+  },
+  {
+    "Date": "2026-12-12",
+    "Start_Time": "23:30",
+    "End_Time": "02:00",
+    "League": "Premier League",
+    "Matchup": "Manchester City vs Chelsea",
+    "Services": [
+      "Hub Premier 1"
     ]
   },
   {
@@ -346,6 +387,37 @@
   },
   {
     "Date": "2026-12-13",
+    "Start_Time": "20:00",
+    "End_Time": "22:30",
+    "League": "Premier League",
+    "Matchup": "Arsenal vs Bournemouth",
+    "Services": [
+      "Hub Premier 1",
+      "Hub Premier 4"
+    ]
+  },
+  {
+    "Date": "2026-12-13",
+    "Start_Time": "20:00",
+    "End_Time": "22:30",
+    "League": "Premier League",
+    "Matchup": "Brighton and Hove Albion vs Everton",
+    "Services": [
+      "Hub Premier 2"
+    ]
+  },
+  {
+    "Date": "2026-12-13",
+    "Start_Time": "20:00",
+    "End_Time": "22:30",
+    "League": "Premier League",
+    "Matchup": "Sunderland vs Nottingham Forest",
+    "Services": [
+      "Hub Premier 3"
+    ]
+  },
+  {
+    "Date": "2026-12-13",
     "Start_Time": "21:10",
     "End_Time": "23:40",
     "League": "Football",
@@ -353,6 +425,16 @@
     "Services": [
       "Ziggo Sport 1",
       "Ziggo Sport Kanaal 14"
+    ]
+  },
+  {
+    "Date": "2026-12-13",
+    "Start_Time": "22:30",
+    "End_Time": "01:00",
+    "League": "Premier League",
+    "Matchup": "Coventry City vs Aston Villa",
+    "Services": [
+      "Hub Premier 1"
     ]
   },
   {
@@ -374,6 +456,16 @@
     "Services": [
       "Ziggo Sport 1",
       "Ziggo Sport Kanaal 14"
+    ]
+  },
+  {
+    "Date": "2026-12-14",
+    "Start_Time": "01:00",
+    "End_Time": "03:30",
+    "League": "Premier League",
+    "Matchup": "Crystal Palace vs Manchester United",
+    "Services": [
+      "Hub Premier 1"
     ]
   },
   {
@@ -416,6 +508,16 @@
     "Matchup": "Juventus vs Monza",
     "Services": [
       "Ziggo Sport 2"
+    ]
+  },
+  {
+    "Date": "2026-12-15",
+    "Start_Time": "02:00",
+    "End_Time": "04:30",
+    "League": "Premier League",
+    "Matchup": "Hull City vs Tottenham Hotspur",
+    "Services": [
+      "Hub Premier 1"
     ]
   },
   {
