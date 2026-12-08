@@ -20,7 +20,6 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 BANGLADESH_TZ = pytz.timezone("Asia/Dhaka")
 
 GITHUB_RAW_BASE = "https://raw.githubusercontent.com/sani3122/sanify/main"
-"
 BRANDING_TEXT = "SANIFY TV"
 
 FOOTBALL_JSON_LOCAL = "liveonsat_schedule_bd.json"
