@@ -1,18 +1,6 @@
 [
   {
     "Date": "2026-12-09",
-    "Start_Time": "04:00",
-    "End_Time": "08:30",
-    "League": "Women's T20",
-    "Matchup": "West Indies Women vs Pakistan Women",
-    "Services": [
-      "TNT Sports",
-      "HBO Max",
-      "TNT Sports 4"
-    ]
-  },
-  {
-    "Date": "2026-12-09",
     "Start_Time": "07:50",
     "End_Time": "16:20",
     "League": "Test Match Cricket",
@@ -304,6 +292,52 @@
       "TNT Sports",
       "HBO Max",
       "TNT Sports 2"
+    ]
+  },
+  {
+    "Date": "2026-12-15",
+    "Start_Time": "08:30",
+    "End_Time": "13:00",
+    "League": "Women's T20",
+    "Matchup": "New Zealand Women vs Bangladesh Women",
+    "Services": [
+      "TNT Sports",
+      "HBO Max",
+      "TNT Sports 1"
+    ]
+  },
+  {
+    "Date": "2026-12-15",
+    "Start_Time": "09:30",
+    "End_Time": "18:00",
+    "League": "One Day International",
+    "Matchup": "Sri Lanka Women vs Australia Women",
+    "Services": [
+      "TNT Sports",
+      "HBO Max"
+    ]
+  },
+  {
+    "Date": "2026-12-15",
+    "Start_Time": "13:45",
+    "End_Time": "18:15",
+    "League": "Big Bash League",
+    "Matchup": "Brisbane Heat vs Sydney Sixers",
+    "Services": [
+      "Sky Sports Cricket",
+      "Sky Sports Main Event",
+      "Sky Sports"
+    ]
+  },
+  {
+    "Date": "2026-12-15",
+    "Start_Time": "23:30",
+    "End_Time": "08:00",
+    "League": "One Day International",
+    "Matchup": "West Indies Women vs Pakistan Women",
+    "Services": [
+      "TNT Sports",
+      "HBO Max"
     ]
   }
 ]
