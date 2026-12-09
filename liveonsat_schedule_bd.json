@@ -875,6 +875,7 @@
     "Services": [
       "Peacock ES",
       "NBC Universo",
+      "Fandango",
       "DAZN Canada"
     ]
   },
@@ -1159,6 +1160,63 @@
       "LaLiga TV Bar HD",
       "M+ LaLiga HD",
       "M+ LaLiga HDR",
+      "S Sport+ Streaming",
+      "TV2 Play Norge",
+      "ViaPlay Norge HD"
+    ]
+  },
+  {
+    "Date": "2026-12-13",
+    "Start_Time": "01:15",
+    "End_Time": "04:15",
+    "League": "Serie A",
+    "Matchup": "Como 1907 vs Bologna",
+    "Services": [
+      "Arena Premium 1 Srbija HD",
+      "beIN Sports Australia 3 HD",
+      "DAZN Belgium",
+      "DAZN Deutsch",
+      "DAZN España",
+      "DAZN France",
+      "DAZN Great Britain",
+      "DAZN Ireland",
+      "DAZN Italia",
+      "MTV Katsomon+",
+      "Paramount+ USA",
+      "Peacock Premium USA",
+      "S Sport+ Streaming",
+      "Sky Sport 251 Italia HD",
+      "Sky Sport Calcio HD",
+      "Sky Sport Italia 4K UHD",
+      "Sport TV3 Portugal HD",
+      "TV2 Play Danmark",
+      "TV4 Play Sverige",
+      "VG+ Sport Norge"
+    ]
+  },
+  {
+    "Date": "2026-12-13",
+    "Start_Time": "01:30",
+    "End_Time": "04:30",
+    "League": "La Liga",
+    "Matchup": "Real Betis vs Racing Santander",
+    "Services": [
+      "Arena Premium 2 Srbija HD",
+      "DAZN 1 Portugal HD",
+      "DAZN Belgium",
+      "DAZN Deutsch",
+      "DAZN España",
+      "DAZN France",
+      "DAZN Italia",
+      "DAZN Japan",
+      "DAZN LaLiga HD",
+      "DAZN Portugal",
+      "Disney+ Danmark",
+      "Disney+ Suomi",
+      "Disney+ Sverige",
+      "ESPN+ USA",
+      "Fast Sports",
+      "LaLiga TV Bar HD",
       "S Sport+ Streaming",
       "TV2 Play Norge",
       "ViaPlay Norge HD"
