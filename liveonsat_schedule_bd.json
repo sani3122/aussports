@@ -555,211 +555,6 @@
     ]
   },
   {
-    "Date": "2026-12-10",
-    "Start_Time": "21:00",
-    "End_Time": "00:00",
-    "League": "UEFA Europa Conference League",
-    "Matchup": "Kairat - Universitatea Craiova",
-    "Services": [
-      "Paramount+",
-      "ViX"
-    ]
-  },
-  {
-    "Date": "2026-12-10",
-    "Start_Time": "23:15",
-    "End_Time": "02:15",
-    "League": "UEFA Europa Conference League",
-    "Matchup": "Freiburg - Panathinaikos",
-    "Services": [
-      "Paramount+",
-      "ViX",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-12-10",
-    "Start_Time": "23:15",
-    "End_Time": "02:15",
-    "League": "UEFA Europa Conference League",
-    "Matchup": "FC København - Lugano",
-    "Services": [
-      "Paramount+",
-      "ViX"
-    ]
-  },
-  {
-    "Date": "2026-12-10",
-    "Start_Time": "23:15",
-    "End_Time": "02:15",
-    "League": "UEFA Europa Conference League",
-    "Matchup": "KuPS - CSKA Sofia",
-    "Services": [
-      "Paramount+",
-      "ViX"
-    ]
-  },
-  {
-    "Date": "2026-12-10",
-    "Start_Time": "23:15",
-    "End_Time": "02:15",
-    "League": "UEFA Europa Conference League",
-    "Matchup": "Getafe - Inter Club d'Escaldes",
-    "Services": [
-      "Paramount+",
-      "ViX"
-    ]
-  },
-  {
-    "Date": "2026-12-10",
-    "Start_Time": "23:15",
-    "End_Time": "02:15",
-    "League": "UEFA Europa Conference League",
-    "Matchup": "Lincoln Red Imps - FC Midtjylland",
-    "Services": [
-      "Paramount+",
-      "ViX"
-    ]
-  },
-  {
-    "Date": "2026-12-10",
-    "Start_Time": "23:15",
-    "End_Time": "02:15",
-    "League": "UEFA Europa Conference League",
-    "Matchup": "Brann - Sporting Braga",
-    "Services": [
-      "Paramount+",
-      "ViX",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-12-10",
-    "Start_Time": "23:15",
-    "End_Time": "02:15",
-    "League": "UEFA Europa Conference League",
-    "Matchup": "Trabzonspor - Jablonec",
-    "Services": [
-      "Paramount+",
-      "ViX",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-12-10",
-    "Start_Time": "23:15",
-    "End_Time": "02:15",
-    "League": "UEFA Europa Conference League",
-    "Matchup": "Riga - Atalanta",
-    "Services": [
-      "Paramount+",
-      "ViX",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-12-10",
-    "Start_Time": "23:15",
-    "End_Time": "02:15",
-    "League": "UEFA Europa Conference League",
-    "Matchup": "FC Iberia 1999 - Red Star Belgrade",
-    "Services": [
-      "Paramount+",
-      "ViX"
-    ]
-  },
-  {
-    "Date": "2026-12-11",
-    "Start_Time": "01:30",
-    "End_Time": "04:30",
-    "League": "UEFA Europa Conference League",
-    "Matchup": "Egnatia Rrogozhinë - Kauno Žalgiris",
-    "Services": [
-      "Paramount+",
-      "ViX"
-    ]
-  },
-  {
-    "Date": "2026-12-11",
-    "Start_Time": "01:30",
-    "End_Time": "04:30",
-    "League": "UEFA Europa Conference League",
-    "Matchup": "Brighton & Hove Albion - Monaco",
-    "Services": [
-      "Paramount+",
-      "ViX",
-      "DAZN Canada",
-      "OneSoccer"
-    ]
-  },
-  {
-    "Date": "2026-12-11",
-    "Start_Time": "01:30",
-    "End_Time": "04:30",
-    "League": "UEFA Europa Conference League",
-    "Matchup": "Sint-Truiden - Ajax",
-    "Services": [
-      "Paramount+",
-      "ViX",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-12-11",
-    "Start_Time": "01:30",
-    "End_Time": "04:30",
-    "League": "UEFA Europa Conference League",
-    "Matchup": "Hearts - Borac Banja Luka",
-    "Services": [
-      "Paramount+",
-      "ViX"
-    ]
-  },
-  {
-    "Date": "2026-12-11",
-    "Start_Time": "01:30",
-    "End_Time": "04:30",
-    "League": "UEFA Europa Conference League",
-    "Matchup": "Hajduk Split - FC Nordsjælland",
-    "Services": [
-      "Paramount+",
-      "ViX"
-    ]
-  },
-  {
-    "Date": "2026-12-11",
-    "Start_Time": "01:30",
-    "End_Time": "04:30",
-    "League": "UEFA Europa Conference League",
-    "Matchup": "AGF - FC Twente",
-    "Services": [
-      "Paramount+",
-      "ViX"
-    ]
-  },
-  {
-    "Date": "2026-12-11",
-    "Start_Time": "01:30",
-    "End_Time": "04:30",
-    "League": "UEFA Europa Conference League",
-    "Matchup": "Thun - Gent",
-    "Services": [
-      "Paramount+",
-      "ViX"
-    ]
-  },
-  {
-    "Date": "2026-12-11",
-    "Start_Time": "01:30",
-    "End_Time": "04:30",
-    "League": "UEFA Europa Conference League",
-    "Matchup": "Mjällby AIF - Pafos FC",
-    "Services": [
-      "Paramount+",
-      "ViX"
-    ]
-  },
-  {
     "Date": "2026-12-12",
     "Start_Time": "01:15",
     "End_Time": "04:15",
@@ -795,6 +590,36 @@
       "DAZN 1 Portugal HD",
       "DAZN Belgium",
       "DAZN Deutsch",
+      "DAZN France",
+      "DAZN Italia",
+      "DAZN Japan",
+      "DAZN Portugal",
+      "Disney+ Danmark",
+      "Disney+ Suomi",
+      "Disney+ Sverige",
+      "ESPN+ USA",
+      "Fast Sports",
+      "LaLiga TV Bar HD",
+      "M+ LaLiga HD",
+      "M+ LaLiga HDR",
+      "S Sport+ Streaming",
+      "TV2 Play Norge",
+      "ViaPlay Norge HD"
+    ]
+  },
+  {
+    "Date": "2026-12-12",
+    "Start_Time": "18:30",
+    "End_Time": "21:30",
+    "League": "La Liga",
+    "Matchup": "Levante vs Alavés",
+    "Services": [
+      "Arena Premium 2 Srbija HD",
+      "DAZN 2 Portugal HD",
+      "DAZN Belgium",
+      "DAZN Deutsch",
+      "DAZN España",
+      "DAZN España HD FTA",
       "DAZN France",
       "DAZN Italia",
       "DAZN Japan",
