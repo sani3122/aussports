@@ -146,17 +146,58 @@ def load_json(local_path: str, url: str) -> list:
     return []
 
 
+def parse_stream_spec(raw_spec: str) -> dict:
+    """
+    Parses a stream target string into {'url': ..., 'key': ...}.
+    Supports:
+      - https://.../stream.m3u8
+      - https://.../manifest.mpd
+      - https://.../manifest.mpd|kid_hex:key_hex
+    """
+    spec = (raw_spec or "").strip()
+    license_key = None
+    if "|" in spec:
+        spec, license_key = spec.split("|", 1)
+        spec = spec.strip()
+        license_key = license_key.strip() or None
+    return {"url": spec, "key": license_key}
+
+
+def format_stream_lines(stream_spec: dict | str) -> list[str]:
+    """Returns Kodi #KODIPROP lines (for MPD/ClearKey) followed by the stream URL."""
+    if isinstance(stream_spec, str):
+        parsed = parse_stream_spec(stream_spec)
+    else:
+        parsed = stream_spec
+
+    url = (parsed.get("url") or "").strip()
+    key = parsed.get("key")
+    clean_path = url.split("?")[0].lower()
+    is_mpd = bool(key) or clean_path.endswith(".mpd")
+
+    lines = []
+    if is_mpd:
+        lines.append("#KODIPROP:inputstream.adaptive.manifest_type=mpd")
+    if key:
+        lines.append("#KODIPROP:inputstream.adaptive.license_type=clearkey")
+        lines.append(f"#KODIPROP:inputstream.adaptive.license_key={key}")
+    lines.append(url)
+    return lines
+
+
 def fetch_channel_links() -> dict:
     channel_map = {}
     try:
         text = load_text(CHANNELS_TXT_LOCAL, CHANNELS_TXT_URL)
         for line in text.strip().splitlines():
-            if "," in line:
-                ch_name, ch_link = line.split(",", 1)
-                ch_name = ch_name.strip().lower()
-                ch_link = ch_link.strip()
-                if ch_name and ch_link:
-                    channel_map[ch_name] = ch_link
+            line = line.strip()
+            if not line or line.startswith("#") or "," not in line:
+                continue
+            ch_name, ch_link = line.split(",", 1)
+            ch_name = ch_name.strip().lower()
+            parsed = parse_stream_spec(ch_link)
+            if ch_name and parsed["url"]:
+                channel_map[ch_name] = parsed
     except Exception as e:
         print(f"❌ Error fetching channels TXT: {e}")
     return channel_map
@@ -312,7 +353,6 @@ def build_angled_split_background(
         ny = abs((y / max(1, CARD_H - 1)) - 0.5) * 2.0
         for x in range(CARD_W):
             dx = x - cx
-            # Rotated horizontal offset from center
             rot_x = dx * cos_a - dy * sin_a
 
             if rot_x <= -half_band:
@@ -327,7 +367,6 @@ def build_angled_split_background(
             base_g = g1 + (g2 - g1) * t
             base_b = b1 + (b2 - b1) * t
 
-            # Gentle top/bottom vignette so text & logos stay crisp without crushing color
             nx = abs((x / max(1, CARD_W - 1)) - 0.5) * 2.0
             shade = 1.0 - 0.18 * ((nx * 0.35 + ny * 0.75) ** 1.6)
 
@@ -440,18 +479,15 @@ def create_match_poster(
     badge_bg = (165, 24, 38, 240) if is_live else (155, 115, 18, 240)
     badge_fg = (255, 120, 135, 255) if is_live else (255, 228, 95, 255)
 
-    # Top-left status pill
     draw.rounded_rectangle([40, 32, 225, 78], radius=22, fill=badge_bg)
     draw.text((60, 41), badge_text, font=FONT_BADGE, fill=badge_fg)
 
-    # Top-right timestamp (BD Time)
     time_label = start_dt.strftime("%b %d, %Y %I:%M %p BST").upper()
     t_bbox = draw.textbbox((0, 0), time_label, font=FONT_TIME)
     t_w = t_bbox[2] - t_bbox[0]
     draw.text((CARD_W - 40 - t_w + 1, 43), time_label, font=FONT_TIME, fill=(0, 0, 0, 140))
     draw.text((CARD_W - 40 - t_w, 42), time_label, font=FONT_TIME, fill=(248, 250, 255, 245))
 
-    # Sport label
     draw_centered_text(draw, sport.upper(), CARD_W // 2, 120, FONT_SPORT, (245, 248, 255, 235))
 
     if away_team:
@@ -492,10 +528,8 @@ def create_match_poster(
             abbr = "".join(w[0] for w in away_team.split()[:2]).upper() or "A"
             draw_centered_text(draw, abbr, right_cx, slot_top + 94, FONT_LEAGUE, (255, 255, 255, 255))
 
-        # Larger VS centered cleanly between logos
         draw_centered_text(draw, "VS", CARD_W // 2, slot_top + 82, FONT_VS, (255, 255, 255, 255))
 
-        # Team labels at bottom
         draw_centered_text(draw, home_team.upper()[:22], left_cx, 495, FONT_TEAM, (255, 255, 255, 255))
         draw_centered_text(draw, away_team.upper()[:22], right_cx, 495, FONT_TEAM, (255, 255, 255, 255))
     else:
@@ -509,7 +543,6 @@ def create_match_poster(
         title_text = (home_team or league).upper()[:30]
         draw_centered_text(draw, title_text, CARD_W // 2, 485, FONT_LEAGUE, (255, 255, 255, 255))
 
-    # Bottom branding watermark ("SANIFY TV")
     draw_centered_text(draw, BRANDING_TEXT.upper(), CARD_W // 2, CARD_H - 42, FONT_BRAND, (240, 245, 255, 200))
 
     os.makedirs(GENERATED_LOGOS_DIR, exist_ok=True)
@@ -593,12 +626,14 @@ def process_sport_schedule(
             group_title = GROUP_LIVE_CRICKET if sport == "cricket" else GROUP_LIVE_FOOTBALL
 
             total_streams = len(available_streams)
-            for idx, (stream_name, stream_url) in enumerate(available_streams, 1):
+            for idx, (stream_name, stream_spec) in enumerate(available_streams, 1):
                 display_name = f"{matchup} - Stream {idx}" if total_streams > 1 else matchup
-                entries.append(
+                lines = [
                     f'#EXTINF:-1 tvg-name="{display_name}" tvg-logo="{logo_url}" '
-                    f'group-title="{group_title}", {display_name}\n{stream_url}'
-                )
+                    f'group-title="{group_title}", {display_name}'
+                ]
+                lines.extend(format_stream_lines(stream_spec))
+                entries.append("\n".join(lines))
 
         elif now_bd < start_dt <= upcoming_cutoff:
             matched_count += 1
@@ -618,7 +653,7 @@ def process_sport_schedule(
             ]
             if UPCOMING_LOOP_STREAM:
                 lines.append("#EXTVLCOPT:input-repeat=-1")
-            lines.append(UPCOMING_SOON_STREAM_URL)
+            lines.extend(format_stream_lines(UPCOMING_SOON_STREAM_URL))
             entries.append("\n".join(lines))
 
     return entries, matched_count
@@ -667,4 +702,3 @@ def generate_m3u():
 
 if __name__ == "__main__":
     generate_m3u()
-       
