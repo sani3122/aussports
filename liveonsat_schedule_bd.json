@@ -1176,5 +1176,109 @@
     "Services": [
       "beIN USA"
     ]
+  },
+  {
+    "Date": "2026-12-12",
+    "Start_Time": "22:30",
+    "End_Time": "01:30",
+    "League": "Serie A",
+    "Matchup": "Lecce vs Sassuolo",
+    "Services": [
+      "Arena Premium 3 Srbija HD",
+      "beIN Sports Australia 3 HD",
+      "DAZN 1 Italia HD",
+      "DAZN Belgium",
+      "DAZN Deutsch",
+      "DAZN España",
+      "DAZN France",
+      "DAZN Great Britain",
+      "DAZN Ireland",
+      "DAZN Italia",
+      "MTV Katsomon+",
+      "Paramount+ USA",
+      "Peacock Premium USA",
+      "S Sport+ Streaming",
+      "TV2 Play Danmark",
+      "TV4 Play Sverige",
+      "VG+ Sport Norge"
+    ]
+  },
+  {
+    "Date": "2026-12-12",
+    "Start_Time": "23:00",
+    "End_Time": "02:00",
+    "League": "Premier League",
+    "Matchup": "Manchester City - Chelsea",
+    "Services": [
+      "Sling TV",
+      "Peacock",
+      "NBC",
+      "Telemundo",
+      "NBC Sports 4K",
+      "Show more"
+    ]
+  },
+  {
+    "Date": "2026-12-12",
+    "Start_Time": "23:00",
+    "End_Time": "02:00",
+    "League": "Premier League",
+    "Matchup": "Manchester City vs Chelsea",
+    "Services": [
+      "Arena Premium 1 Srbija HD",
+      "beIN Connect MENA",
+      "beIN Connect Türkiye",
+      "beIN MENA 4K UHD",
+      "beIN Sports MENA 1 HD",
+      "beIN Sports MENA English 1 HD",
+      "Coupang Play OTT",
+      "DAZN 1 Portugal HD",
+      "DAZN Canada",
+      "DAZN España",
+      "DAZN Portugal",
+      "Monomax Streaming",
+      "Nova Sports Premier League HD",
+      "Premier League+",
+      "Sky Go UK",
+      "Sky Sport Premier League DE HD",
+      "Sky Sports Main Event HD",
+      "Sky Sports Main Event UHD",
+      "Sky Sports Premier League HD",
+      "Sky UK Ultra HD 1",
+      "ViaPlay Danmark HD",
+      "ViaPlay Nederland HD",
+      "ViaPlay Norge HD",
+      "ViaPlay Suomi HD",
+      "ViaPlay Sverige HD",
+      "VOYO Pro TV Romania"
+    ]
+  },
+  {
+    "Date": "2026-12-12",
+    "Start_Time": "23:00",
+    "End_Time": "02:00",
+    "League": "La Liga",
+    "Matchup": "Málaga vs Barcelona",
+    "Services": [
+      "Arena Premium 2 Srbija HD",
+      "DAZN 2 Portugal HD",
+      "DAZN Belgium",
+      "DAZN Deutsch",
+      "DAZN France",
+      "DAZN Italia",
+      "DAZN Japan",
+      "DAZN Portugal",
+      "Disney+ Danmark",
+      "Disney+ Suomi",
+      "Disney+ Sverige",
+      "ESPN+ USA",
+      "Fast Sports",
+      "LaLiga TV Bar HD",
+      "M+ LaLiga HD",
+      "M+ LaLiga HDR",
+      "S Sport+ Streaming",
+      "TV2 Play Norge",
+      "ViaPlay Norge HD"
+    ]
   }
 ]
