@@ -4,33 +4,6 @@
     "Start_Time": "23:15",
     "End_Time": "02:15",
     "League": "UEFA Champions League",
-    "Matchup": "Real Betis - Como",
-    "Services": [
-      "Paramount+",
-      "TUDN",
-      "UniMás",
-      "CBS Golazo Network",
-      "ViX",
-      "Show more"
-    ]
-  },
-  {
-    "Date": "2026-12-09",
-    "Start_Time": "23:15",
-    "End_Time": "02:15",
-    "League": "UEFA Champions League",
-    "Matchup": "Slovan Bratislava - Shakhtar Donetsk",
-    "Services": [
-      "Paramount+",
-      "ViX",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-12-09",
-    "Start_Time": "23:15",
-    "End_Time": "02:15",
-    "League": "UEFA Champions League",
     "Matchup": "Real Betis vs Como 1907",
     "Services": [
       "Arena M1 Premium MKD HD",
@@ -150,95 +123,6 @@
       "ViaPlay Sport Sverige HD",
       "ViaPlay Sverige HD",
       "Ziggo Sport 3"
-    ]
-  },
-  {
-    "Date": "2026-12-10",
-    "Start_Time": "01:30",
-    "End_Time": "04:30",
-    "League": "UEFA Champions League",
-    "Matchup": "Liverpool FC - Porto",
-    "Services": [
-      "Paramount+",
-      "TUDN",
-      "UniMás",
-      "ViX",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-12-10",
-    "Start_Time": "01:30",
-    "End_Time": "04:30",
-    "League": "UEFA Champions League",
-    "Matchup": "Arsenal FC - Real Madrid",
-    "Services": [
-      "Paramount+",
-      "DAZN",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-12-10",
-    "Start_Time": "01:30",
-    "End_Time": "04:30",
-    "League": "UEFA Champions League",
-    "Matchup": "Borussia Dortmund - Inter",
-    "Services": [
-      "Paramount+",
-      "CBS Golazo Network",
-      "ViX",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-12-10",
-    "Start_Time": "01:30",
-    "End_Time": "04:30",
-    "League": "UEFA Champions League",
-    "Matchup": "PSV - Atletico Madrid",
-    "Services": [
-      "Paramount+",
-      "DAZN",
-      "DAZN Canada",
-      "OneSoccer"
-    ]
-  },
-  {
-    "Date": "2026-12-10",
-    "Start_Time": "01:30",
-    "End_Time": "04:30",
-    "League": "UEFA Champions League",
-    "Matchup": "VfB Stuttgart - Lille",
-    "Services": [
-      "Paramount+",
-      "ViX",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-12-10",
-    "Start_Time": "01:30",
-    "End_Time": "04:30",
-    "League": "UEFA Champions League",
-    "Matchup": "LASK - Fenerbahçe",
-    "Services": [
-      "Paramount+",
-      "ViX",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-12-10",
-    "Start_Time": "01:30",
-    "End_Time": "04:30",
-    "League": "UEFA Champions League",
-    "Matchup": "Lens - Bodø / Glimt",
-    "Services": [
-      "Paramount+",
-      "CBSSN",
-      "ViX",
-      "DAZN Canada"
     ]
   },
   {
