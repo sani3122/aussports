@@ -1,18 +1,6 @@
 [
   {
     "Date": "2026-12-09",
-    "Start_Time": "07:50",
-    "End_Time": "16:20",
-    "League": "Test Match Cricket",
-    "Matchup": "Australia vs New Zealand",
-    "Services": [
-      "TNT Sports",
-      "HBO Max",
-      "TNT Sports 1"
-    ]
-  },
-  {
-    "Date": "2026-12-09",
     "Start_Time": "13:30",
     "End_Time": "22:00",
     "League": "Test Match Cricket",
@@ -102,10 +90,7 @@
     "End_Time": "08:30",
     "League": "Women's T20",
     "Matchup": "West Indies Women vs Pakistan Women",
-    "Services": [
-      "TNT Sports",
-      "HBO Max"
-    ]
+    "Services": []
   },
   {
     "Date": "2026-12-11",
@@ -215,10 +200,7 @@
     "End_Time": "08:30",
     "League": "Women's T20",
     "Matchup": "West Indies Women vs Pakistan Women",
-    "Services": [
-      "TNT Sports",
-      "HBO Max"
-    ]
+    "Services": []
   },
   {
     "Date": "2026-12-13",
@@ -309,10 +291,7 @@
     "End_Time": "18:00",
     "League": "One Day International",
     "Matchup": "Sri Lanka Women vs Australia Women",
-    "Services": [
-      "TNT Sports",
-      "HBO Max"
-    ]
+    "Services": []
   },
   {
     "Date": "2026-12-15",
@@ -332,9 +311,6 @@
     "End_Time": "08:00",
     "League": "One Day International",
     "Matchup": "West Indies Women vs Pakistan Women",
-    "Services": [
-      "TNT Sports",
-      "HBO Max"
-    ]
+    "Services": []
   }
 ]
