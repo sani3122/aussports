@@ -981,5 +981,190 @@
       "TV4 Play Sverige",
       "VG+ Sport Norge"
     ]
+  },
+  {
+    "Date": "2026-12-12",
+    "Start_Time": "20:00",
+    "End_Time": "23:00",
+    "League": "Bundesliga",
+    "Matchup": "Borussia Dortmund - FC Augsburg",
+    "Services": [
+      "Peacock ES",
+      "NBC Universo",
+      "Fandango",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2026-12-12",
+    "Start_Time": "20:00",
+    "End_Time": "23:00",
+    "League": "Bundesliga",
+    "Matchup": "Borussia Dortmund vs Augsburg",
+    "Services": [
+      "Arena Sport 2 Srbija HD",
+      "beIN Sports Australia 3 HD",
+      "beIN Sports France 6 HD max",
+      "DAZN 3 Portugal HD",
+      "Nova Sports 3 Cyprus HD",
+      "Nova Sports 3 Hellas HD",
+      "OneFootball",
+      "S Sport+ Streaming",
+      "ViaPlay Danmark HD",
+      "ViaPlay Nederland HD",
+      "ViaPlay Norge HD",
+      "ViaPlay Suomi HD",
+      "ViaPlay Sverige HD",
+      "ViaPlay Ísland HD"
+    ]
+  },
+  {
+    "Date": "2026-12-12",
+    "Start_Time": "20:30",
+    "End_Time": "23:30",
+    "League": "Premier League",
+    "Matchup": "Fulham - Brentford",
+    "Services": [
+      "Peacock",
+      "NBCS Network",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2026-12-12",
+    "Start_Time": "20:30",
+    "End_Time": "23:30",
+    "League": "Premier League",
+    "Matchup": "Ipswich Town - Newcastle United",
+    "Services": [
+      "Peacock",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2026-12-12",
+    "Start_Time": "20:30",
+    "End_Time": "23:30",
+    "League": "Premier League",
+    "Matchup": "Liverpool FC - Leeds United",
+    "Services": [
+      "Telemundo",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2026-12-12",
+    "Start_Time": "20:30",
+    "End_Time": "23:30",
+    "League": "Premier League",
+    "Matchup": "Ipswich Town vs Newcastle United",
+    "Services": [
+      "Arena Sport 1 Srbija HD",
+      "beIN Connect MENA",
+      "beIN Connect Türkiye",
+      "beIN Sports MENA 5 HD",
+      "beIN Sports MENA 6 HD",
+      "Coupang Play OTT",
+      "DAZN Canada",
+      "DAZN España",
+      "DAZN Portugal",
+      "Monomax Streaming",
+      "Nova Sports Start Hellas HD",
+      "Premier League+",
+      "Sky Sport Max Italia HD",
+      "ViaPlay Danmark HD",
+      "ViaPlay Nederland HD",
+      "ViaPlay Norge HD",
+      "ViaPlay Suomi HD",
+      "ViaPlay Sverige HD",
+      "VOYO Pro TV Romania"
+    ]
+  },
+  {
+    "Date": "2026-12-12",
+    "Start_Time": "20:30",
+    "End_Time": "23:30",
+    "League": "Premier League",
+    "Matchup": "Fulham vs Brentford",
+    "Services": [
+      "Arena Premium 3 Srbija HD",
+      "beIN Connect MENA",
+      "beIN Connect Türkiye",
+      "beIN Sports MENA 4 HD",
+      "beIN Sports MENA 5 HD",
+      "Coupang Play OTT",
+      "DAZN Canada",
+      "DAZN España",
+      "DAZN Portugal",
+      "Monomax Streaming",
+      "Nova Sports 4 Hellas HD",
+      "Premier League+",
+      "Sky Sport MIX Deutsch HD",
+      "Sport 24 Extra HD",
+      "ViaPlay Danmark HD",
+      "ViaPlay Nederland HD",
+      "ViaPlay Norge HD",
+      "ViaPlay Suomi HD",
+      "ViaPlay Sverige HD",
+      "VOYO Pro TV Romania"
+    ]
+  },
+  {
+    "Date": "2026-12-12",
+    "Start_Time": "20:30",
+    "End_Time": "23:30",
+    "League": "Premier League",
+    "Matchup": "Liverpool vs Leeds United",
+    "Services": [
+      "Arena Premium 1 Srbija HD",
+      "beIN Connect MENA",
+      "beIN Connect Türkiye",
+      "beIN Sports MENA 1 HD",
+      "beIN Sports MENA English 1 HD",
+      "Coupang Play OTT",
+      "DAZN 1 Portugal HD",
+      "DAZN Canada",
+      "DAZN España",
+      "DAZN Portugal",
+      "Monomax Streaming",
+      "Nova Sports Premier League HD",
+      "Premier League+",
+      "Premier Sports 1 Ireland HD",
+      "Sky Sport Premier League DE HD",
+      "ViaPlay Danmark HD",
+      "ViaPlay Nederland HD",
+      "ViaPlay Norge HD",
+      "ViaPlay Suomi HD",
+      "ViaPlay Sverige HD",
+      "VOYO Pro TV Romania"
+    ]
+  },
+  {
+    "Date": "2026-12-12",
+    "Start_Time": "20:45",
+    "End_Time": "23:45",
+    "League": "La Liga",
+    "Matchup": "Villarreal vs Rayo Vallecano",
+    "Services": [
+      "Arena Premium 2 Srbija HD",
+      "DAZN 2 Portugal HD",
+      "DAZN Belgium",
+      "DAZN Deutsch",
+      "DAZN France",
+      "DAZN Italia",
+      "DAZN Japan",
+      "DAZN Portugal",
+      "Disney+ Danmark",
+      "Disney+ Suomi",
+      "Disney+ Sverige",
+      "ESPN+ USA",
+      "Fast Sports",
+      "LaLiga TV Bar HD",
+      "M+ LaLiga HD",
+      "M+ LaLiga HDR",
+      "S Sport+ Streaming",
+      "TV2 Play Norge",
+      "ViaPlay Norge HD"
+    ]
   }
 ]
