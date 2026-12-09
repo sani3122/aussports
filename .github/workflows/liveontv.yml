@@ -37,3 +37,20 @@ jobs:
           git pull origin main --rebase || echo "No remote changes to pull"
           git diff --quiet && git diff --staged --quiet || git commit -m "Auto-update livesensat schedule [skip ci]"
           git push origin main
+      
+      - name: Install Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirementsc.txt
+          playwright install --with-deps chromium
+
+      - name: Run Cricket Scraper
+        run: python cricket_scraper.py
+
+      - name: Commit and Push Updated Cricket Schedule
+        run: |
+          git config --global user.name 'GitHub Actions Bot'
+          git config --global user.email 'actions@github.com'
+          git add cricket_schedule_bd.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update cricket schedule BD [skip ci]" && git push)
+          
