@@ -957,5 +957,29 @@
       "TV2 Play Norge",
       "ViaPlay Norge HD"
     ]
+  },
+  {
+    "Date": "2026-12-12",
+    "Start_Time": "19:30",
+    "End_Time": "22:30",
+    "League": "Serie A",
+    "Matchup": "Cagliari vs Venezia",
+    "Services": [
+      "Arena Premium 4 Srbija HD",
+      "DAZN 1 Italia HD",
+      "DAZN Belgium",
+      "DAZN Deutsch",
+      "DAZN España",
+      "DAZN France",
+      "DAZN Italia",
+      "MTV Katsomon+",
+      "Paramount+ USA",
+      "Peacock Premium USA",
+      "S Sport+ Streaming",
+      "Sport TV2 Portugal HD",
+      "TV2 Play Danmark",
+      "TV4 Play Sverige",
+      "VG+ Sport Norge"
+    ]
   }
 ]
