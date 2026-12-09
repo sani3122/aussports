@@ -1166,5 +1166,15 @@
       "TV2 Play Norge",
       "ViaPlay Norge HD"
     ]
+  },
+  {
+    "Date": "2026-12-12",
+    "Start_Time": "21:45",
+    "End_Time": "00:45",
+    "League": "Ligue 1",
+    "Matchup": "PSG - Paris FC",
+    "Services": [
+      "beIN USA"
+    ]
   }
 ]
