@@ -1,26 +1,6 @@
 [
   {
     "Date": "2026-12-10",
-    "Start_Time": "13:30",
-    "End_Time": "22:00",
-    "League": "Test Match Cricket",
-    "Matchup": "South Africa Women vs India Women",
-    "Services": [
-      "Sky Sports Cricket",
-      "Sky Sports Main Event",
-      "Sky Sports"
-    ]
-  },
-  {
-    "Date": "2026-12-10",
-    "Start_Time": "13:30",
-    "End_Time": "22:00",
-    "League": "Test Match Cricket",
-    "Matchup": "SA Invitational vs England",
-    "Services": []
-  },
-  {
-    "Date": "2026-12-10",
     "Start_Time": "20:00",
     "End_Time": "00:30",
     "League": "International League T20",
