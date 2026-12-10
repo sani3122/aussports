@@ -185,8 +185,9 @@ def format_stream_lines(stream_spec: dict | str) -> list[str]:
     return lines
 
 
-def fetch_channel_links() -> dict:
-    channel_map = {}
+def fetch_channel_links() -> dict[str, list[dict]]:
+    """Returns {normalized_channel_name: [{'url': ..., 'key': ...}, ...]} preserving order."""
+    channel_map: dict[str, list[dict]] = {}
     try:
         text = load_text(CHANNELS_TXT_LOCAL, CHANNELS_TXT_URL)
         for line in text.strip().splitlines():
@@ -194,13 +195,46 @@ def fetch_channel_links() -> dict:
             if not line or line.startswith("#") or "," not in line:
                 continue
             ch_name, ch_link = line.split(",", 1)
-            ch_name = ch_name.strip().lower()
+            ch_key = re.sub(r"\s+", " ", ch_name).strip().lower()
             parsed = parse_stream_spec(ch_link)
-            if ch_name and parsed["url"]:
-                channel_map[ch_name] = parsed
+            if ch_key and parsed["url"]:
+                bucket = channel_map.setdefault(ch_key, [])
+                sig = (parsed["url"], parsed.get("key"))
+                if not any((item["url"], item.get("key")) == sig for item in bucket):
+                    bucket.append(parsed)
     except Exception as e:
         print(f"❌ Error fetching channels TXT: {e}")
     return channel_map
+
+
+def match_services_to_streams(services: list, channel_links: dict[str, list[dict]]) -> list[tuple[str, dict]]:
+    """Matches scraped service names against channel_links, expanding multiple entries per channel."""
+    matched: list[tuple[str, dict]] = []
+    seen_sigs: set[tuple[str, str | None]] = set()
+
+    for service in services or []:
+        svc_label = re.sub(r"\s+", " ", str(service or "")).strip()
+        svc_clean = svc_label.lower()
+        if not svc_clean:
+            continue
+
+        stream_specs = channel_links.get(svc_clean)
+        if not stream_specs:
+            for ch_key, specs in channel_links.items():
+                if ch_key in svc_clean or svc_clean in ch_key:
+                    stream_specs = specs
+                    break
+
+        if not stream_specs:
+            continue
+
+        for spec in stream_specs:
+            sig = (spec["url"], spec.get("key"))
+            if sig not in seen_sigs:
+                seen_sigs.add(sig)
+                matched.append((svc_label, spec))
+
+    return matched
 
 
 # ==================== LOGO & COLOR EXTRACTION ====================
@@ -353,6 +387,7 @@ def build_angled_split_background(
         ny = abs((y / max(1, CARD_H - 1)) - 0.5) * 2.0
         for x in range(CARD_W):
             dx = x - cx
+            # Rotated horizontal offset from center
             rot_x = dx * cos_a - dy * sin_a
 
             if rot_x <= -half_band:
@@ -367,6 +402,7 @@ def build_angled_split_background(
             base_g = g1 + (g2 - g1) * t
             base_b = b1 + (b2 - b1) * t
 
+            # Gentle top/bottom vignette so text & logos stay crisp without crushing color
             nx = abs((x / max(1, CARD_W - 1)) - 0.5) * 2.0
             shade = 1.0 - 0.18 * ((nx * 0.35 + ny * 0.75) ** 1.6)
 
@@ -582,7 +618,7 @@ def split_teams(matchup: str):
 def process_sport_schedule(
     schedule: list,
     sport: str,
-    channel_links: dict,
+    channel_links: dict[str, list[dict]],
     now_bd: datetime,
     active_poster_files: set,
 ) -> tuple[list[str], int]:
@@ -604,12 +640,7 @@ def process_sport_schedule(
         services = item.get("Services") or []
         start_hm = start_dt.strftime("%H:%M")
 
-        available_streams = []
-        for service in services:
-            svc_clean = (service or "").strip().lower()
-            if svc_clean in channel_links:
-                available_streams.append((service.strip(), channel_links[svc_clean]))
-
+        available_streams = match_services_to_streams(services, channel_links)
         if not available_streams:
             continue
 
@@ -626,7 +657,7 @@ def process_sport_schedule(
             group_title = GROUP_LIVE_CRICKET if sport == "cricket" else GROUP_LIVE_FOOTBALL
 
             total_streams = len(available_streams)
-            for idx, (stream_name, stream_spec) in enumerate(available_streams, 1):
+            for idx, (_stream_name, stream_spec) in enumerate(available_streams, 1):
                 display_name = f"{matchup} - Stream {idx}" if total_streams > 1 else matchup
                 lines = [
                     f'#EXTINF:-1 tvg-name="{display_name}" tvg-logo="{logo_url}" '
