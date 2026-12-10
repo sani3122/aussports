@@ -1,108 +1,5 @@
 [
   {
-    "Date": "2026-12-10",
-    "Start_Time": "23:15",
-    "End_Time": "02:15",
-    "League": "UEFA Europa Conference League",
-    "Matchup": "Freiburg - Panathinaikos",
-    "Services": [
-      "Paramount+",
-      "ViX",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-12-10",
-    "Start_Time": "23:15",
-    "End_Time": "02:15",
-    "League": "UEFA Europa Conference League",
-    "Matchup": "FC København - Lugano",
-    "Services": [
-      "Paramount+",
-      "ViX"
-    ]
-  },
-  {
-    "Date": "2026-12-10",
-    "Start_Time": "23:15",
-    "End_Time": "02:15",
-    "League": "UEFA Europa Conference League",
-    "Matchup": "KuPS - CSKA Sofia",
-    "Services": [
-      "Paramount+",
-      "ViX"
-    ]
-  },
-  {
-    "Date": "2026-12-10",
-    "Start_Time": "23:15",
-    "End_Time": "02:15",
-    "League": "UEFA Europa Conference League",
-    "Matchup": "Getafe - Inter Club d'Escaldes",
-    "Services": [
-      "Paramount+",
-      "ViX"
-    ]
-  },
-  {
-    "Date": "2026-12-10",
-    "Start_Time": "23:15",
-    "End_Time": "02:15",
-    "League": "UEFA Europa Conference League",
-    "Matchup": "Lincoln Red Imps - FC Midtjylland",
-    "Services": [
-      "Paramount+",
-      "ViX"
-    ]
-  },
-  {
-    "Date": "2026-12-10",
-    "Start_Time": "23:15",
-    "End_Time": "02:15",
-    "League": "UEFA Europa Conference League",
-    "Matchup": "Brann - Sporting Braga",
-    "Services": [
-      "Paramount+",
-      "ViX",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-12-10",
-    "Start_Time": "23:15",
-    "End_Time": "02:15",
-    "League": "UEFA Europa Conference League",
-    "Matchup": "Trabzonspor - Jablonec",
-    "Services": [
-      "Paramount+",
-      "ViX",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-12-10",
-    "Start_Time": "23:15",
-    "End_Time": "02:15",
-    "League": "UEFA Europa Conference League",
-    "Matchup": "Riga - Atalanta",
-    "Services": [
-      "Paramount+",
-      "ViX",
-      "DAZN Canada"
-    ]
-  },
-  {
-    "Date": "2026-12-10",
-    "Start_Time": "23:15",
-    "End_Time": "02:15",
-    "League": "UEFA Europa Conference League",
-    "Matchup": "FC Iberia 1999 - Red Star Belgrade",
-    "Services": [
-      "Paramount+",
-      "ViX"
-    ]
-  },
-  {
     "Date": "2026-12-11",
     "Start_Time": "01:30",
     "End_Time": "04:30",
@@ -1117,6 +1014,104 @@
       "ViaPlay Norge HD",
       "ViaPlay Suomi HD",
       "VOYO Pro TV Romania"
+    ]
+  },
+  {
+    "Date": "2026-12-14",
+    "Start_Time": "01:15",
+    "End_Time": "04:15",
+    "League": "Serie A",
+    "Matchup": "Napoli - AC Milan",
+    "Services": [
+      "Paramount+",
+      "TLN",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2026-12-14",
+    "Start_Time": "01:15",
+    "End_Time": "04:15",
+    "League": "Ligue 1",
+    "Matchup": "Lyon - Olympique Marseille",
+    "Services": [
+      "beIN USA",
+      "beIN USA Espanol",
+      "beIN Canada Espanol"
+    ]
+  },
+  {
+    "Date": "2026-12-14",
+    "Start_Time": "01:15",
+    "End_Time": "04:15",
+    "League": "Serie A",
+    "Matchup": "Napoli vs AC Milan",
+    "Services": [
+      "Arena Premium 3 Srbija HD",
+      "DAZN 1 Italia HD",
+      "DAZN Belgium",
+      "DAZN Deutsch",
+      "DAZN España",
+      "DAZN France",
+      "DAZN Great Britain",
+      "DAZN Ireland",
+      "DAZN Italia",
+      "HBO Max",
+      "MTV Katsomon+",
+      "Paramount+ USA",
+      "Peacock Premium USA",
+      "S Sport+ Streaming",
+      "Sport TV4 Portugal HD",
+      "TNT Sports 2 HD",
+      "TV2 Play Danmark",
+      "TV4 Play Sverige",
+      "VG+ Sport Norge",
+      "Ziggo Sport 2"
+    ]
+  },
+  {
+    "Date": "2026-12-14",
+    "Start_Time": "01:15",
+    "End_Time": "04:15",
+    "League": "Ligue 1",
+    "Matchup": "Lyon vs Marseille",
+    "Services": [
+      "Arena Sport 1 Srbija HD",
+      "Ligue 1+",
+      "Sport TV7 Portugal HD",
+      "ViaPlay Danmark HD",
+      "ViaPlay Nederland HD",
+      "ViaPlay Norge HD",
+      "ViaPlay Suomi HD",
+      "ViaPlay Sverige HD"
+    ]
+  },
+  {
+    "Date": "2026-12-14",
+    "Start_Time": "01:30",
+    "End_Time": "04:30",
+    "League": "La Liga",
+    "Matchup": "Real Madrid vs Osasuna",
+    "Services": [
+      "Arena Premium 2 Srbija HD",
+      "DAZN Belgium",
+      "DAZN Deutsch",
+      "DAZN España",
+      "DAZN France",
+      "DAZN Italia",
+      "DAZN Japan",
+      "DAZN LaLiga HD",
+      "DAZN Portugal",
+      "Disney+ Danmark",
+      "Disney+ Suomi",
+      "Disney+ Sverige",
+      "ESPN+ USA",
+      "Fast Sports",
+      "LaLiga TV Bar HD",
+      "S Sport+ Streaming",
+      "TV2 Play Norge",
+      "ViaPlay Norge HD",
+      "Ziggo Sport 1 HD"
     ]
   }
 ]
