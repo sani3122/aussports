@@ -750,5 +750,120 @@
       "TV2 Play Norge",
       "ViaPlay Norge HD"
     ]
+  },
+  {
+    "Date": "2026-12-13",
+    "Start_Time": "19:30",
+    "End_Time": "22:30",
+    "League": "Premier League",
+    "Matchup": "Arsenal FC - AFC Bournemouth",
+    "Services": [
+      "Peacock",
+      "NBCS Network",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2026-12-13",
+    "Start_Time": "19:30",
+    "End_Time": "22:30",
+    "League": "Premier League",
+    "Matchup": "Brighton & Hove Albion - Everton",
+    "Services": [
+      "Sling TV",
+      "USA Network",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2026-12-13",
+    "Start_Time": "19:30",
+    "End_Time": "22:30",
+    "League": "Premier League",
+    "Matchup": "Brighton vs Everton",
+    "Services": [
+      "Arena Sport 1 Srbija HD",
+      "beIN Connect MENA",
+      "beIN Connect Türkiye",
+      "beIN Sports MENA 2 HD",
+      "beIN Sports MENA 4 HD",
+      "Coupang Play OTT",
+      "DAZN Canada",
+      "DAZN España",
+      "DAZN Portugal",
+      "Monomax Streaming",
+      "Premier League+",
+      "Sky Go UK",
+      "Sky Sport MIX Deutsch HD",
+      "Sky Sports HD",
+      "Sky Sports Premier League HD",
+      "ViaPlay Danmark HD",
+      "ViaPlay Nederland HD",
+      "ViaPlay Norge HD",
+      "ViaPlay Suomi HD",
+      "ViaPlay Sverige HD",
+      "VOYO Pro TV Romania"
+    ]
+  },
+  {
+    "Date": "2026-12-13",
+    "Start_Time": "19:30",
+    "End_Time": "22:30",
+    "League": "Premier League",
+    "Matchup": "Arsenal vs Bournemouth",
+    "Services": [
+      "Arena Premium 1 Srbija HD",
+      "beIN Connect MENA",
+      "beIN Connect Türkiye",
+      "beIN Sports MENA 1 HD",
+      "beIN Sports MENA English 1 HD",
+      "Coupang Play OTT",
+      "DAZN Canada",
+      "DAZN España",
+      "DAZN Portugal",
+      "Monomax Streaming",
+      "Premier League+",
+      "Sky Go UK",
+      "Sky Sport Premier League DE HD",
+      "Sky Sports HD",
+      "Sky Sports Main Event HD",
+      "Sky Sports Main Event UHD",
+      "ViaPlay Danmark HD",
+      "ViaPlay Nederland HD",
+      "ViaPlay Norge HD",
+      "ViaPlay Suomi HD",
+      "ViaPlay Sverige HD",
+      "VOYO Pro TV Romania"
+    ]
+  },
+  {
+    "Date": "2026-12-13",
+    "Start_Time": "19:30",
+    "End_Time": "22:30",
+    "League": "Serie A",
+    "Matchup": "Inter Milan vs Torino",
+    "Services": [
+      "Arena Premium 2 Srbija HD",
+      "BBC Alba HD",
+      "BBC iPlayer",
+      "BBC Sport",
+      "BBC Sport Scotland Online",
+      "DAZN 1 Italia HD",
+      "DAZN Belgium",
+      "DAZN Deutsch",
+      "DAZN España",
+      "DAZN France",
+      "DAZN Great Britain",
+      "DAZN Ireland",
+      "DAZN Italia",
+      "MTV Katsomon+",
+      "Paramount+ USA",
+      "Peacock Premium USA",
+      "S Sport+ Streaming",
+      "Sport TV3 Portugal HD",
+      "TV2 Play Danmark",
+      "TV4 Play Sverige",
+      "VG+ Sport Norge"
+    ]
   }
 ]
