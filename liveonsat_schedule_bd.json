@@ -770,8 +770,6 @@
     "League": "Premier League",
     "Matchup": "Brighton & Hove Albion - Everton",
     "Services": [
-      "Sling TV",
-      "USA Network",
       "DAZN Canada"
     ]
   },
@@ -864,6 +862,113 @@
       "TV2 Play Danmark",
       "TV4 Play Sverige",
       "VG+ Sport Norge"
+    ]
+  },
+  {
+    "Date": "2026-12-13",
+    "Start_Time": "20:45",
+    "End_Time": "23:45",
+    "League": "La Liga",
+    "Matchup": "Deportivo vs Athletic Bilbao",
+    "Services": [
+      "Arena Premium 3 Srbija HD",
+      "DAZN Belgium",
+      "DAZN Deutsch",
+      "DAZN France",
+      "DAZN Italia",
+      "DAZN Japan",
+      "DAZN Portugal",
+      "Disney+ Danmark",
+      "Disney+ Suomi",
+      "Disney+ Sverige",
+      "ESPN+ USA",
+      "Fast Sports",
+      "LaLiga TV Bar HD",
+      "M+ LaLiga HD",
+      "M+ LaLiga HDR",
+      "Movistar Plus+ HD",
+      "Orange Fútbol 1 HD",
+      "S Sport+ Streaming",
+      "TV2 Play Norge",
+      "ViaPlay Norge HD"
+    ]
+  },
+  {
+    "Date": "2026-12-13",
+    "Start_Time": "22:00",
+    "End_Time": "01:00",
+    "League": "Premier League",
+    "Matchup": "Coventry City - Aston Villa",
+    "Services": [
+      "NBC Universo",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2026-12-13",
+    "Start_Time": "22:00",
+    "End_Time": "01:00",
+    "League": "Bundesliga",
+    "Matchup": "TSG 1899 Hoffenheim - Bayern München",
+    "Services": [
+      "Peacock ES",
+      "Telemundo",
+      "Fandango",
+      "DAZN Canada",
+      "OneSoccer"
+    ]
+  },
+  {
+    "Date": "2026-12-13",
+    "Start_Time": "22:00",
+    "End_Time": "01:00",
+    "League": "Premier League",
+    "Matchup": "Coventry City vs Aston Villa",
+    "Services": [
+      "Arena Premium 1 Srbija HD",
+      "beIN Connect MENA",
+      "beIN Connect Türkiye",
+      "beIN Sports MENA 1 HD",
+      "beIN Sports MENA English 1 HD",
+      "Coupang Play OTT",
+      "DAZN Canada",
+      "DAZN España",
+      "DAZN Portugal",
+      "Monomax Streaming",
+      "Premier League+",
+      "Sky Go UK",
+      "Sky Sport Premier League DE HD",
+      "Sky Sports Main Event HD",
+      "Sky Sports Main Event UHD",
+      "Sky Sports Premier League HD",
+      "Sky UK Ultra HD 1",
+      "ViaPlay Danmark HD",
+      "ViaPlay Nederland HD",
+      "ViaPlay Norge HD",
+      "ViaPlay Suomi HD",
+      "ViaPlay Sverige HD",
+      "ViaPlay TV Nederland HD",
+      "VOYO Pro TV Romania"
+    ]
+  },
+  {
+    "Date": "2026-12-13",
+    "Start_Time": "22:00",
+    "End_Time": "01:00",
+    "League": "Bundesliga",
+    "Matchup": "Hoffenheim vs Bayern Munich",
+    "Services": [
+      "Arena Premium 4 Srbija HD",
+      "beIN Sports France 5 HD max",
+      "OneFootball",
+      "Prime Video UK PPV",
+      "S Sport+ Streaming",
+      "ViaPlay Danmark HD",
+      "ViaPlay Nederland HD",
+      "ViaPlay Norge HD",
+      "ViaPlay Suomi HD",
+      "ViaPlay Sverige HD",
+      "ViaPlay Ísland HD"
     ]
   }
 ]
