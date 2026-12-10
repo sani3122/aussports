@@ -681,5 +681,47 @@
       "TV2 Play Norge",
       "ViaPlay Norge HD"
     ]
+  },
+  {
+    "Date": "2026-12-13",
+    "Start_Time": "17:00",
+    "End_Time": "20:00",
+    "League": "Serie A",
+    "Matchup": "Lazio - Roma",
+    "Services": [
+      "Paramount+",
+      "Telemundo",
+      "TLN",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2026-12-13",
+    "Start_Time": "17:00",
+    "End_Time": "20:00",
+    "League": "Serie A",
+    "Matchup": "Lazio vs Roma",
+    "Services": [
+      "Arena Premium 1 Srbija HD",
+      "beIN Sports Australia 3 HD",
+      "DAZN 1 Italia HD",
+      "DAZN Belgium",
+      "DAZN Deutsch",
+      "DAZN España",
+      "DAZN France",
+      "DAZN Great Britain",
+      "DAZN Ireland",
+      "DAZN Italia",
+      "HBO Max",
+      "MTV Katsomon+",
+      "Paramount+ USA",
+      "Peacock Premium USA",
+      "S Sport+ Streaming",
+      "Sport TV2 Portugal HD",
+      "TNT Sports 1 HD",
+      "TV2 Play Danmark",
+      "TV4 Play Sverige",
+      "VG+ Sport Norge"
+    ]
   }
 ]
