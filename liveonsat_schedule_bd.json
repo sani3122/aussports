@@ -991,5 +991,34 @@
       "ViaPlay Sverige HD",
       "ViaPlay Ísland HD"
     ]
+  },
+  {
+    "Date": "2026-12-13",
+    "Start_Time": "22:30",
+    "End_Time": "01:30",
+    "League": "Serie A",
+    "Matchup": "Parma vs Fiorentina",
+    "Services": [
+      "Arena Sport 1 Srbija HD",
+      "beIN Sports Australia 3 HD",
+      "DAZN Belgium",
+      "DAZN Deutsch",
+      "DAZN España",
+      "DAZN France",
+      "DAZN Great Britain",
+      "DAZN Ireland",
+      "DAZN Italia",
+      "MTV Katsomon+",
+      "Paramount+ USA",
+      "Peacock Premium USA",
+      "S Sport+ Streaming",
+      "Sky Sport 251 Italia HD",
+      "Sky Sport Calcio HD",
+      "Sky Sport Italia 4K UHD",
+      "TV2 Play Danmark",
+      "TV4 Play Sverige",
+      "VG+ Sport Norge",
+      "Ziggo Sport 2"
+    ]
   }
 ]
