@@ -117,6 +117,10 @@ def clean_team_name(name: str) -> str:
     return name.strip()
 
 
+def normalize_channel_key(name: str) -> str:
+    return re.sub(r"\s+", " ", (name or "")).strip().lower()
+
+
 def load_text(local_path: str, url: str) -> str:
     p = Path(local_path)
     if p.exists() and p.stat().st_size > 0:
@@ -186,7 +190,7 @@ def format_stream_lines(stream_spec: dict | str) -> list[str]:
 
 
 def fetch_channel_links() -> dict[str, list[dict]]:
-    """Returns {normalized_channel_name: [{'url': ..., 'key': ...}, ...]} preserving order."""
+    """Returns {exact_normalized_channel_name: [{'url': ..., 'key': ...}, ...]} preserving order."""
     channel_map: dict[str, list[dict]] = {}
     try:
         text = load_text(CHANNELS_TXT_LOCAL, CHANNELS_TXT_URL)
@@ -195,7 +199,7 @@ def fetch_channel_links() -> dict[str, list[dict]]:
             if not line or line.startswith("#") or "," not in line:
                 continue
             ch_name, ch_link = line.split(",", 1)
-            ch_key = re.sub(r"\s+", " ", ch_name).strip().lower()
+            ch_key = normalize_channel_key(ch_name)
             parsed = parse_stream_spec(ch_link)
             if ch_key and parsed["url"]:
                 bucket = channel_map.setdefault(ch_key, [])
@@ -208,23 +212,17 @@ def fetch_channel_links() -> dict[str, list[dict]]:
 
 
 def match_services_to_streams(services: list, channel_links: dict[str, list[dict]]) -> list[tuple[str, dict]]:
-    """Matches scraped service names against channel_links, expanding multiple entries per channel."""
+    """Matches scraped service names ONLY when the normalized name matches A-to-Z."""
     matched: list[tuple[str, dict]] = []
     seen_sigs: set[tuple[str, str | None]] = set()
 
     for service in services or []:
         svc_label = re.sub(r"\s+", " ", str(service or "")).strip()
-        svc_clean = svc_label.lower()
-        if not svc_clean:
+        svc_key = normalize_channel_key(svc_label)
+        if not svc_key:
             continue
 
-        stream_specs = channel_links.get(svc_clean)
-        if not stream_specs:
-            for ch_key, specs in channel_links.items():
-                if ch_key in svc_clean or svc_clean in ch_key:
-                    stream_specs = specs
-                    break
-
+        stream_specs = channel_links.get(svc_key)
         if not stream_specs:
             continue
 
