@@ -1,17 +1,6 @@
 [
   {
     "Date": "2026-12-10",
-    "Start_Time": "21:00",
-    "End_Time": "00:00",
-    "League": "UEFA Europa Conference League",
-    "Matchup": "Kairat - Universitatea Craiova",
-    "Services": [
-      "Paramount+",
-      "ViX"
-    ]
-  },
-  {
-    "Date": "2026-12-10",
     "Start_Time": "23:15",
     "End_Time": "02:15",
     "League": "UEFA Europa Conference League",
@@ -789,6 +778,8 @@
     "League": "Premier League",
     "Matchup": "Brighton & Hove Albion - Everton",
     "Services": [
+      "Sling TV",
+      "USA Network",
       "DAZN Canada"
     ]
   },
@@ -921,7 +912,9 @@
     "League": "Premier League",
     "Matchup": "Coventry City - Aston Villa",
     "Services": [
+      "Sling TV",
       "NBC Universo",
+      "USA Network",
       "DAZN Canada"
     ]
   },
@@ -1019,6 +1012,34 @@
       "TV4 Play Sverige",
       "VG+ Sport Norge",
       "Ziggo Sport 2"
+    ]
+  },
+  {
+    "Date": "2026-12-13",
+    "Start_Time": "23:00",
+    "End_Time": "02:00",
+    "League": "La Liga",
+    "Matchup": "Real Sociedad vs Getafe",
+    "Services": [
+      "Arena Premium 3 Srbija HD",
+      "DAZN Belgium",
+      "DAZN Deutsch",
+      "DAZN España",
+      "DAZN France",
+      "DAZN Italia",
+      "DAZN Japan",
+      "DAZN LaLiga HD",
+      "DAZN Portugal",
+      "Disney+ Danmark",
+      "Disney+ Suomi",
+      "Disney+ Sverige",
+      "ESPN+ USA",
+      "Fast Sports",
+      "LaLiga TV Bar HD",
+      "S Sport+ Streaming",
+      "TV2 Play Norge",
+      "ViaPlay Norge HD",
+      "Ziggo Sport 1 HD"
     ]
   }
 ]
