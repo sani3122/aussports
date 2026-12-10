@@ -267,7 +267,8 @@
       "M+ LaLiga HDR",
       "S Sport+ Streaming",
       "TV2 Play Norge",
-      "ViaPlay Norge HD"
+      "ViaPlay Norge HD",
+      "Ziggo Sport 2"
     ]
   },
   {
@@ -321,7 +322,8 @@
       "Sport TV2 Portugal HD",
       "TV2 Play Danmark",
       "TV4 Play Sverige",
-      "VG+ Sport Norge"
+      "VG+ Sport Norge",
+      "Ziggo Sport 2"
     ]
   },
   {
@@ -352,6 +354,7 @@
       "Nova Sports 3 Hellas HD",
       "OneFootball",
       "S Sport+ Streaming",
+      "Sky Sport Arena Italia HD",
       "ViaPlay Danmark HD",
       "ViaPlay Nederland HD",
       "ViaPlay Norge HD",
@@ -445,6 +448,7 @@
       "Premier League+",
       "Sky Sport MIX Deutsch HD",
       "Sport 24 Extra HD",
+      "SuperSport OTT 6",
       "ViaPlay Danmark HD",
       "ViaPlay Nederland HD",
       "ViaPlay Norge HD",
@@ -475,6 +479,9 @@
       "Premier League+",
       "Premier Sports 1 Ireland HD",
       "Sky Sport Premier League DE HD",
+      "Sky Sport Uno Italia HD",
+      "SuperSport OTT 4",
+      "SuperSport Premier League HD",
       "ViaPlay Danmark HD",
       "ViaPlay Nederland HD",
       "ViaPlay Norge HD",
@@ -508,7 +515,8 @@
       "M+ LaLiga HDR",
       "S Sport+ Streaming",
       "TV2 Play Norge",
-      "ViaPlay Norge HD"
+      "ViaPlay Norge HD",
+      "Ziggo Sport 1 HD"
     ]
   },
   {
@@ -544,7 +552,8 @@
       "S Sport+ Streaming",
       "TV2 Play Danmark",
       "TV4 Play Sverige",
-      "VG+ Sport Norge"
+      "VG+ Sport Norge",
+      "Ziggo Sport 2"
     ]
   },
   {
@@ -585,10 +594,12 @@
       "Premier League+",
       "Sky Go UK",
       "Sky Sport Premier League DE HD",
+      "Sky Sport Uno Italia HD",
       "Sky Sports Main Event HD",
       "Sky Sports Main Event UHD",
       "Sky Sports Premier League HD",
       "Sky UK Ultra HD 1",
+      "SuperSport Premier League HD",
       "ViaPlay Danmark HD",
       "ViaPlay Nederland HD",
       "ViaPlay Norge HD",
@@ -622,7 +633,8 @@
       "M+ LaLiga HDR",
       "S Sport+ Streaming",
       "TV2 Play Norge",
-      "ViaPlay Norge HD"
+      "ViaPlay Norge HD",
+      "Ziggo Sport 1 HD"
     ]
   },
   {
@@ -648,10 +660,12 @@
       "Sky Sport 251 Italia HD",
       "Sky Sport Calcio HD",
       "Sky Sport Italia 4K UHD",
+      "Sky Sport Uno Italia HD",
       "Sport TV3 Portugal HD",
       "TV2 Play Danmark",
       "TV4 Play Sverige",
-      "VG+ Sport Norge"
+      "VG+ Sport Norge",
+      "Ziggo Sport 2"
     ]
   },
   {
@@ -679,7 +693,8 @@
       "LaLiga TV Bar HD",
       "S Sport+ Streaming",
       "TV2 Play Norge",
-      "ViaPlay Norge HD"
+      "ViaPlay Norge HD",
+      "Ziggo Sport 1 HD"
     ]
   },
   {
@@ -721,7 +736,9 @@
       "TNT Sports 1 HD",
       "TV2 Play Danmark",
       "TV4 Play Sverige",
-      "VG+ Sport Norge"
+      "VG+ Sport Norge",
+      "Ziggo Sport 1 HD",
+      "Ziggo Sport 2"
     ]
   },
   {
@@ -732,6 +749,7 @@
     "Matchup": "Atletico Madrid vs Valencia",
     "Services": [
       "Arena Premium 3 Srbija HD",
+      "beIN Sports Australia 1 HD",
       "DAZN Belgium",
       "DAZN Deutsch",
       "DAZN España",
@@ -748,7 +766,8 @@
       "LaLiga TV Bar HD",
       "S Sport+ Streaming",
       "TV2 Play Norge",
-      "ViaPlay Norge HD"
+      "ViaPlay Norge HD",
+      "Ziggo Sport 5"
     ]
   },
   {
@@ -861,7 +880,8 @@
       "Sport TV3 Portugal HD",
       "TV2 Play Danmark",
       "TV4 Play Sverige",
-      "VG+ Sport Norge"
+      "VG+ Sport Norge",
+      "Ziggo Sport 2"
     ]
   },
   {
@@ -890,7 +910,8 @@
       "Orange Fútbol 1 HD",
       "S Sport+ Streaming",
       "TV2 Play Norge",
-      "ViaPlay Norge HD"
+      "ViaPlay Norge HD",
+      "Ziggo Sport 1 HD"
     ]
   },
   {
