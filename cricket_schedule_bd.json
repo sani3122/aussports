@@ -248,8 +248,8 @@
     "Services": [
       "TNT Sports",
       "HBO Max",
-      "TNT Sports 4",
-      "TNT Sports 6"
+      "TNT Sports 6",
+      "TNT Sports 4"
     ]
   },
   {
@@ -303,5 +303,50 @@
     "League": "One Day International",
     "Matchup": "West Indies Women vs Pakistan Women",
     "Services": []
+  },
+  {
+    "Date": "2026-12-16",
+    "Start_Time": "13:30",
+    "End_Time": "22:00",
+    "League": "One Day International",
+    "Matchup": "South Africa Women vs India Women",
+    "Services": [
+      "Sky Sports Cricket"
+    ]
+  },
+  {
+    "Date": "2026-12-16",
+    "Start_Time": "13:45",
+    "End_Time": "18:15",
+    "League": "Big Bash League",
+    "Matchup": "Sydney Thunder vs Adelaide Strikers",
+    "Services": [
+      "Sky Sports Main Event",
+      "Sky Sports"
+    ]
+  },
+  {
+    "Date": "2026-12-16",
+    "Start_Time": "14:00",
+    "End_Time": "22:30",
+    "League": "One Day International",
+    "Matchup": "India vs Sri Lanka",
+    "Services": [
+      "TNT Sports",
+      "HBO Max",
+      "TNT Sports 1"
+    ]
+  },
+  {
+    "Date": "2026-12-16",
+    "Start_Time": "20:00",
+    "End_Time": "00:30",
+    "League": "International League T20",
+    "Matchup": "TBC vs TBC",
+    "Services": [
+      "TNT Sports",
+      "HBO Max",
+      "TNT Sports 3"
+    ]
   }
 ]
