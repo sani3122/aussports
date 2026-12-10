@@ -305,7 +305,7 @@ LEAGUES_CONFIG = {
     "Carabao Cup": {"url": "https://www.livesportsontv.com/league/league-cup", "teams": None, "custom_filter": "premier_league_only"},
     "MLS": {"url": "https://www.livesportsontv.com/league/mls", "teams": {"inter miami", "philadelphia union", "los angeles fc"}},
     "Copa do Brasil": {"url": "https://www.livesportsontv.com/league/copa-do-brasil", "teams": {"palmeiras", "santos"}},
-    "Palmeiras Special Zone": {"url": "https://www.livesportsontv.com/team/palmeiras", "teams": None},
+    "FIFA Intercontinental Cup": {"url": "https://www.livesportsontv.com/league/intercontinental-cup", "teams": None},
 }
 
 EXTRACT_JS = r"""
