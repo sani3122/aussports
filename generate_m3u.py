@@ -8,6 +8,7 @@ Output: live_matches.m3u & cleaned generated_logos/ folder
 import json
 import math
 import os
+import random
 import re
 from datetime import datetime, timedelta
 from io import BytesIO
@@ -59,7 +60,6 @@ LEAGUE_DEFAULT_LOGOS: dict[str, list[str]] = {
     # "fifa intercontinental cup": ["fifa-intercontinental-cup.png", "FIFA Intercontinental Cup.png"],
     # "fa cup": ["fa-cup.png"],
     # "fifa world cup": ["fifa-world-cup.png"],
-    "fifa intercontinental cup": ["fifa-intercontinental-cup.png"]
 }
 
 # Card canvas & logo styling
@@ -82,7 +82,7 @@ GROUP_UPCOMING_FOOTBALL = "FOOTBALL||🔜UPCOMING EVENT"
 GROUP_UPCOMING_CRICKET = "CRICKET||🔜UPCOMING EVENT"
 
 # Upcoming window (in hours) & loop video placeholder
-UPCOMING_WINDOW_HOURS = 168
+UPCOMING_WINDOW_HOURS = 24
 UPCOMING_SOON_STREAM_URL = (
     "https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8"
 )
@@ -135,6 +135,10 @@ def clean_team_name(name: str) -> str:
 
 def normalize_channel_key(name: str) -> str:
     return re.sub(r"\s+", " ", (name or "")).strip().lower()
+
+
+def generate_9digit_code() -> str:
+    return str(random.randint(100_000_000, 999_999_999))
 
 
 def load_text(local_path: str, url: str) -> str:
@@ -567,7 +571,7 @@ def create_match_poster(
     status: str,
     start_dt: datetime,
     poster_key: str,
-) -> str:
+) -> tuple[str, str]:
     league_raw, league_styled = fetch_league_default_logo(league, sport)
     if league_raw is not None and league_styled is not None:
         raw_home = raw_away = league_raw
@@ -664,11 +668,12 @@ def create_match_poster(
     draw_centered_text(draw, BRANDING_TEXT.upper(), CARD_W // 2, CARD_H - 42, FONT_BRAND, (240, 245, 255, 200))
 
     os.makedirs(GENERATED_LOGOS_DIR, exist_ok=True)
-    out_filename = f"{poster_key}.png"
+    rand_code = generate_9digit_code()
+    out_filename = f"{poster_key}_{rand_code}.png"
     out_path = os.path.join(GENERATED_LOGOS_DIR, out_filename)
     card.convert("RGB").save(out_path, format="PNG", optimize=True)
 
-    return f"{GITHUB_RAW_BASE}/{GENERATED_LOGOS_DIR}/{out_filename}"
+    return out_filename, f"{GITHUB_RAW_BASE}/{GENERATED_LOGOS_DIR}/{out_filename}"
 
 
 # ==================== SCHEDULE & M3U ====================
@@ -732,10 +737,10 @@ def process_sport_schedule(
         if start_dt <= now_bd <= end_dt:
             matched_count += 1
             poster_key = f"{base_slug}_live"
-            active_poster_files.add(f"{poster_key}.png")
-            logo_url = create_match_poster(
+            out_filename, logo_url = create_match_poster(
                 home_team, away_team, league, sport, "LIVE", start_dt, poster_key
             )
+            active_poster_files.add(out_filename)
             group_title = GROUP_LIVE_CRICKET if sport == "cricket" else GROUP_LIVE_FOOTBALL
 
             total_streams = len(available_streams)
@@ -751,10 +756,10 @@ def process_sport_schedule(
         elif now_bd < start_dt <= upcoming_cutoff:
             matched_count += 1
             poster_key = f"{base_slug}_upcoming"
-            active_poster_files.add(f"{poster_key}.png")
-            logo_url = create_match_poster(
+            out_filename, logo_url = create_match_poster(
                 home_team, away_team, league, sport, "UPCOMING", start_dt, poster_key
             )
+            active_poster_files.add(out_filename)
             group_title = (
                 GROUP_UPCOMING_CRICKET if sport == "cricket" else GROUP_UPCOMING_FOOTBALL
             )
