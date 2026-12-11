@@ -58,6 +58,7 @@ LEAGUE_DEFAULT_LOGOS: dict[str, list[str]] = {
     # "fifa intercontinental cup": ["fifa-intercontinental-cup.png", "FIFA Intercontinental Cup.png"],
     # "fa cup": ["fa-cup.png"],
     # "fifa world cup": ["fifa-world-cup.png"],
+    "fifa intercontinental cup": ["fifa-intercontinental-cup.png"]
 }
 
 
