@@ -45,6 +45,21 @@ FOOTBALL_ICON_FOLDERS = [
     "football"
 ]
 CRICKET_ICON_FOLDER = "Cricket"
+LEAGUE_ICON_FOLDERS = [
+    "Leagues",
+    "leagues",
+    "competitions",
+    "icons",
+]
+
+# Map league names (lowercase) -> list of icon filenames (with or without .png)
+LEAGUE_DEFAULT_LOGOS: dict[str, list[str]] = {
+    # Example entries — add your leagues here:
+    # "fifa intercontinental cup": ["fifa-intercontinental-cup.png", "FIFA Intercontinental Cup.png"],
+    # "fa cup": ["fa-cup.png"],
+    # "fifa world cup": ["fifa-world-cup.png"],
+}
+
 
 # Card canvas & logo styling
 CARD_W, CARD_H = 1280, 720
@@ -426,7 +441,68 @@ def get_raw_and_styled_logo(team_name: str, sport: str) -> tuple[Image.Image | N
         return None, None
     return raw, apply_logo_stroke(raw)
 
+def fetch_league_default_logo(league_name: str, sport: str) -> tuple[Image.Image | None, Image.Image | None]:
+    """
+    If league_name has a configured default logo, returns (raw_logo, styled_logo)
+    to be used for BOTH sides of the match card without searching team logos.
+    """
+    league_key = re.sub(r"\s+", " ", (league_name or "").strip()).lower()
+    if not league_key or league_key not in LEAGUE_DEFAULT_LOGOS:
+        return None, None
 
+    cache_key = f"league_default:{sport}:{league_key}"
+    if cache_key in IMAGE_CACHE:
+        cached = IMAGE_CACHE[cache_key]
+        if cached is None:
+            return None, None
+        return cached.copy(), apply_logo_stroke(cached)
+
+    configured_names = LEAGUE_DEFAULT_LOGOS[league_key]
+    candidate_files: list[str] = []
+    seen = set()
+    for entry in configured_names:
+        entry_clean = (entry or "").strip()
+        if not entry_clean:
+            continue
+        variants = [
+            entry_clean,
+            entry_clean if entry_clean.lower().endswith(".png") else f"{entry_clean}.png",
+            f"{re.sub(r'[^a-z0-9]+', '-', entry_clean.lower()).strip('-')}.png",
+            f"{re.sub(r'[^a-z0-9]+', '_', entry_clean.lower()).strip('_')}.png",
+        ]
+        for v in variants:
+            if v and v not in seen:
+                seen.add(v)
+                candidate_files.append(v)
+
+    search_folders = LEAGUE_ICON_FOLDERS + (
+        [CRICKET_ICON_FOLDER] if sport == "cricket" else FOOTBALL_ICON_FOLDERS
+    )
+
+    for folder in search_folders:
+        for fname in candidate_files:
+            local_icon = Path("icons") / folder / fname
+            if local_icon.exists():
+                try:
+                    img = Image.open(local_icon).convert("RGBA")
+                    IMAGE_CACHE[cache_key] = img
+                    return img.copy(), apply_logo_stroke(img)
+                except Exception:
+                    pass
+
+            url = f"{GITHUB_RAW_BASE}/icons/{folder}/{fname}"
+            try:
+                res = requests.get(url, timeout=6)
+                if res.status_code == 200:
+                    img = Image.open(BytesIO(res.content)).convert("RGBA")
+                    IMAGE_CACHE[cache_key] = img
+                    return img.copy(), apply_logo_stroke(img)
+            except Exception:
+                continue
+
+    IMAGE_CACHE[cache_key] = None
+    return None, None
+    
 # ==================== POSTER RENDERER ====================
 def draw_centered_text(
     draw: ImageDraw.ImageDraw,
@@ -444,7 +520,14 @@ def draw_centered_text(
     if shadow_fill:
         draw.text((x + shadow_offset[0], y + shadow_offset[1]), text, font=font, fill=shadow_fill)
     draw.text((x, y), text, font=font, fill=fill)
-
+    league_raw, league_styled = fetch_league_default_logo(league, sport)
+    if league_raw is not None and league_styled is not None:
+        raw_home = raw_away = league_raw
+        home_logo = away_logo = league_styled
+    else:
+        raw_home, home_logo = get_raw_and_styled_logo(home_team, sport)
+        raw_away, away_logo = get_raw_and_styled_logo(away_team, sport) if away_team else (None, None)
+        
 
 def create_match_poster(
     home_team: str,
