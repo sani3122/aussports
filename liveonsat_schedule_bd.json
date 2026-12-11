@@ -126,6 +126,19 @@
     "Start_Time": "20:00",
     "End_Time": "23:00",
     "League": "Bundesliga",
+    "Matchup": "Borussia Dortmund - FC Augsburg",
+    "Services": [
+      "Peacock ES",
+      "NBC Universo",
+      "Fandango",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2026-12-12",
+    "Start_Time": "20:00",
+    "End_Time": "23:00",
+    "League": "Bundesliga",
     "Matchup": "Borussia Dortmund vs Augsburg",
     "Services": [
       "Arena Sport 2 Srbija HD",
@@ -143,6 +156,42 @@
       "ViaPlay Suomi HD",
       "ViaPlay Sverige HD",
       "ViaPlay Ísland HD"
+    ]
+  },
+  {
+    "Date": "2026-12-12",
+    "Start_Time": "20:30",
+    "End_Time": "23:30",
+    "League": "Premier League",
+    "Matchup": "Fulham - Brentford",
+    "Services": [
+      "Peacock",
+      "NBCS Network",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2026-12-12",
+    "Start_Time": "20:30",
+    "End_Time": "23:30",
+    "League": "Premier League",
+    "Matchup": "Ipswich Town - Newcastle United",
+    "Services": [
+      "Peacock",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2026-12-12",
+    "Start_Time": "20:30",
+    "End_Time": "23:30",
+    "League": "Premier League",
+    "Matchup": "Liverpool FC - Leeds United",
+    "Services": [
+      "Sling TV",
+      "Telemundo",
+      "USA Network",
+      "DAZN Canada"
     ]
   },
   {
@@ -267,6 +316,16 @@
   },
   {
     "Date": "2026-12-12",
+    "Start_Time": "21:45",
+    "End_Time": "00:45",
+    "League": "Ligue 1",
+    "Matchup": "PSG - Paris FC",
+    "Services": [
+      "beIN USA"
+    ]
+  },
+  {
+    "Date": "2026-12-12",
     "Start_Time": "22:30",
     "End_Time": "01:30",
     "League": "Serie A",
@@ -290,6 +349,21 @@
       "TV4 Play Sverige",
       "VG+ Sport Norge",
       "Ziggo Sport 2"
+    ]
+  },
+  {
+    "Date": "2026-12-12",
+    "Start_Time": "23:00",
+    "End_Time": "02:00",
+    "League": "Premier League",
+    "Matchup": "Manchester City - Chelsea",
+    "Services": [
+      "Sling TV",
+      "Peacock",
+      "NBC",
+      "Telemundo",
+      "NBC Sports 4K",
+      "Show more"
     ]
   },
   {
@@ -423,6 +497,19 @@
     "Start_Time": "17:00",
     "End_Time": "20:00",
     "League": "Serie A",
+    "Matchup": "Lazio - Roma",
+    "Services": [
+      "Paramount+",
+      "Telemundo",
+      "TLN",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2026-12-13",
+    "Start_Time": "17:00",
+    "End_Time": "20:00",
+    "League": "Serie A",
     "Matchup": "Lazio vs Roma",
     "Services": [
       "Arena Premium 1 Srbija HD",
@@ -476,6 +563,30 @@
       "TV2 Play Norge",
       "ViaPlay Norge HD",
       "Ziggo Sport 5"
+    ]
+  },
+  {
+    "Date": "2026-12-13",
+    "Start_Time": "19:30",
+    "End_Time": "22:30",
+    "League": "Premier League",
+    "Matchup": "Arsenal FC - AFC Bournemouth",
+    "Services": [
+      "Peacock",
+      "NBCS Network",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2026-12-13",
+    "Start_Time": "19:30",
+    "End_Time": "22:30",
+    "League": "Premier League",
+    "Matchup": "Brighton & Hove Albion - Everton",
+    "Services": [
+      "Sling TV",
+      "USA Network",
+      "DAZN Canada"
     ]
   },
   {
@@ -605,6 +716,33 @@
     "Start_Time": "22:00",
     "End_Time": "01:00",
     "League": "Premier League",
+    "Matchup": "Coventry City - Aston Villa",
+    "Services": [
+      "Sling TV",
+      "NBC Universo",
+      "USA Network",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2026-12-13",
+    "Start_Time": "22:00",
+    "End_Time": "01:00",
+    "League": "Bundesliga",
+    "Matchup": "TSG 1899 Hoffenheim - Bayern München",
+    "Services": [
+      "Peacock ES",
+      "Telemundo",
+      "Fandango",
+      "DAZN Canada",
+      "OneSoccer"
+    ]
+  },
+  {
+    "Date": "2026-12-13",
+    "Start_Time": "22:00",
+    "End_Time": "01:00",
+    "League": "Premier League",
     "Matchup": "Coventry City vs Aston Villa",
     "Services": [
       "Arena Premium 1 Srbija HD",
@@ -715,6 +853,18 @@
     "Start_Time": "00:00",
     "End_Time": "03:00",
     "League": "Bundesliga",
+    "Matchup": "Werder Bremen - Bayer Leverkusen",
+    "Services": [
+      "Peacock ES",
+      "Fandango",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2026-12-14",
+    "Start_Time": "00:00",
+    "End_Time": "03:00",
+    "League": "Bundesliga",
     "Matchup": "Werder Bremen vs Bayer Leverkusen",
     "Services": [
       "Arena Premium 4 Srbija HD",
@@ -728,6 +878,18 @@
       "ViaPlay Suomi HD",
       "ViaPlay Sverige HD",
       "ViaPlay Ísland HD"
+    ]
+  },
+  {
+    "Date": "2026-12-14",
+    "Start_Time": "00:30",
+    "End_Time": "03:30",
+    "League": "Premier League",
+    "Matchup": "Crystal Palace - Manchester United",
+    "Services": [
+      "Sling TV",
+      "USA Network",
+      "DAZN Canada"
     ]
   },
   {
@@ -761,6 +923,30 @@
       "ViaPlay Norge HD",
       "ViaPlay Suomi HD",
       "VOYO Pro TV Romania"
+    ]
+  },
+  {
+    "Date": "2026-12-14",
+    "Start_Time": "01:15",
+    "End_Time": "04:15",
+    "League": "Serie A",
+    "Matchup": "Napoli - AC Milan",
+    "Services": [
+      "Paramount+",
+      "TLN",
+      "DAZN Canada"
+    ]
+  },
+  {
+    "Date": "2026-12-14",
+    "Start_Time": "01:15",
+    "End_Time": "04:15",
+    "League": "Ligue 1",
+    "Matchup": "Lyon - Olympique Marseille",
+    "Services": [
+      "beIN USA",
+      "beIN USA Espanol",
+      "beIN Canada Espanol"
     ]
   },
   {
