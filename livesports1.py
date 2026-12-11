@@ -61,7 +61,8 @@ ALLOWED_LEAGUES = {
     "Premier League", "Serie A", "La Liga", "Bundesliga", "Ligue 1",
     "UEFA Champions League", "FIFA World Cup", "UEFA Nations League",
     "International Friendlies", "FA Cup", "Carabao Cup", "Brazilian Série A",
-    "MLS", "English Championship", "Argentinean Primera División", "AFC Champions League Elite"
+    "MLS", "English Championship", "Argentinean Primera División", "AFC Champions League Elite",
+    "FIFA Intercontinental Cup"
 }
 
 PREMIER_LEAGUE_TEAMS = {
