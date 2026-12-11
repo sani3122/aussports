@@ -83,7 +83,7 @@ GROUP_UPCOMING_FOOTBALL = "FOOTBALL||🔜UPCOMING EVENT"
 GROUP_UPCOMING_CRICKET = "CRICKET||🔜UPCOMING EVENT"
 
 # Upcoming window (in hours) & loop video placeholder
-UPCOMING_WINDOW_HOURS = 24
+UPCOMING_WINDOW_HOURS = 1
 UPCOMING_SOON_STREAM_URL = (
     "https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8"
 )
