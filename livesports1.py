@@ -89,6 +89,7 @@ ALLOWED_TEAMS_PER_LEAGUE = {
     "English Championship": {"sheffield united"},
     "Argentinean Primera División": None,
     "AFC Champions League Elite": None,
+    "FIFA Intercontinental Cup": {"palmeiras"},
 }
 
 # ==================== HELPER FUNCTIONS ====================
@@ -179,7 +180,9 @@ def normalize_league(league: str) -> str:
     if "friendly" in league_lower:
         return "International Friendlies"
     if "champions league" in league_lower and "uefa" not in league_lower and "2" not in league_lower:
-        return "AFC Champions League Elite"  
+        return "AFC Champions League Elite"
+    if "intercontinental cup" in league_lower:
+        return "FIFA Intercontinental Cup"
     return re.sub(r'\s+', ' ', (league or "").strip())
 
 # ==================== TEAM NAME MAPPING ====================
