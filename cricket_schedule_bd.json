@@ -1,14 +1,6 @@
 [
   {
     "Date": "2026-12-11",
-    "Start_Time": "04:00",
-    "End_Time": "08:30",
-    "League": "Women's T20",
-    "Matchup": "West Indies Women vs Pakistan Women",
-    "Services": []
-  },
-  {
-    "Date": "2026-12-11",
     "Start_Time": "07:50",
     "End_Time": "16:20",
     "League": "Test Match Cricket",
@@ -279,6 +271,73 @@
       "TNT Sports",
       "HBO Max",
       "TNT Sports 3"
+    ]
+  },
+  {
+    "Date": "2026-12-17",
+    "Start_Time": "06:00",
+    "End_Time": "14:30",
+    "League": "Test Match Cricket",
+    "Matchup": "Australia vs New Zealand",
+    "Services": [
+      "TNT Sports",
+      "HBO Max",
+      "TNT Sports 1"
+    ]
+  },
+  {
+    "Date": "2026-12-17",
+    "Start_Time": "13:30",
+    "End_Time": "22:00",
+    "League": "Test Match Cricket",
+    "Matchup": "South Africa vs England",
+    "Services": [
+      "Sky Sports Cricket",
+      "Sky Sports Main Event",
+      "Sky Sports"
+    ]
+  },
+  {
+    "Date": "2026-12-17",
+    "Start_Time": "13:45",
+    "End_Time": "18:15",
+    "League": "Big Bash League",
+    "Matchup": "Hobart Hurricanes vs Brisbane Heat",
+    "Services": [
+      "Sky Sports"
+    ]
+  },
+  {
+    "Date": "2026-12-17",
+    "Start_Time": "20:00",
+    "End_Time": "00:30",
+    "League": "International League T20",
+    "Matchup": "TBC vs TBC",
+    "Services": [
+      "TNT Sports",
+      "HBO Max",
+      "TNT Sports 2"
+    ]
+  },
+  {
+    "Date": "2026-12-17",
+    "Start_Time": "23:30",
+    "End_Time": "08:00",
+    "League": "One Day International",
+    "Matchup": "West Indies Women vs Pakistan Women",
+    "Services": []
+  },
+  {
+    "Date": "2026-12-18",
+    "Start_Time": "03:30",
+    "End_Time": "12:00",
+    "League": "One Day International",
+    "Matchup": "New Zealand Women vs Bangladesh Women",
+    "Services": [
+      "TNT Sports",
+      "HBO Max",
+      "TNT Sports 3",
+      "TNT Sports 10"
     ]
   }
 ]
