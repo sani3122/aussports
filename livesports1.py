@@ -1,575 +1,822 @@
 #!/usr/bin/env python3
 """
-Live Sports Schedule Scraper (Livesportsontv + Footonsat)
-Converted to Strictly Bangladesh Standard Time (BST - Asia/Dhaka)
-Filtered for Football / Soccer Only + MLS (Inter Miami Only + Custom Channel)
-Output: liveonsat_schedule_bd.json
+Live Match M3U Playlist Generator (Football + Cricket, Live + Upcoming)
+Timezone: Bangladesh Standard Time (Asia/Dhaka, GMT+6)
+Output: live_matches.m3u & cleaned generated_logos/ folder
 """
 
-import asyncio
 import json
+import math
+import os
+import random
 import re
-import unicodedata
-import aiohttp
 from datetime import datetime, timedelta
+from io import BytesIO
+from pathlib import Path
 import pytz
-from playwright.async_api import async_playwright
+import requests
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 # ==================== CONFIGURATION ====================
-BANGLADESH_TZ = pytz.timezone("Asia/Dhaka")  # GMT+6
-WITA_TZ = pytz.timezone("Asia/Makassar")     # GMT+8 (Page default render timezone)
+BANGLADESH_TZ = pytz.timezone("Asia/Dhaka")
 
-TIME_RANGE_HOURS_BEFORE = 4
-TIME_RANGE_HOURS_AFTER = 72
-PRE_MATCH_EARLY_MINUTES = 30                 # Start_Time is shifted 30 mins earlier than kickoff
-MATCH_DURATION_HOURS = 2
-MATCH_DURATION_MINUTES = 30                  # End_Time is calculated from real kickoff time
-OUTPUT_FILE = "liveonsat_schedule_bd.json"
+GITHUB_RAW_BASE = "https://raw.githubusercontent.com/sani3122/sanify/main"
+BRANDING_TEXT = "SANIFY TV"
 
-# Custom channel(s) to assign whenever Inter Miami plays
-INTER_MIAMI_CUSTOM_CHANNELS = ["Inter Miami", "Alwan Sport 1"]
-REPLACE_INTER_MIAMI_CHANNELS = True
+FOOTBALL_JSON_LOCAL = "liveonsat_schedule_bd.json"
+CRICKET_JSON_LOCAL = "cricket_schedule_bd.json"
+CHANNELS_TXT_LOCAL = "channels.txt"
 
-CUSTOM_TEAM_CHANNELS = {
-    "inter miami": {
-        "channels": INTER_MIAMI_CUSTOM_CHANNELS,
-        "replace": REPLACE_INTER_MIAMI_CHANNELS,
-    },
-    "los angeles fc": {
-        "channels": ["Los Angeles FC"],
-        "replace": True
-    },
-    "philadelphia union": {
-        "channels": ["PH Union"],
-        "replace": True
-    },
-}
+FOOTBALL_JSON_URL = f"{GITHUB_RAW_BASE}/liveonsat_schedule_bd.json"
+CRICKET_JSON_URL = f"{GITHUB_RAW_BASE}/cricket_schedule_bd.json"
+CHANNELS_TXT_URL = "https://raw.githubusercontent.com/sani3122/Why/refs/heads/main/channels.txt"
 
-FOOTONSAT_URLS = [
-    "https://raw.githubusercontent.com/fairbird/footonsat-api/refs/heads/main/premierleague.json",
-    "https://raw.githubusercontent.com/fairbird/footonsat-api/refs/heads/main/seriea.json",
-    "https://raw.githubusercontent.com/fairbird/footonsat-api/refs/heads/main/laliga.json",
-    "https://raw.githubusercontent.com/fairbird/footonsat-api/refs/heads/main/bundesliga.json",
-    "https://raw.githubusercontent.com/fairbird/footonsat-api/refs/heads/main/ligue1.json",
-    "https://raw.githubusercontent.com/fairbird/footonsat-api/refs/heads/main/worldcup.json",
-    "https://raw.githubusercontent.com/fairbird/footonsat-api/refs/heads/main/today.json",
-    "https://raw.githubusercontent.com/fairbird/footonsat-api/refs/heads/main/tomorrow.json"
+FOOTBALL_ICON_FOLDERS = [
+    "LaLiga",
+    "Serie-A",
+    "UEFA-Champions-League",
+    "PremierLeague",
+    "UEFA-Nation-League",
+    "FIFA-WC",
+    "Ligue 1",
+    "Brazilian Série A",
+    "Bundesliga",
+    "AFC Champions League Elite",
+    "English Championship",
+    "football"
+]
+CRICKET_ICON_FOLDER = "Cricket"
+
+LEAGUE_ICON_FOLDERS = [
+    "Leagues",
+    "leagues",
+    "competitions",
+    "icons",
 ]
 
-# ==================== ALLOWED LEAGUES (FOOTBALL ONLY) ====================
-ALLOWED_LEAGUES = {
-    "Premier League", "Serie A", "La Liga", "Bundesliga", "Ligue 1",
-    "UEFA Champions League", "FIFA World Cup", "UEFA Nations League",
-    "International Friendlies", "FA Cup", "Carabao Cup", "Brazilian Série A",
-    "MLS", "English Championship", "Argentinean Primera División", "AFC Champions League Elite",
-    "FIFA Intercontinental Cup"
+# Map league names (lowercase) -> list of icon filenames (with or without .png)
+LEAGUE_DEFAULT_LOGOS: dict[str, list[str]] = {
+    # Example entries — add your leagues here:
+    # "fifa intercontinental cup": ["fifa-intercontinental-cup.png", "FIFA Intercontinental Cup.png"],
+    # "fa cup": ["fa-cup.png"],
+    # "fifa world cup": ["fifa-world-cup.png"],
 }
 
-PREMIER_LEAGUE_TEAMS = {
-    "arsenal", "aston villa", "bournemouth", "brentford", "brighton", "chelsea",
-    "crystal palace", "everton", "fulham", "leeds united", "liverpool", "manchester city",
-    "manchester united", "newcastle", "nottingham forest", "sunderland", "tottenham",
-    "hull city", "ipswich town", "coventry city"
-}
+# Card canvas & logo styling
+CARD_W, CARD_H = 1280, 720
+LOGO_MAX_SIZE = (210, 210)
+LOGO_STROKE_WIDTH = 6
+LOGO_STROKE_COLOR = (255, 255, 255, 240)
+LOGO_SHADOW_COLOR = (0, 0, 0, 155)
 
-ALLOWED_TEAMS_PER_LEAGUE = {
-    "Premier League": PREMIER_LEAGUE_TEAMS,
-    "Serie A": None,
-    "La Liga": None,
-    "Bundesliga": {"bayern munich", "borussia dortmund", "bayer leverkusen"},
-    "Ligue 1": {"psg", "paris saint-germain", "marseille", "olympique marseille"},
-    "FA Cup": PREMIER_LEAGUE_TEAMS,
-    "Carabao Cup": PREMIER_LEAGUE_TEAMS,
-    "UEFA Champions League": None,
-    "FIFA World Cup": None,
-    "UEFA Nations League": None,
-    "Brazilian Série A": None,
-    "International Friendlies": None,
-    "MLS": {"inter miami", "los angeles fc", "philadelphia union"},
-    "English Championship": {"sheffield united"},
-    "Argentinean Primera División": None,
-    "AFC Champions League Elite": None,
-    "FIFA Intercontinental Cup": {"palmeiras"},
-}
+# Tilted split background & brightness tuning
+SPLIT_ANGLE_DEG = -14.0      # Angled transition across the middle
+SPLIT_BLEND_WIDTH = 0.28     # Width of smooth blend band across center
+BG_BRIGHTNESS_FACTOR = 0.72  # Brighter & richer than 0.44 while keeping contrast
+BG_SATURATION_BOOST = 1.35
 
-# ==================== HELPER FUNCTIONS ====================
-def strip_accents(text: str) -> str:
-    return "".join(
-        ch for ch in unicodedata.normalize("NFKD", text or "")
-        if not unicodedata.combining(ch)
+# Group titles
+GROUP_LIVE_FOOTBALL = "FOOTBALL||🔴LIVE NOW"
+GROUP_LIVE_CRICKET = "CRICKET||🔴LIVE NOW"
+GROUP_UPCOMING_FOOTBALL = "FOOTBALL||🔜UPCOMING EVENT"
+GROUP_UPCOMING_CRICKET = "CRICKET||🔜UPCOMING EVENT"
+
+# Upcoming window (in hours) & loop video placeholder
+UPCOMING_WINDOW_HOURS = 24
+UPCOMING_SOON_STREAM_URL = (
+    "https://raw.githubusercontent.com/sani3122/zyphovy/refs/heads/main/stream-here/master.m3u8"
+)
+UPCOMING_LOOP_STREAM = True
+
+M3U_OUTPUT_FILE = "live_matches.m3u"
+GENERATED_LOGOS_DIR = "generated_logos"
+
+IMAGE_CACHE: dict[str, Image.Image | None] = {}
+
+
+# ==================== FONTS ====================
+def load_font(size: int, bold: bool = False):
+    font_candidates = (
+        [
+            "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+            "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
+        ]
+        if bold
+        else [
+            "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+            "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
+        ]
     )
-
-def parse_short_date(date_str: str, ref_date):
-    if not date_str:
-        return None
-    s = date_str.strip().replace(',', '')
-    s = re.sub(r'\s+\d{4}$', '', s).strip()
-
-    for fmt in ("%b %d", "%d %b", "%B %d", "%d %B"):
-        try:
-            dt = datetime.strptime(s, fmt)
-            dt = dt.replace(year=ref_date.year)
-            delta = (dt.date() - ref_date).days
-            if delta < -180:
-                dt = dt.replace(year=ref_date.year + 1)
-            elif delta > 180:
-                dt = dt.replace(year=ref_date.year - 1)
-            return dt.date()
-        except ValueError:
-            continue
-    return None
-
-def is_within_time_range(dt: datetime, ref: datetime) -> bool:
-    start = ref - timedelta(hours=TIME_RANGE_HOURS_BEFORE)
-    end = ref + timedelta(hours=TIME_RANGE_HOURS_AFTER)
-    return start <= dt <= end
-
-def is_youth_or_women(matchup: str, league: str) -> bool:
-    combined = f"{matchup} {league}".lower()
-    women_keywords = [
-        "women", "womens", "women's", "woman", "female", "frauen", "damen", "weiblich",
-        "donne", "femminile", "mujeres", "femenino", "femenina", "femmes", "féminin",
-        "féminine", "mulheres", "feminino", "vrouwen", "női", "kadın", "w/serie"
-    ]
-    youth_keywords = [
-        "youth", "junior", "academy", "reserves", "reserve", "ii", "zweite", "second team",
-        "sub", "u-", "under", "jugend", "juniorer", "giovanili", "primavera", "cantera",
-        "filial", "jeunes", "espoirs", "jong", "beloften", "greek super"
-    ]
-    for kw in women_keywords + youth_keywords:
-        if kw in combined:
-            return True
-    return False
-
-def normalize_league(league: str) -> str:
-    league_lower = strip_accents(league or "").lower()
-    if "major league soccer" in league_lower or re.search(r'\bmls\b', league_lower):
-        return "MLS"
-    if "fa cup" in league_lower:
-        return "FA Cup"
-    if "carabao cup" in league_lower or "league cup" in league_lower:
-        return "Carabao Cup"
-    if "premier league" in league_lower:
-        return "Premier League"
-    if "english championship" in league_lower or "championship" in league_lower:
-        return "English Championship"
-    if "serie a" in league_lower and "brazil" not in league_lower and "brazilian" not in league_lower:
-        return "Serie A"
-    if "brazilian" in league_lower or "brazil" in league_lower:
-        return "Brazilian Série A"
-    if "argentine" in league_lower or "argentina" in league_lower:
-        return "Argentinean Primera División"
-    if "la liga" in league_lower or "primera" in league_lower and 2 not in league_lower:
-        return "La Liga"
-    if "bundesliga" in league_lower:
-        return "Bundesliga"
-    if "ligue 1" in league_lower:
-        return "Ligue 1"
-    if "champions league" in league_lower and "afc" not in league_lower and "elite" not in league_lower:
-        return "UEFA Champions League"
-    if "europa league" in league_lower:
-        return "UEFA Europa League"
-    if "conference league" in league_lower:
-        return "UEFA Europa Conference League"
-    if "nations league" in league_lower:
-        return "UEFA Nations League"
-    if "european championship" in league_lower or "euro" in league_lower:
-        return "UEFA European Championship"
-    if "world cup" in league_lower:
-        return "FIFA World Cup"
-    if "friendly" in league_lower:
-        return "International Friendlies"
-    if "champions league" in league_lower and "uefa" not in league_lower and "2" not in league_lower:
-        return "AFC Champions League Elite"
-    if "intercontinental cup" in league_lower:
-        return "FIFA Intercontinental Cup"
-    return re.sub(r'\s+', ' ', (league or "").strip())
-
-# ==================== TEAM NAME MAPPING ====================
-TEAM_NAME_MAPPING = {
-    # Premier League
-    "manchester united": "Manchester United", "man utd": "Manchester United", "man united": "Manchester United",
-    "manchester city": "Manchester City", "man city": "Manchester City",
-    "arsenal": "Arsenal", "chelsea": "Chelsea", "liverpool": "Liverpool", "tottenham hotspur": "Tottenham Hotspur",
-    "tottenham": "Tottenham Hotspur", "spurs": "Tottenham Hotspur", "aston villa": "Aston Villa",
-    "newcastle united": "Newcastle United", "newcastle": "Newcastle United", "west ham united": "West Ham United",
-    "west ham": "West Ham United", "everton": "Everton", "fulham": "Fulham", "crystal palace": "Crystal Palace",
-    "brighton & hove albion": "Brighton", "brighton": "Brighton", "brentford": "Brentford", "leeds united": "Leeds United",
-    "wolverhampton wanderers": "Wolverhampton Wanderers", "wolves": "Wolverhampton Wanderers",
-    "nottingham forest": "Nottingham Forest", "sunderland": "Sunderland", "leicester city": "Leicester City",
-    "southampton": "Southampton", "burnley": "Burnley", "ipswich town": "Ipswich Town",
-
-    # La Liga
-    "real madrid": "Real Madrid", "madrid": "Real Madrid", "fc barcelona": "Barcelona", "barcelona": "Barcelona",
-    "atletico madrid": "Atletico Madrid", "atletico": "Atletico Madrid",
-    "real sociedad": "Real Sociedad", "real betis": "Real Betis", "athletic bilbao": "Athletic Bilbao",
-    "valencia": "Valencia", "villarreal": "Villarreal", "sevilla": "Sevilla", "getafe": "Getafe",
-    "espanyol": "Espanyol", "osasuna": "Osasuna", "rayo vallecano": "Rayo Vallecano", "girona": "Girona",
-    "deportivo a coruna": "Deportivo", "deportivo la coruna": "Deportivo", "deportivo": "Deportivo",
-
-    # Serie A
-    "ac milan": "AC Milan", "milan": "AC Milan", "inter milan": "Inter Milan", "inter": "Inter Milan",
-    "juventus": "Juventus", "juve": "Juventus", "napoli": "Napoli", "roma": "Roma", "as roma": "Roma",
-    "lazio": "Lazio", "atalanta": "Atalanta", "fiorentina": "Fiorentina", "torino": "Torino", "bologna": "Bologna",
-
-    # Bundesliga
-    "bayern munich": "Bayern Munich", "bayern": "Bayern Munich",
-    "borussia dortmund": "Borussia Dortmund", "dortmund": "Borussia Dortmund", "bayer leverkusen": "Bayer Leverkusen",
-    "rb leipzig": "RB Leipzig", "eintracht frankfurt": "Eintracht Frankfurt", "vfb stuttgart": "VfB Stuttgart",
-
-    # Ligue 1
-    "psg": "Paris Saint-Germain", "paris saint-germain": "Paris Saint-Germain", "marseille": "Marseille",
-    "lyon": "Lyon", "monaco": "Monaco", "lille": "Lille", "nice": "Nice", "rennes": "Rennes",
-
-    # Argentina
-    "rosario central": "Rosario Central",
-    "boca juniors": "Boca Juniors",
-    "river plate": "River Plate",
-}
-
-def normalize_team_name(name: str) -> str:
-    if not name:
-        return name
-    cleaned_orig = re.sub(r'\s+', ' ', name).strip()
-    name_lower = strip_accents(cleaned_orig).lower()
-    name_lower = re.sub(r'\b(fc|sc|as|us|ac|ssc|sv|tsv|vfl|cf|cd|ca|club)\b', ' ', name_lower)
-    name_lower = re.sub(r'[^\w\s]', ' ', name_lower)
-    name_lower = re.sub(r'\s+', ' ', name_lower).strip()
-
-    best_match = cleaned_orig
-    best_len = 0
-    for key, canonical in TEAM_NAME_MAPPING.items():
-        norm_key = strip_accents(key).lower().strip()
-        if re.search(rf'(?:^|\b){re.escape(norm_key)}(?:$|\b)', name_lower) and len(norm_key) > best_len:
-            best_len = len(norm_key)
-            best_match = canonical
-    return best_match
-
-def normalize_matchup(matchup: str):
-    matchup = re.sub(r'\s+', ' ', (matchup or "")).strip()
-    home = away = None
-    if '@' in matchup:
-        parts = [p.strip() for p in matchup.split('@')]
-        if len(parts) == 2:
-            away, home = parts
-    elif re.search(r'\s+vs\s+', matchup, flags=re.IGNORECASE):
-        parts = [p.strip() for p in re.split(r'\s+vs\s+', matchup, flags=re.IGNORECASE)]
-        if len(parts) == 2:
-            home, away = parts
-    if not away or not home:
-        return matchup
-    away_norm = normalize_team_name(away)
-    home_norm = normalize_team_name(home)
-    return f"{home_norm} vs {away_norm}"
-
-def is_match_allowed(league: str, matchup: str) -> bool:
-    if league not in ALLOWED_LEAGUES:
-        return False
-    if league in {"International Friendlies", "Brazilian Série A", "Argentinean Primera División"}:
-        return True
-    allowed_teams = ALLOWED_TEAMS_PER_LEAGUE.get(league)
-    if allowed_teams is None:
-        return True
-    matchup_lower = strip_accents(matchup or "").lower()
-    return any(strip_accents(team).lower() in matchup_lower for team in allowed_teams)
-
-def apply_custom_channels(matchup: str, channels: list) -> list:
-    """Assigns custom channels from CUSTOM_TEAM_CHANNELS whenever a matching team plays."""
-    matchup_lower = strip_accents(matchup or "").lower()
-    deduped = list(dict.fromkeys(channels or []))
-
-    for team_key, rule in CUSTOM_TEAM_CHANNELS.items():
-        if strip_accents(team_key).lower() in matchup_lower:
-            custom_list = list(rule.get("channels", []))
-            if rule.get("replace", True):
-                return custom_list
-            merged = list(custom_list)
-            for ch in deduped:
-                if ch not in merged:
-                    merged.append(ch)
-            return merged
-
-    return deduped
-
-# ==================== LIVESPORTSONTV CONFIG (FOOTBALL ONLY) ====================
-LEAGUES_CONFIG = {
-    "Premier League": {"url": "https://www.livesportsontv.com/league/premier-league", "teams": PREMIER_LEAGUE_TEAMS},
-    "Serie A": {"url": "https://www.livesportsontv.com/league/serie-a", "teams": {"inter milan", "ac milan", "napoli", "juventus", "roma", "atalanta", "lazio"}},
-    "La Liga": {"url": "https://www.livesoccertv.com/competitions/spain/primera-division/", "teams": {"barcelona", "real madrid", "atletico madrid"}},
-    "Bundesliga": {"url": "https://www.livesportsontv.com/league/bundesliga-5", "teams": {"bayern", "borussia dortmund", "bayer leverkusen"}},
-    "Ligue 1": {"url": "https://www.livesportsontv.com/league/ligue-1-3", "teams": {"psg", "marseille"}},
-    "UEFA Champions League": {"url": "https://www.livesportsontv.com/league/uefa-champions-league", "teams": None},
-    "UEFA Europa League": {"url": "https://www.livesportsontv.com/league/uefa-europa-league", "teams": None},
-    "UEFA Europa Conference League": {"url": "https://www.livesportsontv.com/league/uefa-conference-league", "teams": None},
-    "UEFA European Championship": {"url": "https://www.livesportsontv.com/league/uefa-european-championship", "teams": None},
-    "FIFA World Cup": {"url": "https://www.livesportsontv.com/league/world-cup-5", "teams": None},
-    "UEFA Nations League": {"url": "https://www.livesportsontv.com/league/uefa-nations-league", "teams": None},
-    "International Friendlies": {"url": "https://www.livesportsontv.com/league/international-friendly-2", "teams": None},
-    "FA Cup": {"url": "https://www.livesportsontv.com/league/fa-cup", "teams": None, "custom_filter": "premier_league_only"},
-    "Carabao Cup": {"url": "https://www.livesportsontv.com/league/league-cup", "teams": None, "custom_filter": "premier_league_only"},
-    "MLS": {"url": "https://www.livesportsontv.com/league/mls", "teams": {"inter miami", "philadelphia union", "los angeles fc"}},
-    "Copa do Brasil": {"url": "https://www.livesportsontv.com/league/copa-do-brasil", "teams": {"palmeiras", "santos"}},
-    "FIFA Intercontinental Cup": {"url": "https://www.livesportsontv.com/league/intercontinental-cup", "teams": None},
-}
-
-EXTRACT_JS = r"""
-() => {
-    const output = [];
-    const extractDate = (eventElement) => {
-        const dateEl = eventElement.querySelector('[class*="FixtureItem_date" i], [class*="FixtureListByTime_date" i]');
-        if (dateEl) {
-            const t = (dateEl.textContent || '').trim();
-            if (t) return t;
-        }
-        const MONTHS_ABBR = ['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'];
-        const MONTHS_FULL = ['january','february','march','april','may','june','july','august','september','october','november','december'];
-        const allMonths = MONTHS_ABBR.concat(MONTHS_FULL);
-        const candidates = eventElement.querySelectorAll('div, span');
-        for (const el of candidates) {
-            let t = (el.textContent || '').trim();
-            if (!t || t.length > 25) continue;
-            t = t.replace(/,?\s*\d{4}$/, '').trim();
-            let month = null, day = null;
-            const m1 = t.match(/^([A-Za-z]+)\s+(\d{1,2})$/);
-            const m2 = t.match(/^(\d{1,2})\s+([A-Za-z]+)$/);
-            if (m1) { month = m1[1].toLowerCase(); day = parseInt(m1[2]); }
-            else if (m2) { day = parseInt(m2[1]); month = m2[2].toLowerCase(); }
-            if (month && day && allMonths.includes(month)) return t;
-        }
-        return '';
-    };
-
-    const extractChannels = (eventElement) => {
-        const channels = [];
-        const seen = new Set();
-        const add = (name) => {
-            name = (name || '').replace(/\s+/g, ' ').trim();
-            if (!name) return;
-            const low = name.toLowerCase();
-            if (['logo', 'image', 'icon', 'team logo', 'channel'].includes(low)) return;
-            if (low.length < 2 || low.length > 80) return;
-            if (seen.has(low)) return;
-            seen.add(low);
-            channels.push(name);
-        };
-
-        let chips = Array.from(eventElement.querySelectorAll('[class*="channelChip" i], [class*="ChannelChip"], [class*="channel-chip"]'));
-        for (const el of chips) {
-            let name = el.querySelector('[class*="channelChipText" i], [class*="ChannelChipText"]')?.textContent || '';
-            if (!name) name = el.querySelector('img')?.getAttribute('alt') || el.textContent || '';
-            add(name);
-        }
-        if (channels.length === 0) {
-            const links = eventElement.querySelectorAll('a[href*="/channel/"]');
-            for (const link of links) {
-                add(link.textContent?.trim() || link.querySelector('img')?.getAttribute('alt')?.trim() || '');
-            }
-        }
-        return channels;
-    };
-
-    const eventElements = document.querySelectorAll('[class*="FixtureItem_container__"]');
-    for (const eventElement of eventElements) {
-        const link = eventElement.querySelector('a[href*="/match/"]');
-        const title = link?.getAttribute("aria-label")?.trim();
-        const href = link?.getAttribute("href");
-        const time = eventElement.querySelector('[class*="FixtureItem_time__"]')?.textContent?.trim() || "";
-        const dateText = extractDate(eventElement);
-        if (title && href && time) {
-            output.push({ title, href, time, date: dateText, channels: extractChannels(eventElement) });
-        }
-    }
-    return output;
-}
-"""
-
-async def scrape_livesportsontv(ref_bd_time: datetime):
-    all_games = []
-    semaphore = asyncio.Semaphore(4)
-
-    async def scrape_one(league_name, cfg):
-        async with semaphore:
-            return await scrape_league(league_name, cfg, ref_bd_time)
-
-    tasks = [scrape_one(name, cfg) for name, cfg in LEAGUES_CONFIG.items()]
-    results = await asyncio.gather(*tasks, return_exceptions=True)
-
-    for result in results:
-        if isinstance(result, list):
-            all_games.extend(result)
-
-    return all_games
-
-async def scrape_league(league_name: str, cfg: dict, ref_bd_time: datetime):
-    url = cfg["url"]
-    team_filter = cfg.get("teams")
-    games = []
-
-    async with async_playwright() as p:
-        browser = await p.chromium.launch(headless=True, args=["--no-sandbox", "--disable-gpu"])
-        context = await browser.new_context(
-            locale="en-US", timezone_id="Asia/Makassar",
-            user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36"
-        )
-        page = await context.new_page()
-        try:
-            await page.goto(url, wait_until="domcontentloaded", timeout=60000)
-            await page.wait_for_timeout(2000)
-            raw_events = await page.evaluate(EXTRACT_JS)
-
-            for raw in raw_events:
-                match = re.match(r'(\d{1,2}):(\d{2})\s*(AM|PM)', raw['time'], re.IGNORECASE)
-                if not match:
-                    continue
-                hour, minute = int(match.group(1)), int(match.group(2))
-                meridiem = match.group(3).upper()
-                if meridiem == 'PM' and hour != 12:
-                    hour += 12
-                elif meridiem == 'AM' and hour == 12:
-                    hour = 0
-
-                event_date = parse_short_date(raw.get('date', ''), ref_bd_time.date())
-                if not event_date:
-                    continue
-
-                page_dt = WITA_TZ.localize(datetime(event_date.year, event_date.month, event_date.day, hour, minute))
-                bd_kickoff_dt = page_dt.astimezone(BANGLADESH_TZ)
-                bd_start_dt = bd_kickoff_dt - timedelta(minutes=PRE_MATCH_EARLY_MINUTES)
-                bd_end_dt = bd_kickoff_dt + timedelta(hours=MATCH_DURATION_HOURS, minutes=MATCH_DURATION_MINUTES)
-
-                if not is_within_time_range(bd_kickoff_dt, ref_bd_time):
-                    continue
-
-                matchup = raw['title']
-                if is_youth_or_women(matchup, league_name):
-                    continue
-
-                league_display = normalize_league(league_name)
-                norm_matchup = normalize_matchup(matchup)
-
-                if team_filter and not any(t.lower() in matchup.lower() for t in team_filter):
-                    continue
-
-                services = apply_custom_channels(norm_matchup, raw.get('channels', []))
-
-                games.append({
-                    "Date": bd_start_dt.strftime("%Y-%m-%d"),
-                    "Start_Time": bd_start_dt.strftime("%H:%M"),
-                    "End_Time": bd_end_dt.strftime("%H:%M"),
-                    "League": league_display,
-                    "Matchup": norm_matchup,
-                    "Services": services
-                })
-        except Exception as e:
-            print(f"Error scraping {league_name}: {e}")
-        finally:
-            await context.close()
-            await browser.close()
-
-    return games
-
-# ==================== FOOTONSAT ====================
-async def fetch_footonsat_data(ref_bd_time: datetime):
-    all_matches = []
-    async with aiohttp.ClientSession() as session:
-        for url in FOOTONSAT_URLS:
+    for path in font_candidates:
+        if os.path.exists(path):
             try:
-                async with session.get(url, timeout=30) as resp:
-                    if resp.status == 200:
-                        text = await resp.text()
-                        data = json.loads(text)
-                        items = data.get("footonsat", [])
-                        matches = parse_footonsat_items(items, ref_bd_time)
-                        all_matches.extend(matches)
-            except Exception as e:
-                print(f"Error fetching {url}: {e}")
-    return all_matches
+                return ImageFont.truetype(path, size)
+            except Exception:
+                pass
+    return ImageFont.load_default()
 
-def parse_footonsat_items(items, ref_bd_time):
-    matches = []
-    current_match = None
-    current_channels = []
 
-    def helper_append(match_obj, channels_list):
+FONT_BADGE = load_font(24, bold=True)
+FONT_TIME = load_font(22, bold=True)
+FONT_SPORT = load_font(22, bold=True)
+FONT_VS = load_font(62, bold=True)
+FONT_TEAM = load_font(34, bold=True)
+FONT_LEAGUE = load_font(40, bold=True)
+FONT_BRAND = load_font(18, bold=True)
+
+
+# ==================== LOADERS ====================
+def clean_team_name(name: str) -> str:
+    name = (name or "").lower()
+    name = re.sub(r"\b(fc|cf|cd|rcd|us|ud|sc|as|vfb|tsv)\b", "", name)
+    name = re.sub(r"[^a-z0-9]", "", name)
+    return name.strip()
+
+
+def normalize_channel_key(name: str) -> str:
+    return re.sub(r"\s+", " ", (name or "")).strip().lower()
+
+
+def generate_9digit_code() -> str:
+    return str(random.randint(100_000_000, 999_999_999))
+
+
+def load_text(local_path: str, url: str) -> str:
+    p = Path(local_path)
+    if p.exists() and p.stat().st_size > 0:
+        return p.read_text(encoding="utf-8")
+    resp = requests.get(url, timeout=15)
+    resp.raise_for_status()
+    return resp.text
+
+
+def load_json(local_path: str, url: str) -> list:
+    p = Path(local_path)
+    if p.exists() and p.stat().st_size > 0:
         try:
-            dt_utc = pytz.utc.localize(datetime.strptime(f"{match_obj['date']} {match_obj['time']}", "%Y-%m-%d %H:%M"))
-            bd_kickoff_dt = dt_utc.astimezone(BANGLADESH_TZ)
-            bd_start_dt = bd_kickoff_dt - timedelta(minutes=PRE_MATCH_EARLY_MINUTES)
-            bd_end_dt = bd_kickoff_dt + timedelta(hours=MATCH_DURATION_HOURS, minutes=MATCH_DURATION_MINUTES)
-
-            if is_within_time_range(bd_kickoff_dt, ref_bd_time):
-                league_raw = match_obj['compet'].strip()
-                raw_match = match_obj['match'].strip()
-                if not is_youth_or_women(raw_match, league_raw):
-                    league = normalize_league(league_raw)
-                    norm_matchup = normalize_matchup(raw_match)
-                    if is_match_allowed(league, norm_matchup):
-                        services = apply_custom_channels(norm_matchup, channels_list)
-                        matches.append({
-                            "Date": bd_start_dt.strftime("%Y-%m-%d"),
-                            "Start_Time": bd_start_dt.strftime("%H:%M"),
-                            "End_Time": bd_end_dt.strftime("%H:%M"),
-                            "League": league,
-                            "Matchup": norm_matchup,
-                            "Services": services
-                        })
+            data = json.loads(p.read_text(encoding="utf-8"))
+            if isinstance(data, list):
+                return data
         except Exception:
             pass
+    try:
+        resp = requests.get(url, timeout=15)
+        if resp.status_code == 200:
+            data = resp.json()
+            if isinstance(data, list):
+                return data
+    except Exception as e:
+        print(f"❌ Error fetching JSON schedule ({url}): {e}")
+    return []
 
-    for item in items:
-        if "match" in item and "compet" in item:
-            if current_match:
-                helper_append(current_match, current_channels)
-            current_match = item
-            current_channels = []
-        elif "channel" in item and current_match and item.get("related_to", "").strip() == current_match['match'].strip():
-            ch_name = item['channel'].strip()
-            ch_name = re.sub(r'[📺]', '', ch_name).strip()
-            if ch_name:
-                current_channels.append(ch_name)
 
-    if current_match:
-        helper_append(current_match, current_channels)
+def parse_stream_spec(raw_spec: str) -> dict:
+    """
+    Parses a stream target string into {'url': ..., 'key': ...}.
+    Supports:
+      - https://.../stream.m3u8
+      - https://.../manifest.mpd
+      - https://.../manifest.mpd|kid_hex:key_hex
+    """
+    spec = (raw_spec or "").strip()
+    license_key = None
+    if "|" in spec:
+        spec, license_key = spec.split("|", 1)
+        spec = spec.strip()
+        license_key = license_key.strip() or None
+    return {"url": spec, "key": license_key}
 
-    return matches
 
-# ==================== MAIN EXECUTION ====================
-async def main():
-    ref_bd_time = datetime.now(BANGLADESH_TZ)
-    print(f"🚀 LiveSports & Footonsat Scraper Started (BD Time: {ref_bd_time.strftime('%Y-%m-%d %H:%M:%S')})")
+def format_stream_lines(stream_spec: dict | str) -> list[str]:
+    """Returns Kodi #KODIPROP lines (for MPD/ClearKey) followed by the stream URL."""
+    if isinstance(stream_spec, str):
+        parsed = parse_stream_spec(stream_spec)
+    else:
+        parsed = stream_spec
 
-    games_live = await scrape_livesportsontv(ref_bd_time)
-    print(f"🏟️ Fetched from LiveSportsOnTV: {len(games_live)} matches")
+    url = (parsed.get("url") or "").strip()
+    key = parsed.get("key")
+    clean_path = url.split("?")[0].lower()
+    is_mpd = bool(key) or clean_path.endswith(".mpd")
 
-    games_foot = await fetch_footonsat_data(ref_bd_time)
-    print(f"🛰️ Fetched from Footonsat: {len(games_foot)} matches")
+    lines = []
+    if is_mpd:
+        lines.append("#KODIPROP:inputstream.adaptive.manifest_type=mpd")
+    if key:
+        lines.append("#KODIPROP:inputstream.adaptive.license_type=clearkey")
+        lines.append(f"#KODIPROP:inputstream.adaptive.license_key={key}")
+    lines.append(url)
+    return lines
 
-    unique = {}
-    for g in games_live + games_foot:
-        key = (g["Date"], g["Start_Time"], g["League"], g["Matchup"])
-        if key not in unique:
-            unique[key] = {
-                "Date": g["Date"],
-                "Start_Time": g["Start_Time"],
-                "End_Time": g["End_Time"],
-                "League": g["League"],
-                "Matchup": g["Matchup"],
-                "Services": apply_custom_channels(g["Matchup"], list(g["Services"]))
-            }
+
+def fetch_channel_links() -> dict[str, list[dict]]:
+    """Returns {exact_normalized_channel_name: [{'url': ..., 'key': ...}, ...]} preserving order."""
+    channel_map: dict[str, list[dict]] = {}
+    try:
+        text = load_text(CHANNELS_TXT_LOCAL, CHANNELS_TXT_URL)
+        for line in text.strip().splitlines():
+            line = line.strip()
+            if not line or line.startswith("#") or "," not in line:
+                continue
+            ch_name, ch_link = line.split(",", 1)
+            ch_key = normalize_channel_key(ch_name)
+            parsed = parse_stream_spec(ch_link)
+            if ch_key and parsed["url"]:
+                bucket = channel_map.setdefault(ch_key, [])
+                sig = (parsed["url"], parsed.get("key"))
+                if not any((item["url"], item.get("key")) == sig for item in bucket):
+                    bucket.append(parsed)
+    except Exception as e:
+        print(f"❌ Error fetching channels TXT: {e}")
+    return channel_map
+
+
+def match_services_to_streams(services: list, channel_links: dict[str, list[dict]]) -> list[tuple[str, dict]]:
+    """Matches scraped service names ONLY when the normalized name matches A-to-Z."""
+    matched: list[tuple[str, dict]] = []
+    seen_sigs: set[tuple[str, str | None]] = set()
+
+    for service in services or []:
+        svc_label = re.sub(r"\s+", " ", str(service or "")).strip()
+        svc_key = normalize_channel_key(svc_label)
+        if not svc_key:
+            continue
+
+        stream_specs = channel_links.get(svc_key)
+        if not stream_specs:
+            continue
+
+        for spec in stream_specs:
+            sig = (spec["url"], spec.get("key"))
+            if sig not in seen_sigs:
+                seen_sigs.add(sig)
+                matched.append((svc_label, spec))
+
+    return matched
+
+
+# ==================== LOGO & COLOR EXTRACTION ====================
+def build_candidate_filenames(team_name: str) -> list[str]:
+    raw = re.sub(r"\s+", " ", (team_name or "").strip())
+    if not raw:
+        return []
+
+    variants = [
+        raw,
+        raw.title(),
+        raw.lower(),
+        clean_team_name(raw),
+        re.sub(r"[^a-z0-9]+", "-", raw.lower()).strip("-"),
+        re.sub(r"[^a-z0-9]+", "_", raw.lower()).strip("_"),
+        re.sub(r"[^A-Za-z0-9]+", "-", raw).strip("-"),
+        re.sub(r"[^A-Za-z0-9]+", "_", raw).strip("_"),
+    ]
+
+    files = []
+    seen = set()
+    for v in variants:
+        if v and v not in seen:
+            seen.add(v)
+            files.append(f"{v}.png")
+    return files
+
+
+def fetch_raw_logo_from_folders(team_name: str, folders: list[str]) -> Image.Image | None:
+    if not team_name or not folders:
+        return None
+
+    folders_tag = "|".join(folders)
+    cache_key = f"raw_logo:{folders_tag}:{team_name.strip().lower()}"
+    if cache_key in IMAGE_CACHE:
+        cached = IMAGE_CACHE[cache_key]
+        return cached.copy() if cached else None
+
+    filenames = build_candidate_filenames(team_name)
+
+    for folder in folders:
+        for fname in filenames:
+            local_icon = Path("icons") / folder / fname
+            if local_icon.exists():
+                try:
+                    img = Image.open(local_icon).convert("RGBA")
+                    IMAGE_CACHE[cache_key] = img
+                    return img.copy()
+                except Exception:
+                    pass
+
+            url = f"{GITHUB_RAW_BASE}/icons/{folder}/{fname}"
+            try:
+                res = requests.get(url, timeout=6)
+                if res.status_code == 200:
+                    img = Image.open(BytesIO(res.content)).convert("RGBA")
+                    IMAGE_CACHE[cache_key] = img
+                    return img.copy()
+            except Exception:
+                continue
+
+    IMAGE_CACHE[cache_key] = None
+    return None
+
+
+def extract_vibrant_bg_rgb(
+    logo: Image.Image | None,
+    fallback_rgb: tuple[int, int, int],
+    brightness: float = BG_BRIGHTNESS_FACTOR,
+    sat_boost: float = BG_SATURATION_BOOST,
+) -> tuple[int, int, int]:
+    """Extracts a vivid color from a logo and tunes brightness/saturation for pop."""
+    if logo is None:
+        r, g, b = fallback_rgb
+    else:
+        small = logo.copy().resize((64, 64), Image.Resampling.BILINEAR)
+        px = small.getdata()
+
+        best_score = -1.0
+        best_rgb = None
+        fallback_pool = []
+
+        for r, g, b, a in px:
+            if a < 140:
+                continue
+            fallback_pool.append((r, g, b))
+            mx = max(r, g, b)
+            mn = min(r, g, b)
+            sat = (mx - mn) / max(1, mx)
+            if mx < 40 or (sat < 0.25 and mx > 205):
+                continue
+            score = sat * 1.6 + (mx / 255.0) * 0.5
+            if score > best_score:
+                best_score = score
+                best_rgb = (r, g, b)
+
+        if best_rgb is not None:
+            r, g, b = best_rgb
+        elif fallback_pool:
+            r = sum(c[0] for c in fallback_pool) / len(fallback_pool)
+            g = sum(c[1] for c in fallback_pool) / len(fallback_pool)
+            b = sum(c[2] for c in fallback_pool) / len(fallback_pool)
         else:
-            existing = set(unique[key]["Services"])
-            new_services = [s for s in g["Services"] if s not in existing]
-            if new_services:
-                unique[key]["Services"].extend(new_services)
-            unique[key]["Services"] = apply_custom_channels(unique[key]["Matchup"], unique[key]["Services"])
+            r, g, b = fallback_rgb
 
-    final = list(unique.values())
-    final.sort(key=lambda x: (x["Date"], x["Start_Time"]))
+    avg = (r + g + b) / 3.0
+    r = max(0.0, min(255.0, avg + (r - avg) * sat_boost))
+    g = max(0.0, min(255.0, avg + (g - avg) * sat_boost))
+    b = max(0.0, min(255.0, avg + (b - avg) * sat_boost))
 
-    with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
-        json.dump(final, f, indent=2, ensure_ascii=False)
+    # Ensure vibrant channel stays lively even when darkened slightly
+    peak = max(r, g, b)
+    if peak < 150 and peak > 0:
+        scale = 150.0 / peak
+        r = min(255.0, r * scale)
+        g = min(255.0, g * scale)
+        b = min(255.0, b * scale)
 
-    print(f"🎉 Saved {len(final)} football matches to: {OUTPUT_FILE}")
+    return (
+        max(14, min(255, int(r * brightness))),
+        max(14, min(255, int(g * brightness))),
+        max(14, min(255, int(b * brightness))),
+    )
+
+
+def build_angled_split_background(
+    left_rgb: tuple[int, int, int],
+    right_rgb: tuple[int, int, int],
+    angle_deg: float = SPLIT_ANGLE_DEG,
+    blend_width: float = SPLIT_BLEND_WIDTH,
+) -> Image.Image:
+    """Creates a tilted/angled dual-color gradient with soft center & edge shading."""
+    canvas = Image.new("RGBA", (CARD_W, CARD_H), (16, 18, 28, 255))
+    grad = Image.new("RGBA", (CARD_W, CARD_H))
+    px = grad.load()
+
+    r1, g1, b1 = left_rgb
+    r2, g2, b2 = right_rgb
+
+    rad = math.radians(angle_deg)
+    cos_a = math.cos(rad)
+    sin_a = math.sin(rad)
+
+    cx = CARD_W * 0.5
+    cy = CARD_H * 0.5
+    half_band = (CARD_W * blend_width) * 0.5
+
+    for y in range(CARD_H):
+        dy = y - cy
+        ny = abs((y / max(1, CARD_H - 1)) - 0.5) * 2.0
+        for x in range(CARD_W):
+            dx = x - cx
+            # Rotated horizontal offset from center
+            rot_x = dx * cos_a - dy * sin_a
+
+            if rot_x <= -half_band:
+                t = 0.0
+            elif rot_x >= half_band:
+                t = 1.0
+            else:
+                u = (rot_x + half_band) / max(1.0, half_band * 2.0)
+                t = u * u * (3.0 - 2.0 * u)
+
+            base_r = r1 + (r2 - r1) * t
+            base_g = g1 + (g2 - g1) * t
+            base_b = b1 + (b2 - b1) * t
+
+            # Gentle top/bottom vignette so text & logos stay crisp without crushing color
+            nx = abs((x / max(1, CARD_W - 1)) - 0.5) * 2.0
+            shade = 1.0 - 0.18 * ((nx * 0.35 + ny * 0.75) ** 1.6)
+
+            px[x, y] = (
+                max(0, min(255, int(base_r * shade))),
+                max(0, min(255, int(base_g * shade))),
+                max(0, min(255, int(base_b * shade))),
+                255,
+            )
+
+    canvas.alpha_composite(grad)
+    return canvas
+
+
+def apply_logo_stroke(
+    logo: Image.Image,
+    max_size: tuple[int, int] = LOGO_MAX_SIZE,
+    stroke_width: int = LOGO_STROKE_WIDTH,
+    stroke_color: tuple[int, int, int, int] = LOGO_STROKE_COLOR,
+    shadow_color: tuple[int, int, int, int] = LOGO_SHADOW_COLOR,
+) -> Image.Image:
+    """Resizes logo cleanly and adds an outer stroke + soft drop shadow."""
+    img = logo.copy()
+    img.thumbnail(max_size, Image.Resampling.LANCZOS)
+
+    pad = stroke_width + 10
+    canvas_w = img.width + pad * 2
+    canvas_h = img.height + pad * 2
+    result = Image.new("RGBA", (canvas_w, canvas_h), (0, 0, 0, 0))
+
+    alpha = img.split()[3]
+
+    shadow_mask = Image.new("RGBA", (canvas_w, canvas_h), (0, 0, 0, 0))
+    shadow_layer = Image.new("RGBA", img.size, shadow_color)
+    shadow_mask.paste(shadow_layer, (pad, pad + 5), alpha)
+    shadow_mask = shadow_mask.filter(ImageFilter.GaussianBlur(radius=5))
+    result.alpha_composite(shadow_mask)
+
+    stroke_mask = Image.new("L", (canvas_w, canvas_h), 0)
+    stroke_mask.paste(alpha, (pad, pad))
+    if stroke_width > 0:
+        stroke_mask = stroke_mask.filter(ImageFilter.MaxFilter(stroke_width * 2 + 1))
+
+    stroke_layer = Image.new("RGBA", (canvas_w, canvas_h), stroke_color)
+    result.paste(stroke_layer, (0, 0), stroke_mask)
+
+    result.paste(img, (pad, pad), img)
+    return result
+
+
+def get_raw_and_styled_logo(team_name: str, sport: str) -> tuple[Image.Image | None, Image.Image | None]:
+    if not team_name:
+        return None, None
+    folders = [CRICKET_ICON_FOLDER] if sport == "cricket" else FOOTBALL_ICON_FOLDERS
+    raw = fetch_raw_logo_from_folders(team_name, folders)
+    if raw is None:
+        return None, None
+    return raw, apply_logo_stroke(raw)
+
+
+def fetch_league_default_logo(league_name: str, sport: str) -> tuple[Image.Image | None, Image.Image | None]:
+    """
+    If league_name has a configured default logo, returns (raw_logo, styled_logo)
+    to be used for BOTH sides of the match card without searching team logos.
+    """
+    league_key = re.sub(r"\s+", " ", (league_name or "").strip()).lower()
+    if not league_key or league_key not in LEAGUE_DEFAULT_LOGOS:
+        return None, None
+
+    cache_key = f"league_default:{sport}:{league_key}"
+    if cache_key in IMAGE_CACHE:
+        cached = IMAGE_CACHE[cache_key]
+        if cached is None:
+            return None, None
+        return cached.copy(), apply_logo_stroke(cached)
+
+    configured_names = LEAGUE_DEFAULT_LOGOS[league_key]
+    candidate_files: list[str] = []
+    seen = set()
+    for entry in configured_names:
+        entry_clean = (entry or "").strip()
+        if not entry_clean:
+            continue
+        variants = [
+            entry_clean,
+            entry_clean if entry_clean.lower().endswith(".png") else f"{entry_clean}.png",
+            f"{re.sub(r'[^a-z0-9]+', '-', entry_clean.lower()).strip('-')}.png",
+            f"{re.sub(r'[^a-z0-9]+', '_', entry_clean.lower()).strip('_')}.png",
+        ]
+        for v in variants:
+            if v and v not in seen:
+                seen.add(v)
+                candidate_files.append(v)
+
+    search_folders = LEAGUE_ICON_FOLDERS + (
+        [CRICKET_ICON_FOLDER] if sport == "cricket" else FOOTBALL_ICON_FOLDERS
+    )
+
+    for folder in search_folders:
+        for fname in candidate_files:
+            local_icon = Path("icons") / folder / fname
+            if local_icon.exists():
+                try:
+                    img = Image.open(local_icon).convert("RGBA")
+                    IMAGE_CACHE[cache_key] = img
+                    return img.copy(), apply_logo_stroke(img)
+                except Exception:
+                    pass
+
+            url = f"{GITHUB_RAW_BASE}/icons/{folder}/{fname}"
+            try:
+                res = requests.get(url, timeout=6)
+                if res.status_code == 200:
+                    img = Image.open(BytesIO(res.content)).convert("RGBA")
+                    IMAGE_CACHE[cache_key] = img
+                    return img.copy(), apply_logo_stroke(img)
+            except Exception:
+                continue
+
+    IMAGE_CACHE[cache_key] = None
+    return None, None
+
+
+# ==================== POSTER RENDERER ====================
+def draw_centered_text(
+    draw: ImageDraw.ImageDraw,
+    text: str,
+    cx: int,
+    y: int,
+    font,
+    fill,
+    shadow_fill=(0, 0, 0, 140),
+    shadow_offset=(0, 3),
+):
+    bbox = draw.textbbox((0, 0), text, font=font)
+    tw = bbox[2] - bbox[0]
+    x = cx - tw // 2
+    if shadow_fill:
+        draw.text((x + shadow_offset[0], y + shadow_offset[1]), text, font=font, fill=shadow_fill)
+    draw.text((x, y), text, font=font, fill=fill)
+
+
+def create_match_poster(
+    home_team: str,
+    away_team: str,
+    league: str,
+    sport: str,
+    status: str,
+    start_dt: datetime,
+    poster_key: str,
+) -> tuple[str, str]:
+    league_raw, league_styled = fetch_league_default_logo(league, sport)
+    if league_raw is not None and league_styled is not None:
+        raw_home = raw_away = league_raw
+        home_logo = away_logo = league_styled
+    else:
+        raw_home, home_logo = get_raw_and_styled_logo(home_team, sport)
+        raw_away, away_logo = get_raw_and_styled_logo(away_team, sport) if away_team else (None, None)
+
+    if sport == "cricket":
+        left_fallback = (26, 155, 78)
+        right_fallback = (210, 34, 52)
+    else:
+        left_fallback = (34, 98, 205)
+        right_fallback = (210, 38, 56)
+
+    left_rgb = extract_vibrant_bg_rgb(raw_home, left_fallback)
+    if away_team:
+        right_rgb = extract_vibrant_bg_rgb(raw_away, right_fallback)
+    else:
+        right_rgb = extract_vibrant_bg_rgb(raw_home, right_fallback)
+
+    card = build_angled_split_background(left_rgb, right_rgb)
+    draw = ImageDraw.Draw(card)
+
+    is_live = status == "LIVE"
+    badge_text = "● LIVE" if is_live else "● UPCOMING"
+    badge_bg = (165, 24, 38, 240) if is_live else (155, 115, 18, 240)
+    badge_fg = (255, 120, 135, 255) if is_live else (255, 228, 95, 255)
+
+    draw.rounded_rectangle([40, 32, 225, 78], radius=22, fill=badge_bg)
+    draw.text((60, 41), badge_text, font=FONT_BADGE, fill=badge_fg)
+
+    time_label = start_dt.strftime("%b %d, %Y %I:%M %p BST").upper()
+    t_bbox = draw.textbbox((0, 0), time_label, font=FONT_TIME)
+    t_w = t_bbox[2] - t_bbox[0]
+    draw.text((CARD_W - 40 - t_w + 1, 43), time_label, font=FONT_TIME, fill=(0, 0, 0, 140))
+    draw.text((CARD_W - 40 - t_w, 42), time_label, font=FONT_TIME, fill=(248, 250, 255, 245))
+
+    draw_centered_text(draw, sport.upper(), CARD_W // 2, 120, FONT_SPORT, (245, 248, 255, 235))
+
+    if away_team:
+        left_cx = int(CARD_W * 0.23)
+        right_cx = int(CARD_W * 0.77)
+        slot_top = 205
+        slot_h = 235
+
+        if home_logo:
+            card.paste(
+                home_logo,
+                (left_cx - home_logo.width // 2, slot_top + (slot_h - home_logo.height) // 2),
+                home_logo,
+            )
+        else:
+            draw.ellipse(
+                [left_cx - 80, slot_top + 35, left_cx + 80, slot_top + 195],
+                fill=(255, 255, 255, 40),
+                outline=LOGO_STROKE_COLOR,
+                width=4,
+            )
+            abbr = "".join(w[0] for w in home_team.split()[:2]).upper() or "H"
+            draw_centered_text(draw, abbr, left_cx, slot_top + 94, FONT_LEAGUE, (255, 255, 255, 255))
+
+        if away_logo:
+            card.paste(
+                away_logo,
+                (right_cx - away_logo.width // 2, slot_top + (slot_h - away_logo.height) // 2),
+                away_logo,
+            )
+        else:
+            draw.ellipse(
+                [right_cx - 80, slot_top + 35, right_cx + 80, slot_top + 195],
+                fill=(255, 255, 255, 40),
+                outline=LOGO_STROKE_COLOR,
+                width=4,
+            )
+            abbr = "".join(w[0] for w in away_team.split()[:2]).upper() or "A"
+            draw_centered_text(draw, abbr, right_cx, slot_top + 94, FONT_LEAGUE, (255, 255, 255, 255))
+
+        draw_centered_text(draw, "VS", CARD_W // 2, slot_top + 82, FONT_VS, (255, 255, 255, 255))
+
+        draw_centered_text(draw, home_team.upper()[:22], left_cx, 495, FONT_TEAM, (255, 255, 255, 255))
+        draw_centered_text(draw, away_team.upper()[:22], right_cx, 495, FONT_TEAM, (255, 255, 255, 255))
+    else:
+        center_logo = home_logo
+        if center_logo:
+            card.paste(
+                center_logo,
+                (CARD_W // 2 - center_logo.width // 2, 200),
+                center_logo,
+            )
+        title_text = (home_team or league).upper()[:30]
+        draw_centered_text(draw, title_text, CARD_W // 2, 485, FONT_LEAGUE, (255, 255, 255, 255))
+
+    draw_centered_text(draw, BRANDING_TEXT.upper(), CARD_W // 2, CARD_H - 42, FONT_BRAND, (240, 245, 255, 200))
+
+    os.makedirs(GENERATED_LOGOS_DIR, exist_ok=True)
+    rand_code = generate_9digit_code()
+    out_filename = f"{poster_key}_{rand_code}.png"
+    out_path = os.path.join(GENERATED_LOGOS_DIR, out_filename)
+    card.convert("RGB").save(out_path, format="PNG", optimize=True)
+
+    return out_filename, f"{GITHUB_RAW_BASE}/{GENERATED_LOGOS_DIR}/{out_filename}"
+
+
+# ==================== SCHEDULE & M3U ====================
+def parse_window_bd(date_str: str, start_time_str: str, end_time_str: str):
+    try:
+        start_dt = BANGLADESH_TZ.localize(
+            datetime.strptime(f"{date_str} {start_time_str}", "%Y-%m-%d %H:%M")
+        )
+        if end_time_str:
+            end_dt = BANGLADESH_TZ.localize(
+                datetime.strptime(f"{date_str} {end_time_str}", "%Y-%m-%d %H:%M")
+            )
+            if end_dt <= start_dt:
+                end_dt += timedelta(days=1)
+        else:
+            end_dt = start_dt + timedelta(hours=3)
+        return start_dt, end_dt
+    except Exception:
+        return None, None
+
+
+def split_teams(matchup: str):
+    if re.search(r"\s+vs\s+", matchup or "", flags=re.IGNORECASE):
+        parts = re.split(r"\s+vs\s+", matchup, maxsplit=1, flags=re.IGNORECASE)
+        return parts[0].strip(), parts[1].strip()
+    return (matchup or "Match").strip(), ""
+
+
+def process_sport_schedule(
+    schedule: list,
+    sport: str,
+    channel_links: dict[str, list[dict]],
+    now_bd: datetime,
+    active_poster_files: set,
+) -> tuple[list[str], int]:
+    entries = []
+    matched_count = 0
+    upcoming_cutoff = now_bd + timedelta(hours=UPCOMING_WINDOW_HOURS)
+
+    for item in schedule:
+        start_dt, end_dt = parse_window_bd(
+            item.get("Date", ""),
+            item.get("Start_Time", ""),
+            item.get("End_Time", ""),
+        )
+        if not start_dt or not end_dt:
+            continue
+
+        matchup = (item.get("Matchup") or "Live Match").strip()
+        league = (item.get("League") or sport.title()).strip()
+        services = item.get("Services") or []
+        start_hm = start_dt.strftime("%H:%M")
+
+        available_streams = match_services_to_streams(services, channel_links)
+        if not available_streams:
+            continue
+
+        home_team, away_team = split_teams(matchup)
+        base_slug = re.sub(r"[^a-z0-9]+", "_", f"{sport}_{matchup}".lower()).strip("_")
+
+        if start_dt <= now_bd <= end_dt:
+            matched_count += 1
+            poster_key = f"{base_slug}_live"
+            out_filename, logo_url = create_match_poster(
+                home_team, away_team, league, sport, "LIVE", start_dt, poster_key
+            )
+            active_poster_files.add(out_filename)
+            group_title = GROUP_LIVE_CRICKET if sport == "cricket" else GROUP_LIVE_FOOTBALL
+
+            total_streams = len(available_streams)
+            for idx, (_stream_name, stream_spec) in enumerate(available_streams, 1):
+                display_name = f"{matchup} - Stream {idx}" if total_streams > 1 else matchup
+                lines = [
+                    f'#EXTINF:-1 tvg-name="{display_name}" tvg-logo="{logo_url}" '
+                    f'group-title="{group_title}", {display_name}'
+                ]
+                lines.extend(format_stream_lines(stream_spec))
+                entries.append("\n".join(lines))
+
+        elif now_bd < start_dt <= upcoming_cutoff:
+            matched_count += 1
+            poster_key = f"{base_slug}_upcoming"
+            out_filename, logo_url = create_match_poster(
+                home_team, away_team, league, sport, "UPCOMING", start_dt, poster_key
+            )
+            active_poster_files.add(out_filename)
+            group_title = (
+                GROUP_UPCOMING_CRICKET if sport == "cricket" else GROUP_UPCOMING_FOOTBALL
+            )
+
+            display_name = f"{matchup} ({league}) - Starts {start_hm} BST"
+            lines = [
+                f'#EXTINF:-1 tvg-name="{display_name}" tvg-logo="{logo_url}" '
+                f'group-title="{group_title}", {display_name}'
+            ]
+            if UPCOMING_LOOP_STREAM:
+                lines.append("#EXTVLCOPT:input-repeat=-1")
+            lines.extend(format_stream_lines(UPCOMING_SOON_STREAM_URL))
+            entries.append("\n".join(lines))
+
+    return entries, matched_count
+
+
+def generate_m3u():
+    print("🚀 Starting M3U Playlist & Broadcast Card Poster Generator...")
+    now_bd = datetime.now(BANGLADESH_TZ)
+
+    channel_links = fetch_channel_links()
+    football_schedule = load_json(FOOTBALL_JSON_LOCAL, FOOTBALL_JSON_URL)
+    cricket_schedule = load_json(CRICKET_JSON_LOCAL, CRICKET_JSON_URL)
+
+    m3u_entries = ["#EXTM3U"]
+    active_poster_files = set()
+
+    fb_entries, fb_count = process_sport_schedule(
+        football_schedule, "football", channel_links, now_bd, active_poster_files
+    )
+    cr_entries, cr_count = process_sport_schedule(
+        cricket_schedule, "cricket", channel_links, now_bd, active_poster_files
+    )
+
+    m3u_entries.extend(fb_entries)
+    m3u_entries.extend(cr_entries)
+    total_matches = fb_count + cr_count
+
+    if os.path.exists(GENERATED_LOGOS_DIR):
+        for file in os.listdir(GENERATED_LOGOS_DIR):
+            if file.endswith(".png") and file not in active_poster_files:
+                file_path = os.path.join(GENERATED_LOGOS_DIR, file)
+                try:
+                    os.remove(file_path)
+                    print(f"🗑️ Deleted expired poster: {file}")
+                except Exception as e:
+                    print(f"⚠️ Failed to delete {file}: {e}")
+
+    with open(M3U_OUTPUT_FILE, "w", encoding="utf-8") as f:
+        f.write("\n".join(m3u_entries) + "\n")
+
+    print(
+        f"✅ M3U Playlist generated with {total_matches} active/upcoming matches "
+        f"(Football: {fb_count}, Cricket: {cr_count})!"
+    )
+
 
 if __name__ == "__main__":
-    asyncio.run(main())
+    generate_m3u()
