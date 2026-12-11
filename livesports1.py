@@ -158,7 +158,7 @@ def normalize_league(league: str) -> str:
         return "Brazilian Série A"
     if "argentine" in league_lower or "argentina" in league_lower:
         return "Argentinean Primera División"
-    if "la liga" in league_lower or "primera" in league_lower and "2" not in league_lower:
+    if "la liga" in league_lower or "primera" in league_lower and 2 not in league_lower:
         return "La Liga"
     if "bundesliga" in league_lower:
         return "Bundesliga"
