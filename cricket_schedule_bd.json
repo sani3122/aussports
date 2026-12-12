@@ -25,6 +25,19 @@
   },
   {
     "Date": "2026-12-12",
+    "Start_Time": "10:00",
+    "End_Time": "14:30",
+    "League": "Women's U19 Asia Cup",
+    "Matchup": "UAE U19 vs Nepal U19",
+    "Services": [
+      "UAE U19 - Nepal U19",
+      "SONY LIV SONY TEN 1",
+      "SONY LIV",
+      "SONY TEN 1"
+    ]
+  },
+  {
+    "Date": "2026-12-12",
     "Start_Time": "13:30",
     "End_Time": "22:00",
     "League": "Test Match Cricket",
@@ -36,12 +49,58 @@
   },
   {
     "Date": "2026-12-12",
+    "Start_Time": "13:30",
+    "End_Time": "22:00",
+    "League": "Women's International Test",
+    "Matchup": "South Africa vs India",
+    "Services": [
+      "South Africa",
+      "India",
+      "JIOHOTSTAR STAR SPORTS 1 TATA PLAY 4K",
+      "JioHotstar",
+      "STAR SPORTS 1",
+      "TATA PLAY 4K"
+    ]
+  },
+  {
+    "Date": "2026-12-12",
+    "Start_Time": "14:30",
+    "End_Time": "19:00",
+    "League": "Women's U19 Asia Cup",
+    "Matchup": "Bangladesh Women Under-19s vs Sri Lanka Women Under-19s",
+    "Services": [
+      "Bangladesh Women Under-19s",
+      "Sri Lanka Women Under-19s",
+      "SONY LIV SONY TEN 1",
+      "SONY LIV",
+      "SONY TEN 1"
+    ]
+  },
+  {
+    "Date": "2026-12-12",
     "Start_Time": "14:40",
     "End_Time": "19:10",
     "League": "Big Bash League",
     "Matchup": "Melbourne Renegades vs Perth Scorchers",
     "Services": [
-      "Sky Sports Cricket"
+      "Sky Sports Cricket",
+      "Melbourne Renegades",
+      "Perth Scorchers",
+      "JioHotstar",
+      "STAR SPORTS 2",
+      "STAR SP. 1 HINDI",
+      "Star Sports 1 Hindi"
+    ]
+  },
+  {
+    "Date": "2026-12-12",
+    "Start_Time": "17:30",
+    "End_Time": "22:00",
+    "League": "Indian Street Premier League",
+    "Matchup": "Srinagar Ke Veer vs Delhi Superheros",
+    "Services": [
+      "Srinagar Ke Veer - Delhi Superheros",
+      "STAR SPORTS KHEL"
     ]
   },
   {
@@ -63,7 +122,20 @@
     "Services": [
       "TNT Sports",
       "HBO Max",
-      "TNT Sports 3"
+      "TNT Sports 3",
+      "Abu Dhabi Knight Riders",
+      "Desert Vipers",
+      "UNITE8 SPORTS 1"
+    ]
+  },
+  {
+    "Date": "2026-12-12",
+    "Start_Time": "20:00",
+    "End_Time": "00:30",
+    "League": "Indian Street Premier League",
+    "Matchup": "Falcon Risers Hyderabad vs Bengaluru Strikers",
+    "Services": [
+      "STAR SPORTS KHEL"
     ]
   },
   {
@@ -83,7 +155,10 @@
     "Services": [
       "TNT Sports",
       "HBO Max",
-      "TNT Sports 3"
+      "TNT Sports 3",
+      "Australia",
+      "New Zealand",
+      "EUROSPORT INDIA"
     ]
   },
   {
@@ -95,7 +170,28 @@
     "Services": [
       "TNT Sports",
       "HBO Max",
-      "TNT Sports 2"
+      "TNT Sports 2",
+      "India",
+      "Sri Lanka",
+      "JioHotstar",
+      "STAR SPORTS 2",
+      "STAR SPORTS 2 HINDI",
+      "TATA PLAY 4K",
+      "STAR SPORTS 2 TAMIL",
+      "SHOW MORE"
+    ]
+  },
+  {
+    "Date": "2026-12-13",
+    "Start_Time": "14:30",
+    "End_Time": "19:00",
+    "League": "Women's U19 Asia Cup",
+    "Matchup": "India U19 vs Pakistan U19",
+    "Services": [
+      "India U19 - Pakistan U19",
+      "SONY LIV SONY TEN 1",
+      "SONY LIV",
+      "SONY TEN 1"
     ]
   },
   {
@@ -107,7 +203,21 @@
     "Services": [
       "TNT Sports",
       "HBO Max",
-      "TNT Sports 6"
+      "TNT Sports 6",
+      "Dubai Capitals",
+      "MI Emirates",
+      "UNITE8 SPORTS 1"
+    ]
+  },
+  {
+    "Date": "2026-12-13",
+    "Start_Time": "17:30",
+    "End_Time": "22:00",
+    "League": "Indian Street Premier League",
+    "Matchup": "Tiigers of Kolkata vs Srinagar Ke Veer",
+    "Services": [
+      "Tiigers of Kolkata - Srinagar Ke Veer",
+      "STAR SPORTS KHEL"
     ]
   },
   {
@@ -130,7 +240,33 @@
       "TNT Sports",
       "HBO Max",
       "TNT Sports 4",
-      "TNT Sports 6"
+      "TNT Sports 6",
+      "Desert Vipers",
+      "Gulf Giants",
+      "UNITE8 SPORTS 1"
+    ]
+  },
+  {
+    "Date": "2026-12-13",
+    "Start_Time": "20:00",
+    "End_Time": "00:30",
+    "League": "Indian Street Premier League",
+    "Matchup": "Chennai Singams vs Bengaluru Strikers",
+    "Services": [
+      "Chennai Singams - Bengaluru Strikers",
+      "STAR SPORTS KHEL"
+    ]
+  },
+  {
+    "Date": "2026-12-14",
+    "Start_Time": "09:00",
+    "End_Time": "13:30",
+    "League": "Vijay Hazare Trophy",
+    "Matchup": "Assam vs Kerala",
+    "Services": [
+      "Assam",
+      "Kerala",
+      "STAR SPORTS KHEL"
     ]
   },
   {
@@ -143,6 +279,17 @@
       "TNT Sports",
       "HBO Max",
       "TNT Sports 2"
+    ]
+  },
+  {
+    "Date": "2026-12-14",
+    "Start_Time": "20:00",
+    "End_Time": "00:30",
+    "League": "Indian Street Premier League",
+    "Matchup": "Delhi Superheros vs Majhi Mumbai",
+    "Services": [
+      "Delhi Superheros - Majhi Mumbai",
+      "STAR SPORTS KHEL"
     ]
   },
   {
@@ -197,13 +344,30 @@
   },
   {
     "Date": "2026-12-16",
+    "Start_Time": "13:30",
+    "End_Time": "22:00",
+    "League": "Women's ODI",
+    "Matchup": "South Africa vs India",
+    "Services": [
+      "South Africa",
+      "India",
+      "JIOHOTSTAR STAR SPORTS 3",
+      "JioHotstar",
+      "STAR SPORTS 3"
+    ]
+  },
+  {
+    "Date": "2026-12-16",
     "Start_Time": "13:45",
     "End_Time": "18:15",
     "League": "Big Bash League",
     "Matchup": "Sydney Thunder vs Adelaide Strikers",
     "Services": [
       "Sky Sports Main Event",
-      "Sky Sports"
+      "Sky Sports",
+      "Sydney Thunder",
+      "Adelaide Strikers",
+      "EUROSPORT INDIA"
     ]
   },
   {
@@ -215,7 +379,12 @@
     "Services": [
       "TNT Sports",
       "HBO Max",
-      "TNT Sports 1"
+      "TNT Sports 1",
+      "India",
+      "Sri Lanka",
+      "JIOHOTSTAR STAR SPORTS 2",
+      "JioHotstar",
+      "STAR SPORTS 2"
     ]
   },
   {
