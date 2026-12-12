@@ -13,19 +13,6 @@
   },
   {
     "Date": "2026-12-12",
-    "Start_Time": "10:00",
-    "End_Time": "14:30",
-    "League": "Women's U19 Asia Cup",
-    "Matchup": "UAE U19 vs Nepal U19",
-    "Services": [
-      "UAE U19 - Nepal U19",
-      "SONY LIV SONY TEN 1",
-      "SONY LIV",
-      "SONY TEN 1"
-    ]
-  },
-  {
-    "Date": "2026-12-12",
     "Start_Time": "13:30",
     "End_Time": "22:00",
     "League": "Test Match Cricket",
@@ -191,10 +178,7 @@
     "Services": [
       "TNT Sports",
       "HBO Max",
-      "TNT Sports 6",
-      "Dubai Capitals",
-      "MI Emirates",
-      "UNITE8 SPORTS 1"
+      "TNT Sports 6"
     ]
   },
   {
