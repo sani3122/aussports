@@ -1,18 +1,6 @@
 [
   {
     "Date": "2026-12-12",
-    "Start_Time": "07:50",
-    "End_Time": "16:20",
-    "League": "Test Match Cricket",
-    "Matchup": "Australia vs New Zealand",
-    "Services": [
-      "TNT Sports",
-      "HBO Max",
-      "TNT Sports 1"
-    ]
-  },
-  {
-    "Date": "2026-12-12",
     "Start_Time": "13:30",
     "End_Time": "22:00",
     "League": "Test Match Cricket",
@@ -20,21 +8,6 @@
     "Services": [
       "Sky Sports Cricket",
       "Sky Sports Mix"
-    ]
-  },
-  {
-    "Date": "2026-12-12",
-    "Start_Time": "13:30",
-    "End_Time": "22:00",
-    "League": "Women's International Test",
-    "Matchup": "South Africa vs India",
-    "Services": [
-      "South Africa",
-      "India",
-      "JIOHOTSTAR STAR SPORTS 1 TATA PLAY 4K",
-      "JioHotstar",
-      "STAR SPORTS 1",
-      "TATA PLAY 4K"
     ]
   },
   {
@@ -111,6 +84,18 @@
     "Matchup": "Falcon Risers Hyderabad vs Bengaluru Strikers",
     "Services": [
       "STAR SPORTS KHEL"
+    ]
+  },
+  {
+    "Date": "2026-12-12",
+    "Start_Time": "21:30",
+    "End_Time": "02:00",
+    "League": "International T20",
+    "Matchup": "South Africa vs Bangladesh",
+    "Services": [
+      "South Africa",
+      "Bangladesh",
+      "EUROSPORT INDIA"
     ]
   },
   {
@@ -227,6 +212,18 @@
     "Services": [
       "Chennai Singams - Bengaluru Strikers",
       "STAR SPORTS KHEL"
+    ]
+  },
+  {
+    "Date": "2026-12-13",
+    "Start_Time": "21:30",
+    "End_Time": "02:00",
+    "League": "International T20",
+    "Matchup": "South Africa vs Bangladesh",
+    "Services": [
+      "South Africa",
+      "Bangladesh",
+      "EUROSPORT INDIA"
     ]
   },
   {
@@ -352,12 +349,7 @@
     "Services": [
       "TNT Sports",
       "HBO Max",
-      "TNT Sports 1",
-      "India",
-      "Sri Lanka",
-      "JIOHOTSTAR STAR SPORTS 2",
-      "JioHotstar",
-      "STAR SPORTS 2"
+      "TNT Sports 1"
     ]
   },
   {
