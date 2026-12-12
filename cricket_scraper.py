@@ -246,11 +246,11 @@ WHERESTHEMATCH_EXTRACT_JS = r"""
         if (low.includes('tnt sports')) return 'TNT Sports';
         if (low.includes('sky sports cricket')) return 'Sky Sports Cricket';
         if (low.includes('sky sports main event')) return 'Sky Sports Main Event';
-        if (low.includes('sky sports')) return 'Sky Sports';
+        if (low.includes('sky sports mix')) return 'Sky Sports Mix';
         if (low.includes('hbo max') || low === 'hbomax') return 'HBO Max';
         if (low.includes('willow')) return 'Willow Cricket';
         if (low.includes('sony ten') || low.includes('sony sports')) return 'Sony Sports';
-        if (low.includes('star sports')) return 'Star Sports';
+        if (low.includes('star sports+')) return 'Star Sports+';
         if (low.includes('premier sports 1')) return 'Premier Sports 1';
         if (low.includes('premier sports 2')) return 'Premier Sports 2';
         if (low.includes('premier sports')) return 'Premier Sports';
