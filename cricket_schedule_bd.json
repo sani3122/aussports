@@ -1,34 +1,12 @@
 [
   {
     "Date": "2026-12-12",
-    "Start_Time": "13:30",
-    "End_Time": "22:00",
-    "League": "Test Match Cricket",
-    "Matchup": "South Africa Women vs India Women",
-    "Services": [
-      "Sky Sports Cricket",
-      "Sky Sports Mix"
-    ]
-  },
-  {
-    "Date": "2026-12-12",
     "Start_Time": "14:40",
     "End_Time": "19:10",
     "League": "Big Bash League",
     "Matchup": "Melbourne Renegades vs Perth Scorchers",
     "Services": [
       "Sky Sports Cricket"
-    ]
-  },
-  {
-    "Date": "2026-12-12",
-    "Start_Time": "17:30",
-    "End_Time": "22:00",
-    "League": "Indian Street Premier League",
-    "Matchup": "Srinagar Ke Veer vs Delhi Superheros",
-    "Services": [
-      "Srinagar Ke Veer - Delhi Superheros",
-      "STAR SPORTS KHEL"
     ]
   },
   {
@@ -329,7 +307,12 @@
     "Services": [
       "TNT Sports",
       "HBO Max",
-      "TNT Sports 1"
+      "TNT Sports 1",
+      "India",
+      "Sri Lanka",
+      "JIOHOTSTAR STAR SPORTS 2",
+      "JioHotstar",
+      "STAR SPORTS 2"
     ]
   },
   {
